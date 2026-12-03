@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=z0EaPjF3pCQ)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [우아한 테크세미나 - 우아한 스프링 부트](https://www.youtube.com/watch?v=z0EaPjF3pCQ) | 2시간 0분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [우아한 테크세미나 - 우아한 스프링 부트](https://www.youtube.com/watch?v=z0EaPjF3pCQ) | 백기선 | 2시간 0분 |

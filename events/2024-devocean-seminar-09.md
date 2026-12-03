@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=Er2FNbMZhuA)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [Docker 활용](https://www.youtube.com/watch?v=Er2FNbMZhuA) | 2시간 8분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [Docker 활용](https://www.youtube.com/watch?v=Er2FNbMZhuA) | 염근철 | 2시간 8분 |

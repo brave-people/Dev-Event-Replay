@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=jY-HAJlfxSY)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [기술 커뮤니티의 가치와 Developer Relations](https://www.youtube.com/watch?v=jY-HAJlfxSY) | 2시간 8분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [기술 커뮤니티의 가치와 Developer Relations](https://www.youtube.com/watch?v=jY-HAJlfxSY) | 조은옥 | 2시간 8분 |

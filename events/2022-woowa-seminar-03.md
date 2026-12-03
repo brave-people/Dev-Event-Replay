@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=PvAlbOm9WN8)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [실시간 음식배달 플랫폼에서 활용한 분산 이벤트 스트리밍](https://www.youtube.com/watch?v=PvAlbOm9WN8) | 2시간 2분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [실시간 음식배달 플랫폼에서 활용한 분산 이벤트 스트리밍](https://www.youtube.com/watch?v=PvAlbOm9WN8) | 이재일 | 2시간 2분 |

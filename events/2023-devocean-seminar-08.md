@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=VSgo8v_JZCI)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [업무 생산성 향상을 위한 생성형 AI 사용](https://www.youtube.com/watch?v=VSgo8v_JZCI) | 1시간 58분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [업무 생산성 향상을 위한 생성형 AI 사용](https://www.youtube.com/watch?v=VSgo8v_JZCI) | 조재영 | 1시간 58분 |

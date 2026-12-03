@@ -8,6 +8,8 @@
    🗓️ 다가오는 행사는 <a href="https://github.com/brave-people/Dev-Event">Dev-Event</a>에서
 </div>
 
+사이트에서도 볼 수 있어요. 행사 · 주제 · 발표자로 골라 바로 재생할 수 있습니다: https://devevent.app/replay
+
 <!-- replay:start -->
 
 행사 467개 · 세션 5,977개

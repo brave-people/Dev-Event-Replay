@@ -23,4 +23,4 @@
 | [무엇을 테스트할 것인가? 어떻게 테스트할 것인가?](https://www.youtube.com/watch?v=YdtknE_yPk4) | 권용근 | 43분 |
 | [당신도 할 수 있는 레거시 프로젝트 개선 이야기](https://www.youtube.com/watch?v=pZYZAMToenE) | 이경일 | 49분 |
 | [멀티리전 가용성을 위한 글로벌 캐싱 - Hidden micro services](https://www.youtube.com/watch?v=lg_qK3zZE4g) | 정윤진, 김필중 | 49분 |
-| [Local Cache와 Invalidation Message Propagation 전략을 활용하여 API 성능 튜닝하기](https://www.youtube.com/watch?v=n3fys2E1Lps) |  | 35분 |
+| [Local Cache와 Invalidation Message Propagation 전략을 활용하여 API 성능 튜닝하기](https://www.youtube.com/watch?v=n3fys2E1Lps) | 김민규 | 35분 |

@@ -16,7 +16,7 @@
 | [kt cloud AX Playbook: 사례 기반의 실전형 AX 도입 가이드](https://www.youtube.com/watch?v=yCHZ_lySd-Y) | kt cloud AI사업개발팀 이정택 | 21분 |
 | [추론·라우팅 최적화와 토큰 모니터링으로 완성하는 AI 팩토리](https://www.youtube.com/watch?v=QuKjvN49U2w) | 래블업 주식회사 김준기 | 21분 |
 | [Dell AI Factory 기반 All-in-One AI 플랫폼 구축 방안](https://www.youtube.com/watch?v=hMMTrAy_TAM) | ㈜이테크시스템 AI사업개발부 장성우 | 20분 |
-| [Physical AI로 진화하는 AIDC 운영: 패널 토론 \| kt cloud DC사업담당 박재우 외 3인](https://www.youtube.com/watch?v=EIq7SfNroiQ) |  | 28분 |
+| [Physical AI로 진화하는 AIDC 운영: 패널 토론 \| kt cloud DC사업담당 박재우 외 3인](https://www.youtube.com/watch?v=EIq7SfNroiQ) | 박재우, 박봉구, 김종철, 조규종, 방재원 | 28분 |
 | [Direct to Chip Cooling System: 설계부터 Commissioning까지](https://www.youtube.com/watch?v=bPA78OQ828E) | kt cloud DC엔지니어링팀 이원민 | 17분 |
 | [AI DC: Chip to Chiller Schneider Electric](https://www.youtube.com/watch?v=HBLYYbZKO8Q) | 슈나이더일렉트릭코리아 시큐어사업본부 이진우 | 13분 |
 | [Navigating Challenges & Technologies of AIDC Operation](https://www.youtube.com/watch?v=TUySP8cGoYM) | (주)어니언소프트웨어​ 조창희 | 21분 |

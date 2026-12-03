@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=ViS8DLd6o-E)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [우아한 타입스크립트](https://www.youtube.com/watch?v=ViS8DLd6o-E) | 2시간 2분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [우아한 타입스크립트](https://www.youtube.com/watch?v=ViS8DLd6o-E) | 이웅재 | 2시간 2분 |

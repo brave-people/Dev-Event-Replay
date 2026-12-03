@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=wEVPnYOuAf8)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [올해의 기술 콘퍼런스, 핵심만 골라봤습니다 – LLM 편](https://www.youtube.com/watch?v=wEVPnYOuAf8) | 1시간 36분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [올해의 기술 콘퍼런스, 핵심만 골라봤습니다 – LLM 편](https://www.youtube.com/watch?v=wEVPnYOuAf8) | 이범석, 성한영, 이동준, 최진원, 유원준, 지명근 | 1시간 36분 |

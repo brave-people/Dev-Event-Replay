@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=Y_XWnw-ESeY)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [Datadog의 FrontEnd에서 BackEnd까지의 여정](https://www.youtube.com/watch?v=Y_XWnw-ESeY) | 2시간 4분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [Datadog의 FrontEnd에서 BackEnd까지의 여정](https://www.youtube.com/watch?v=Y_XWnw-ESeY) | 유도영 | 2시간 4분 |

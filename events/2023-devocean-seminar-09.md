@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=sPgtgGZdInA)
 - 세션 1개 · 총 1시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [In-Memory Data Grid 기반 Smart Factory 아키텍처링 연구 사례](https://www.youtube.com/watch?v=sPgtgGZdInA) | 1시간 23분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [In-Memory Data Grid 기반 Smart Factory 아키텍처링 연구 사례](https://www.youtube.com/watch?v=sPgtgGZdInA) | 박재승 | 1시간 23분 |

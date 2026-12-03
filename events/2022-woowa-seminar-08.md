@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=RQv86D0M5YY)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [개발자가 꼭 알아야 할 애플리케이션 보안: 입문부터 놓치면 안될 트렌드까지](https://www.youtube.com/watch?v=RQv86D0M5YY) | 2시간 24분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [개발자가 꼭 알아야 할 애플리케이션 보안: 입문부터 놓치면 안될 트렌드까지](https://www.youtube.com/watch?v=RQv86D0M5YY) | 권현준 | 2시간 24분 |

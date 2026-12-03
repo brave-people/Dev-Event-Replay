@@ -11,8 +11,8 @@
 | 세션 | 발표자 | 길이 |
 |---|---|---|
 | [Opening & DAY1 Keynote](https://www.youtube.com/watch?v=Q5sPIrgD35M) |  | 9분 |
-| [DAY1 Main Keynote](https://www.youtube.com/watch?v=bHh16RiTUBk) |  | 6분 |
-| [DAY1 Keynote 로보틱스랩](https://www.youtube.com/watch?v=kOO8XSEteLM) |  | 7분 |
+| [DAY1 Main Keynote](https://www.youtube.com/watch?v=bHh16RiTUBk) | 추교웅 | 6분 |
+| [DAY1 Keynote 로보틱스랩](https://www.youtube.com/watch?v=kOO8XSEteLM) | 현동진 | 7분 |
 | [우리… 피할 수 있을까요?: 주행 안전 조향제어 기능의 충돌 회피 경로 생성 이야기](https://www.youtube.com/watch?v=xTSKL6FG2YM) |  | 32분 |
 | [액티브사운드디자인(ASD) 개발 노하우 및 미래차 대응 전략](https://www.youtube.com/watch?v=rCIMqXbbylA) |  | 33분 |
 | [수소전기차용 공기압축기 개발](https://www.youtube.com/watch?v=LvTpoXpj_Hg) |  | 22분 |
@@ -38,7 +38,7 @@
 | [내 차가 가상에서도 운행되고 있다고? 디지털 트윈 연구​](https://www.youtube.com/watch?v=hbG-lq0XTK0) |  | 23분 |
 | [인포테인먼트 사운드 시스템 개발](https://www.youtube.com/watch?v=qfogBIh_LlE) |  | 31분 |
 | [뇌파기반 부주의 케어 기술](https://www.youtube.com/watch?v=6lyENxx02qg) |  | 11분 |
-| [DAY2 Keynote](https://www.youtube.com/watch?v=8bikRZvjoVs) |  | 12분 |
+| [DAY2 Keynote](https://www.youtube.com/watch?v=8bikRZvjoVs) | 송창현 | 12분 |
 | [라벨링이 필요없어요: Self-Supervised 학습을 이용한 음성인식 개발기](https://www.youtube.com/watch?v=TU-YZvGhisQ) |  | 18분 |
 | [메타버스를 통한 미래 이동경험의 혁신](https://www.youtube.com/watch?v=yHUplT3abP0) |  | 24분 |
 | [신속하게 정밀 지도를 만들어보자! Map Auto-Creation 시스템 개발기](https://www.youtube.com/watch?v=F1AiB0qqLx0) |  | 24분 |

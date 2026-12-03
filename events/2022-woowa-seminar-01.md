@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=9AUEfGZslmw)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [시각적요소 테스트 자동화하기](https://www.youtube.com/watch?v=9AUEfGZslmw) | 1시간 47분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [시각적요소 테스트 자동화하기](https://www.youtube.com/watch?v=9AUEfGZslmw) | 신성환 | 1시간 47분 |

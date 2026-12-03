@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=Nb2RnQzxu4I)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [글로벌 개발자로 성장하는 법](https://www.youtube.com/watch?v=Nb2RnQzxu4I) | 1시간 37분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [글로벌 개발자로 성장하는 법](https://www.youtube.com/watch?v=Nb2RnQzxu4I) | 한기용 | 1시간 37분 |

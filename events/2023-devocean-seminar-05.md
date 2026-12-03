@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=W7cHGb79J0I)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [클라우드 비용 최적화](https://www.youtube.com/watch?v=W7cHGb79J0I) | 2시간 8분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [클라우드 비용 최적화](https://www.youtube.com/watch?v=W7cHGb79J0I) | 신원석 | 2시간 8분 |

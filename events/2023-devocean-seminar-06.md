@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=BEwv4to9OWY)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [웹 프론트엔드 성능 최적화 방법 및 적용 사례](https://www.youtube.com/watch?v=BEwv4to9OWY) | 2시간 11분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [웹 프론트엔드 성능 최적화 방법 및 적용 사례](https://www.youtube.com/watch?v=BEwv4to9OWY) | 노진식 | 2시간 11분 |

@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=E8J4RKoGpf8)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [우아한 글쟁이 되기](https://www.youtube.com/watch?v=E8J4RKoGpf8) | 2시간 2분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [우아한 글쟁이 되기](https://www.youtube.com/watch?v=E8J4RKoGpf8) | 김지헌 | 2시간 2분 |

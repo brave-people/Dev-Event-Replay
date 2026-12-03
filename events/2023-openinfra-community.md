@@ -11,7 +11,7 @@
 | 세션 | 발표자 | 길이 |
 |---|---|---|
 | [Logical KaaS over Distributed Edge Clouds](https://www.youtube.com/watch?v=uyZf7OW8Qts) | 이장원 | 27분 |
-| [컨테이너에 초기 설정을 효과적으로 주입하는 방법](https://www.youtube.com/watch?v=9MAlRTvdu64) |  | 36분 |
+| [컨테이너에 초기 설정을 효과적으로 주입하는 방법](https://www.youtube.com/watch?v=9MAlRTvdu64) | 송정욱 | 36분 |
 | [5 Towards Kata Containers 4 When Kata Containers Meet Service Mesh](https://www.youtube.com/watch?v=Vod0WN0sUik) |  | 30분 |
 | [어서와~ kolla-ansible은 처음이지?](https://www.youtube.com/watch?v=_Wgz20P7wQk) | 박지혜 | 29분 |
 | [오픈소스를 활용한 web 보안정책](https://www.youtube.com/watch?v=CcwCmnclAlE) | 이기하 | 27분 |
@@ -22,7 +22,7 @@
 | [Multi Cloud 를 넘어 Sky Computing으로 도약](https://www.youtube.com/watch?v=3mt9qcl0oYA) | 박종찬 | 15분 |
 | [CNCF Report - The Cloud Native Trend (CNCF 리포트 - 클라우드 네이티브 트렌드)](https://www.youtube.com/watch?v=184nR3mfZqI) | Keith Chan | 25분 |
 | [Collaborating without Boundaries](https://www.youtube.com/watch?v=g5DgMQrJGFA) | Horace Li | 25분 |
-| [플러그인으로 kubectl 200% 활용하기(feat. krew)](https://www.youtube.com/watch?v=aP91zCjE6Wo) |  | 24분 |
+| [플러그인으로 kubectl 200% 활용하기(feat. krew)](https://www.youtube.com/watch?v=aP91zCjE6Wo) | 이병우 | 24분 |
 | [Remote Shuffle Services for Apache Spark on K8S](https://www.youtube.com/watch?v=_nFtFaz4a2c) | 민영근 | 25분 |
 | [오픈 인프라 서밋 후기](https://www.youtube.com/watch?v=qrGyS-0lATM) | 대학생들의 오픈스택 서비스 개발기 (한윤범, 김석희, 유준호, 이예림) | 32분 |
 | [Hybrid Cloud를 위한 OpenStack 분산 클라우드 기술](https://www.youtube.com/watch?v=V4tMx5uHoXg) | 이용욱 | 27분 |
@@ -49,7 +49,7 @@
 | [오픈소스 기반 고가용성 Pacemaker 소개 및 적용 사례](https://www.youtube.com/watch?v=B7yACJ81anA) | 김동현 | 42분 |
 | [쿠버네티스 초보를 위한 CKA/D 시험](https://www.youtube.com/watch?v=xCv2akF6hWQ) | 이수진 | 16분 |
 | [Argo workflow, ArgoCD 를 활용한 CI CD 파이프라인 구성](https://www.youtube.com/watch?v=udSNdf-jhbc) | 독고혁 | 16분 |
-| [Getting started with Grafana Loki, a modern logs database & SK Telecom’s Loki Adoption Use Case](https://www.youtube.com/watch?v=7r7-PUajVJQ) |  | 31분 |
+| [Getting started with Grafana Loki, a modern logs database & SK Telecom’s Loki Adoption Use Case](https://www.youtube.com/watch?v=7r7-PUajVJQ) | 임성일 | 31분 |
 | [OpenSourceAgones, OpenMatch를 활용하여 Global Multiplayer 게임을 Kubernetes 위에서 안정적으로 구축하기](https://www.youtube.com/watch?v=Fi323GtUr8I) | 박인혜 | 30분 |
 | [OCP! The future seems wide open with possibilities](https://www.youtube.com/watch?v=XpxY5hW0SAo) | Sungyun Kim | 33분 |
 | [Opening](https://www.youtube.com/watch?v=-J_ToZFuixM) | Jungsoo Kim | 11분 |
@@ -59,19 +59,19 @@
 | [The Dawn of Big Memory Computing](https://www.youtube.com/watch?v=pkoEWenePPQ) | Bernie Wu | 21분 |
 | [High Performance Inference Chips for ChatGPT](https://www.youtube.com/watch?v=s5YDI1rXIDA) | June Paik | 24분 |
 | [Immersion Cooling, a new cooling solution for next-generation data centers](https://www.youtube.com/watch?v=Z9pcm-rJiFU) | Sooyong Kim | 23분 |
-| [Beyond the basics: Scaling SSD Firmware Testing to meet growing demand with Open Source](https://www.youtube.com/watch?v=5AeWYHC9TfE) |  | 29분 |
+| [Beyond the basics: Scaling SSD Firmware Testing to meet growing demand with Open Source](https://www.youtube.com/watch?v=5AeWYHC9TfE) | Jihea Claire Kim | 29분 |
 | [What is NVMe? Why is collaboration important?](https://www.youtube.com/watch?v=KogXgKEcI3M) | Hanju Lee | 18분 |
 | [SSD virtualization technology trend at multi-tenancy application](https://www.youtube.com/watch?v=9NNzjkTtn6E) | Hyukjun Yoo | 18분 |
 | [FDP and Eco System](https://www.youtube.com/watch?v=1kkd8I6jZCA) | Sungjun Park | 27분 |
 | [Introduce Telemetry of SSD](https://www.youtube.com/watch?v=FmZX8asv71s) | Chankyu Lee | 20분 |
-| [Open source-based Data center infrastructure life cycle management and 3D visualization monitoring](https://www.youtube.com/watch?v=CWqOViL3Chg) |  | 25분 |
+| [Open source-based Data center infrastructure life cycle management and 3D visualization monitoring](https://www.youtube.com/watch?v=CWqOViL3Chg) | Seockjune Kim | 25분 |
 | [Developing OpenBMC from scratch](https://www.youtube.com/watch?v=WZRHpZHs288) | FunFun Yoo | 31분 |
 | [Optimizing Supercomputer for Large-Scale Training](https://www.youtube.com/watch?v=gDm6LG--ysw) | Seungsik Kim | 28분 |
 | [Accelerating Advanced AI with Supermicro GPU servers](https://www.youtube.com/watch?v=Nlr5a75MFyE) | Andrew J. Lynn | 23분 |
 | [Next Gen EDSFF (E3.S) All flash storage and CXL solutions](https://www.youtube.com/watch?v=0TlsUVxtoVo) | Patrick Chiu | 24분 |
 | [Edge Computing & Storage Options](https://www.youtube.com/watch?v=uM2JysogKLg) | Alex Chou | 12분 |
 | [Empower your AI transformation with full potential of NVMe SSD](https://www.youtube.com/watch?v=_cQWbXVQvGQ) | Leander Yu | 25분 |
-| [High-Availability Architecture of High-Performance Storage based on Pacemaker Utilizing SupremeRAID](https://www.youtube.com/watch?v=C7qmvfTUJPU) |  | 30분 |
+| [High-Availability Architecture of High-Performance Storage based on Pacemaker Utilizing SupremeRAID](https://www.youtube.com/watch?v=C7qmvfTUJPU) | Taehoon Kim | 30분 |
 | [OCP Datacenter Secure Control Module Update (DC-SCM 2.1)](https://www.youtube.com/watch?v=8MAHK7jLpz0) | Wai Chung Ngai | 22분 |
 | [PBSSD, Storage Subsystem and Power Management solutions](https://www.youtube.com/watch?v=lYWHmh2gVks) | Youjin Kang, Bodon Jung | 18분 |
 | [The Road to Endless Memory](https://www.youtube.com/watch?v=N3yAUBhRsf0) | Bernie Wu | 32분 |

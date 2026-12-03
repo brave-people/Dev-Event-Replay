@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=cdW77ljBggs)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [프로덕트를 만드는 사람들 - 안 된다고 하지 말아요 개발자/디자이너/기획자 삼파전](https://www.youtube.com/watch?v=cdW77ljBggs) | 2시간 17분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [프로덕트를 만드는 사람들 - 안 된다고 하지 말아요 개발자/디자이너/기획자 삼파전](https://www.youtube.com/watch?v=cdW77ljBggs) | 구지민 | 2시간 17분 |

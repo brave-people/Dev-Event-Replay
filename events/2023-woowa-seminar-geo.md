@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=2OKljT1tKA4)
 - 세션 1개 · 총 1시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [행정동을 법정동으로, 배민 지리 체계 프로젝트 살펴보기](https://www.youtube.com/watch?v=2OKljT1tKA4) | 1시간 16분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [행정동을 법정동으로, 배민 지리 체계 프로젝트 살펴보기](https://www.youtube.com/watch?v=2OKljT1tKA4) | 김효건 | 1시간 16분 |

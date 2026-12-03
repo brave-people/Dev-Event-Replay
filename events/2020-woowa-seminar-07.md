@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=Qtg5xe6B_vA)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [주니어개발자로 성장하는 우아한 방법들](https://www.youtube.com/watch?v=Qtg5xe6B_vA) | 1시간 50분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [주니어개발자로 성장하는 우아한 방법들](https://www.youtube.com/watch?v=Qtg5xe6B_vA) | 윤지수 | 1시간 50분 |

@@ -32,4 +32,4 @@
 | [육아와 함께 개발자로 성장하기](https://www.youtube.com/watch?v=RmhfDFVfumU) | 박조은(오늘코드) | 20분 |
 | [오픈소스 관리 서비스와 기업의 역할](https://www.youtube.com/watch?v=3rtLsmrHBVQ) | 황은경(KAKAO) | 14분 |
 | [오픈소스로 성장하기](https://www.youtube.com/watch?v=fz_ig5vVIEs) | 전희원(NAVER) | 19분 |
-| [리눅스 Guru를 만나다.- Greg Kroah-Hartman](https://www.youtube.com/watch?v=JcY35HD77lg) |  | 26분 |
+| [리눅스 Guru를 만나다.- Greg Kroah-Hartman](https://www.youtube.com/watch?v=JcY35HD77lg) | 권순선 | 26분 |

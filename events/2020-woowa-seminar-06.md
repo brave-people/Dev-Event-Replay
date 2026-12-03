@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=HpsAXbM4Yno)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [우아한 서버개발자의 위치정보 다루기](https://www.youtube.com/watch?v=HpsAXbM4Yno) | 2시간 1분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [우아한 서버개발자의 위치정보 다루기](https://www.youtube.com/watch?v=HpsAXbM4Yno) | 이재일 | 2시간 1분 |

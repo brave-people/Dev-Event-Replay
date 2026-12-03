@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=MqdQc4vd_ws)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [성능 테스트와 K6 도구 소개](https://www.youtube.com/watch?v=MqdQc4vd_ws) | 1시간 50분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [성능 테스트와 K6 도구 소개](https://www.youtube.com/watch?v=MqdQc4vd_ws) | 배기도 | 1시간 50분 |

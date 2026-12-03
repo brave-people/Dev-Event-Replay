@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=fBlf_vml5w4)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [글로벌 개발자로 성장하는 소프트웨어 실무 영어](https://www.youtube.com/watch?v=fBlf_vml5w4) | 1시간 34분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [글로벌 개발자로 성장하는 소프트웨어 실무 영어](https://www.youtube.com/watch?v=fBlf_vml5w4) | 장진호 | 1시간 34분 |

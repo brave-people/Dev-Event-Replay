@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=cGkqvDfSMZo)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [Microsoft의 이미지 생성 AI, Bing Image Creator](https://www.youtube.com/watch?v=cGkqvDfSMZo) | 1시간 39분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [Microsoft의 이미지 생성 AI, Bing Image Creator](https://www.youtube.com/watch?v=cGkqvDfSMZo) | 이제현 | 1시간 39분 |

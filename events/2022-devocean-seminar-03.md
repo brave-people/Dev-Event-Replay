@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=ESWRWNpVzaE)
 - 세션 1개 · 총 2시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [데이터3법 시행에 따른 변화된 비즈니스 환경 대응 및 가명/익명처리 기술](https://www.youtube.com/watch?v=ESWRWNpVzaE) | 1시간 57분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [데이터3법 시행에 따른 변화된 비즈니스 환경 대응 및 가명/익명처리 기술](https://www.youtube.com/watch?v=ESWRWNpVzaE) | 양필규 | 1시간 57분 |

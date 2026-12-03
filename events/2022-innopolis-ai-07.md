@@ -8,6 +8,6 @@
 - 다시보기: [유튜브](https://www.youtube.com/watch?v=lnxI3PFdvFc)
 - 세션 1개 · 총 1시간 분량
 
-| 세션 | 길이 |
-|---|---|
-| [INNOPOLIS AI SPACE-S 인공지능 세미나](https://www.youtube.com/watch?v=lnxI3PFdvFc) | 1시간 20분 |
+| 세션 | 발표자 | 길이 |
+|---|---|---|
+| [INNOPOLIS AI SPACE-S 인공지능 세미나](https://www.youtube.com/watch?v=lnxI3PFdvFc) | 신경인 | 1시간 20분 |
