@@ -546,6 +546,6 @@
 
 <div align=right>
 
-[![Hits](https://hits.sh/github.com/brave-people/Dev-Event-Replay.svg?style=flat-square&color=2db400&labelColor=443731&label=visit)](https://hits.sh/github.com/brave-people/Dev-Event/)
+[![Hits](https://hits.sh/github.com/brave-people/Dev-Event-Replay.svg?style=flat-square&color=2db400&labelColor=443731&label=visit)](https://hits.sh/github.com/brave-people/Dev-Event-Replay/)
 
 </div>
