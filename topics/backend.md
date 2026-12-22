@@ -1,16 +1,23 @@
 # 백엔드 세션 다시보기
 
-> [← 행사 목록](../README.md) · 세션 682개
+> [← 행사 목록](../README.md) · 세션 702개
 
-> [2026년 (43)](#2026년) · [2025년 (61)](#2025년) · [2024년 (86)](#2024년) · [2023년 (133)](#2023년) · [2022년 (157)](#2022년) · [2021년 (106)](#2021년) · [2020년 (71)](#2020년) · [2019년 (21)](#2019년) · [2018년 (4)](#2018년)
+> [2026년 (50)](#2026년) · [2025년 (61)](#2025년) · [2024년 (88)](#2024년) · [2023년 (142)](#2023년) · [2022년 (159)](#2022년) · [2021년 (106)](#2021년) · [2020년 (71)](#2020년) · [2019년 (21)](#2019년) · [2018년 (4)](#2018년)
 
 ## 2026년
 
+- [이 주문 어디서 죽었어요? 배민주문 Temporal 전환기](https://www.youtube.com/watch?v=v5W1e5I-IcE) · 황정아 · [우아콘 2026](../events/2026-woowacon.md) · 28분
+- [잘 쓰는 줄 알았습니다, 대규모 Redis Cluster](https://www.youtube.com/watch?v=20KgNvInc_c) · 박상훈, 김가림 · [우아콘 2026](../events/2026-woowacon.md) · 31분
+- [같은 퀵커머스, 시스템은 두 벌? 장보기·쇼핑 뒤의 상품과 재고](https://www.youtube.com/watch?v=YZaOcWqyjyg) · 권순호, 이하은 · [우아콘 2026](../events/2026-woowacon.md) · 33분
 - [배치 코드 한 줄도 고치지 않고, 흩어진 수천 개 배치를 통제하는 법](https://www.youtube.com/watch?v=V7kpn3fJZOA) · 황상일, 김도영 · [if(kakao)26](../events/2026-ifkakao.md) · 22분
 - [내가 보낸 메세지를 상대방이 받기까지: 전국민이 사용하는 메신저에서 릴레이 서비스 구축하기](https://www.youtube.com/watch?v=bgRi3wlOj6Q) · 임유혁 · [if(kakao)26](../events/2026-ifkakao.md) · 19분
 - [한계를 경계로 바꾸다: 대규모 커머스 DB 샤딩 전환기](https://www.youtube.com/watch?v=2qmqb3oqG-8) · 유정민 · [if(kakao)26](../events/2026-ifkakao.md) · 16분
 - [카카오뱅크 결제 시스템 전환 이야기와 결제 코어 엔지니어의 소소한 AI 실험들](https://www.youtube.com/watch?v=XOdCouz_bPU) · 강승현 · [if(kakao)26](../events/2026-ifkakao.md) · 26분
 - [수백 테라의 증권 데이터를 품는 법: 카카오페이증권의 Vitess 도입기](https://www.youtube.com/watch?v=NLEyx7jcjtM) · 김용, 김광훈 · [if(kakao)26](../events/2026-ifkakao.md) · 27분
+- [서로 그만 아는 사이가 되기로 했다 : 공개값 저장소로 복잡도 줄이기](https://www.youtube.com/watch?v=nIURW3_Azyc) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 20분
+- [채팅을 하나의 제품이 아닌 플랫폼으로 : Web SDK로 각자의 서비스에 채팅을 심는 방법](https://www.youtube.com/watch?v=c5rYXZg5ZEA) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 18분
+- ["혹시 OO아파트 주민이신가요?" H3로 실시간 공간 타겟팅하기](https://www.youtube.com/watch?v=bNw33qn__Jk) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 22분
+- [동네의 경계를 다시 그리다 : H3로 재설계한 당근 피드](https://www.youtube.com/watch?v=MsKZNce3rFw) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 19분
 - [체결부터 잔고까지 0.03초, 통합원장 서버 개발](https://www.youtube.com/watch?v=CU4OTU03EXI) · [토스증권 Tech Talk Talk 2026](../events/2026-toss-techtalktalk.md) · 16분
 - [토스증권 AI 서비스를 지탱하는 백엔드 엔지니어링](https://www.youtube.com/watch?v=lfyKfUFf-sk) · [토스증권 Tech Talk Talk 2026](../events/2026-toss-techtalktalk.md) · 16분
 - [.NET을 스크립트처럼, API도 파일 하나로](https://www.youtube.com/watch?v=dC_stSG6Sz8) · 남정현님 · [.NET Universe: Busan Edition](../events/2026-dotnet-universe-busan.md) · 54분
@@ -168,6 +175,8 @@
 - [Next 코어뱅킹, MSA와 MySQL로 여는 평생 무료 환전 시대](https://www.youtube.com/watch?v=uWnAVYgCd0k) · [SLASH 24](../events/2024-slash.md) · 25분
 - [토스가 오프라인 결제를 빠르고 안정적으로 혁신하는 방법](https://www.youtube.com/watch?v=wMKmr6AwEjk) · [SLASH 24](../events/2024-slash.md) · 21분
 - [리플레이 검증으로 새로운 금융 시스템 안전하게 도입하기](https://www.youtube.com/watch?v=D3p-V5Sr7gk) · [SLASH 24](../events/2024-slash.md) · 20분
+- [나는 왜 코프링 컨트롤러를 더이상 만들지 않게 되었나?](https://www.youtube.com/watch?v=6re1a60_KzU) · 김경환 · [제6회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-6.md) · 24분
+- [대규모 시스템 첫걸음](https://www.youtube.com/watch?v=7khCnHODJ3k) · 최윤식 · [제6회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-6.md) · 33분
 - [멀티패러다임 프로그래밍 언어의 시대: 객체지향과 함수형을 섞어야할 때!](https://www.youtube.com/watch?v=nkVkx_A3exE) · [인프콘 2024](../events/2024-infcon.md) · 41분
 - [객체지향은 여전히 유용한가?](https://www.youtube.com/watch?v=usOfawBrvFY) · [인프콘 2024](../events/2024-infcon.md) · 37분
 - [지속 성장 가능한 설계를 만들어가는 방법](https://www.youtube.com/watch?v=HCB8jgAfG44) · [인프콘 2024](../events/2024-infcon.md) · 37분
@@ -227,6 +236,13 @@
 - [완벽한 프로그래밍 언어를 찾아서: 모조(Mojo)가 뭐죠?](https://www.youtube.com/watch?v=RuQcQjImNNY) · 이바로슬 · [SDC23 Korea](../events/2023-sdc-korea.md) · 26분
 - [비정형 데이터 잘 다뤄보기: 코드 객체지향적으로 구현하고 최적화하기](https://www.youtube.com/watch?v=nxvSwLxD-Z0) · 박순영 · [SDC23 Korea](../events/2023-sdc-korea.md) · 25분
 - [대규모 트랜잭션을 처리하는 배민 주문시스템 규모에 따른 진화 · 프론트엔드 개발의 미래, Module Federation의 적용](https://www.youtube.com/watch?v=WCwPSVu8mH8) · 강홍구 · [우아한테크세미나 · 대규모 트랜잭션을 처리하는 배민 주문시스템 규모에 따른 진화 · 프론트엔드 개발의 미래, Module Federation의 적용](../events/2023-woowa-seminar-order.md) · 1시간 26분
+- [모놀로틱 레거시 레포 개발자가 디컴프 과정을 겪으면서 느낀 심경의 변화](https://www.youtube.com/watch?v=bvfNGjULzyw) · [당근 SERVER 밋업 2회](../events/2023-daangn-server-2.md) · 21분
+- [당근페이 금융 거래 통합 테스트 개발 이야기](https://www.youtube.com/watch?v=8Noyui-X0JY) · [당근 SERVER 밋업 2회](../events/2023-daangn-server-2.md) · 33분
+- [한 달 동안 만든 서비스, 일 년 반 만에 전국 오픈하기](https://www.youtube.com/watch?v=heA_-vpZsWo) · [당근 SERVER 밋업 2회](../events/2023-daangn-server-2.md) · 22분
+- [JavaScript 생태계를 이용해서 신사업 제품의 서버 개발하기](https://www.youtube.com/watch?v=eIg_xJQw1GA) · [당근 SERVER 밋업 2회](../events/2023-daangn-server-2.md) · 28분
+- [서킷브레이커 사용 방식 개선하기](https://www.youtube.com/watch?v=ThLfHtoEe1I) · [당근 SERVER 밋업 2회](../events/2023-daangn-server-2.md) · 20분
+- [이벤트 소싱을 활용해 확장 가능한 사내 플랫폼 만들기](https://www.youtube.com/watch?v=jTl9WUHDuBc) · [당근 SERVER 밋업 2회](../events/2023-daangn-server-2.md) · 29분
+- [1,800만이 쓰는 서비스 운영하기](https://www.youtube.com/watch?v=hzWkKb2lAno) · [당근 SERVER 밋업 2회](../events/2023-daangn-server-2.md) · 30분
 - [모던 프론트엔드 개발자가 꼭 알아야 할 서버리스 서비스들](https://www.youtube.com/watch?v=JJYgWMUiT0Y) · 윤창현, Granter · [AWS Community Day 2023 - Seoul](../events/2023-awscd.md) · 32분
 - [쌤(SAM)! 도와주세요! - AWS SAM과 LocalStack을 활용하여 로컬에서 서버리스앱 테스트](https://www.youtube.com/watch?v=tlXrdc-9MAc) · 이태현, AUSG · [AWS Community Day 2023 - Seoul](../events/2023-awscd.md) · 38분
 - [서버리스에서 부하 테스트 목적과 실제 사례 기반 모범 사례 소개](https://www.youtube.com/watch?v=SV0Af8G7TLU) · 김선우, Serverless Operations · [AWS Community Day 2023 - Seoul](../events/2023-awscd.md) · 28분
@@ -240,6 +256,7 @@
 - [In-Memory Data Grid 기반 Smart Factory 아키텍처링 연구 사례](https://www.youtube.com/watch?v=sPgtgGZdInA) · 박재승 · [데보션 9월 Tech 세미나 · In-Memory Data Grid 기반 Smart Factory 아키텍처링 연구 사례](../events/2023-devocean-seminar-09.md) · 1시간 23분
 - [신뢰성 있는 카프카 애플리케이션을 만드는 3가지 방법](https://www.youtube.com/watch?v=7_VdIFH6M6Q) · 최원영 Cory · [kakao tech meet 제3회](../events/2023-kakao-tech-meet-3.md) · 23분
 - [폭증하는 카카오톡 트래픽에 대처하는 방법](https://www.youtube.com/watch?v=U905BeDQ_BA) · 신성열 Tomo · [kakao tech meet 제3회](../events/2023-kakao-tech-meet-3.md) · 23분
+- [오픈소스 기반의 OpenMSA 서비스 Ubuntu 22.04](https://www.youtube.com/watch?v=wS-F50pxtAM) · [UbuCon Korea 2023](../events/2023-ubucon-korea.md) · 30분
 - [행정동을 법정동으로, 배민 지리 체계 프로젝트 살펴보기](https://www.youtube.com/watch?v=2OKljT1tKA4) · 김효건 · [우아한테크세미나 · 행정동을 법정동으로, 배민 지리 체계 프로젝트 살펴보기](../events/2023-woowa-seminar-geo.md) · 1시간 16분
 - [우리는 이렇게 모듈을 나눴어요: 멀티 모듈을 설계하는 또 다른 관점](https://www.youtube.com/watch?v=uvG-amw2u2s) · [인프콘 2023](../events/2023-infcon.md) · 36분
 - [스프링과 함께 더 나은 개발자 되기](https://www.youtube.com/watch?v=iDkz0YH_EG4) · [인프콘 2023](../events/2023-infcon.md) · 48분
@@ -319,6 +336,7 @@
 - [GraphQL 잘 쓰고 계신가요? (Production-ready GraphQL)](https://www.youtube.com/watch?v=9G2vT4C4sAY) · 오제관, 권기범 · [DEVIEW 2023](../events/2023-deview.md) · 31분
 - [네이버 스케일로 카프카 컨슈머 사용하기](https://www.youtube.com/watch?v=OxMdru93E6k) · 이동진 · [DEVIEW 2023](../events/2023-deview.md) · 50분
 - [살아남아야 하니까, 코틀린](https://www.youtube.com/watch?v=UxnZdBNu6mw) · [Kotlin & Spring 네트워킹 밋업 (인프런 × 원티드)](../events/2023-inflearn-wanted-meetup.md) · 22분
+- [pub/sub 기능을 활용하여 로컬 캐시 동기화하기](https://www.youtube.com/watch?v=fkawNG5msGU) · 조한서 · [제3회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-3.md) · 25분
 - [배민송년회 퀴즈 서비스, 한 달 안에 만들기](https://www.youtube.com/watch?v=nbVF9LzIQMo) · [1월 우아한테크세미나 · 배민송년회 퀴즈 서비스, 한 달 안에 만들기](../events/2023-woowa-seminar-01.md) · 1시간 35분
 - [천만 사용자를 위한 서버리스 기반 클라우드 아키텍처 구성하기](https://www.youtube.com/watch?v=RkB1OtJR1ag) · 윤석찬 · [AWS Builders 온라인 시리즈 2023](../events/2023-aws-builders-online.md) · 34분
 - [Serverless VS Server-based: 나에게 맞는 아키텍처 찾기](https://www.youtube.com/watch?v=91G0JpuF6Sc) · 이수지 · [AWS Builders 온라인 시리즈 2023](../events/2023-aws-builders-online.md) · 31분
@@ -356,6 +374,8 @@
 - [11번가 전시 플랫폼 3총사](https://www.youtube.com/watch?v=YI2cSTiCPTU) · 김 훈 · [11번가 TechTalk 2022](../events/2022-11st-techtalk.md) · 11분
 - ['T 멤버십 - SK pay' 오프라인 결제 확장 콜라보](https://www.youtube.com/watch?v=wR_PR8qomJQ) · 임성용 · [11번가 TechTalk 2022](../events/2022-11st-techtalk.md) · 18분
 - [마이데이터 서비스 개선을 위한 EDA 도입기](https://www.youtube.com/watch?v=vf3oaOE2htY) · 이용진 · [11번가 TechTalk 2022](../events/2022-11st-techtalk.md) · 18분
+- [FastAPI 고군분투기-Forklift](https://www.youtube.com/watch?v=TPKnCftcml0) · 권강민 · [Lablup Conf 2nd](../events/2022-lablup-conf.md) · 33분
+- [비동기 작업의 가시성 향상을 통한 프로덕션 이슈 디버그하기](https://www.youtube.com/watch?v=DI5tEKQyAQA) · 김준기 · [Lablup Conf 2nd](../events/2022-lablup-conf.md) · 29분
 - [주니어 개발자의 Node.js 코드 변천사 (feat.랠릿)](https://www.youtube.com/watch?v=dRzYpXXFWKc) · 이소연 · [인프런 퇴근길 밋업 #01 Node.js](../events/2022-inflearn-meetup-01.md) · 20분
 - [Shall we NestJS?](https://www.youtube.com/watch?v=VseKP_r28Go) · 남병관 · [인프런 퇴근길 밋업 #01 Node.js](../events/2022-inflearn-meetup-01.md) · 22분
 - [Node.js에서 CPU-Intensive한 코드를 찾아내는 방법](https://www.youtube.com/watch?v=ZeRJycLzh1g) · 김경덕 · [인프런 퇴근길 밋업 #01 Node.js](../events/2022-inflearn-meetup-01.md) · 20분
@@ -715,4 +735,4 @@
 
 ---
 
-다른 주제: [AI (1283)](./ai.md) · [프론트엔드 (269)](./frontend.md) · [모바일 (367)](./mobile.md) · [인프라·DevOps (1161)](./infra-devops.md) · [데이터 (501)](./data.md) · [보안 (281)](./security.md) · [게임 (352)](./game.md) · [디자인·기획 (106)](./design-product.md) · [문화·커리어 (397)](./culture-career.md) · [기타 (578)](./etc.md)
+다른 주제: [AI (1420)](./ai.md) · [프론트엔드 (295)](./frontend.md) · [모바일 (377)](./mobile.md) · [인프라·DevOps (1236)](./infra-devops.md) · [데이터 (515)](./data.md) · [보안 (300)](./security.md) · [게임 (401)](./game.md) · [디자인·기획 (112)](./design-product.md) · [문화·커리어 (419)](./culture-career.md) · [기타 (601)](./etc.md)

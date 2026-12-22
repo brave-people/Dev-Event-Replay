@@ -1,8 +1,8 @@
 # 게임 세션 다시보기
 
-> [← 행사 목록](../README.md) · 세션 352개
+> [← 행사 목록](../README.md) · 세션 401개
 
-> [2026년 (42)](#2026년) · [2025년 (86)](#2025년) · [2023년 (36)](#2023년) · [2022년 (83)](#2022년) · [2021년 (54)](#2021년) · [2020년 (51)](#2020년)
+> [2026년 (91)](#2026년) · [2025년 (86)](#2025년) · [2023년 (36)](#2023년) · [2022년 (83)](#2022년) · [2021년 (54)](#2021년) · [2020년 (51)](#2020년)
 
 ## 2026년
 
@@ -48,6 +48,55 @@
 - [Unity의 AI 도구를 활용한 프로덕션 규모 확장](https://www.youtube.com/watch?v=KOCMUNpn5ZI) · Maxime Plantady, Hugo van Heuven · [Unite Seoul 2026](../events/2026-unite-seoul.md) · 37분
 - [The Unity Roadmap](https://www.youtube.com/watch?v=M3ncIGe4s-0) · James Stone, Jason Mann, Chris Harden, Rambod Kermanizadeh · [Unite Seoul 2026](../events/2026-unite-seoul.md) · 1시간 0분
 - [Unite Seoul 2026 키노트 생중계](https://www.youtube.com/watch?v=GvxxKlYflss) · [Unite Seoul 2026](../events/2026-unite-seoul.md) · 1시간 33분
+- [서로 다른 게임을 동시에 개발한다는 것](https://www.youtube.com/watch?v=Phlt7BQop6I) · 박용현, 이경혁 · [NDC26](../events/2026-ndc.md) · 1시간 1분
+- [내가 플레이하고 싶었던 게임을 만든다 - 한국 작가주의 PD의 라이브 서비스 운영기](https://www.youtube.com/watch?v=IDsL2xUFH9c) · 김용하, 김지훈, 정우철 · [NDC26](../events/2026-ndc.md) · 1시간 16분
+- [AI가 10배 빠른 시대, 성장을 멈출 이유는 없다 - 성장을 문제로 보는 사람만이 AI 시대를 주도한다](https://www.youtube.com/watch?v=qs-cOMf_Fbk) · 김태훈, 이용욱 · [NDC26](../events/2026-ndc.md) · 1시간 5분
+- [Machine Learning Implementation - The Case of Embark Games](https://www.youtube.com/watch?v=_Zioz4dqtUU) · Martin Singh-Blom · [NDC26](../events/2026-ndc.md) · 44분
+- [광고 성과를 과학적으로 측정하는 방법](https://www.youtube.com/watch?v=nufn_w0ZpBw) · 권혁구 · [NDC26](../events/2026-ndc.md) · 38분
+- [메이플스토리 월드 자체 LLM 단풍 개발기](https://www.youtube.com/watch?v=K8hE1t2aDhw) · 한지성 · [NDC26](../events/2026-ndc.md) · 32분
+- [5천만 명이 매일 여는 앱의 비밀 - 앱이 너무 재미없어서 게임처럼 만들었더니 초록 부엉이가 인터넷을 점령했다](https://www.youtube.com/watch?v=raE-RVUX3nQ) · 마주연 · [NDC26](../events/2026-ndc.md) · 26분
+- [\[AI는 스토리텔링의 꿈을 꾸는가?\] 게임 내러티브 기획에서 생성형 AI 활용과 인간의 재미 판단](https://www.youtube.com/watch?v=cifu-m73gkU) · 이지영 · [NDC26](../events/2026-ndc.md) · 32분
+- [The Art Content Production of Arc Raiders](https://www.youtube.com/watch?v=tOd0cs1rfJg) · Ivar Dahlberg, Michael Anderson · [NDC26](../events/2026-ndc.md) · 36분
+- ['오딘', '카르누타', '아브라카후' 사례로 보는 보드게임 코어 메커니즘 디자인](https://www.youtube.com/watch?v=brUAfP_J6yc) · 김건희 · [NDC26](../events/2026-ndc.md) · 35분
+- [\[인사이트 파인더\] 유저 리서치 3주를 30분으로 - AI에게 맡길 것과 맡기지 않을 것](https://www.youtube.com/watch?v=lnOu1QRbINs) · 이세왕 · [NDC26](../events/2026-ndc.md) · 32분
+- [\[마비노기 모바일\]의 카메라 시스템 설계도 - 독자적인 컴포넌트 시스템 위에서 다시 구현하는 3D 게임 카메라 시스템 설계](https://www.youtube.com/watch?v=b8lj_NKmMBU) · 정찬우 · [NDC26](../events/2026-ndc.md) · 36분
+- [AI와 함께하는 데이터 엔지니어링 - 생산성을 확장하는 실전 이야기](https://www.youtube.com/watch?v=Rord5WlkOPc) · 이승철 · [NDC26](../events/2026-ndc.md) · 24분
+- [또 마지막에 부르셨네요 - 사운드가 항상 늦게 등장하게 되는 개발 구조의 이야기](https://www.youtube.com/watch?v=TaSsfZRBh-s) · 최희조 · [NDC26](../events/2026-ndc.md) · 33분
+- [코더를 넘어 프로그래머로 - 주니어 개발자가 팀의 신뢰를 얻는 방법](https://www.youtube.com/watch?v=WZXaxTHgz8E) · 최호영 · [NDC26](../events/2026-ndc.md) · 33분
+- [AI 시대, Farmer는 어떻게 진화하는가? - 게임 산업의 또 다른 플레이어, 작업장의 경제 구조와 대응 전략](https://www.youtube.com/watch?v=9o6u9Yazwgk) · 김학수 · [NDC26](../events/2026-ndc.md) · 26분
+- [내가 만드는 시스템이 무엇을 말하고 있는가 - 림월드 이데올로기가 던지는 질문](https://www.youtube.com/watch?v=u6Z2oRoK5Fs) · 이경혁 · [NDC26](../events/2026-ndc.md) · 1시간 8분
+- [AI 시대, 넥슨은 데이터로 무엇을 준비하는가](https://www.youtube.com/watch?v=1Mkh9ejfqqY) · 류청훈, 배준영, 임진식 · [NDC26](../events/2026-ndc.md) · 1시간 11분
+- [The Art of Sound, 소리를 만드는 사람들의 이야기](https://www.youtube.com/watch?v=Erg1AL2U3P0) · 김민정, 임준현, 이창현 · [NDC26](../events/2026-ndc.md) · 45분
+- [data@embark - How we track and analyze every bullet fired in our games](https://www.youtube.com/watch?v=_mK95ufpiR0) · Mattias Andersson · [NDC26](../events/2026-ndc.md) · 27분
+- [How Google DeepMind is Advancing AI Research with Video Games](https://www.youtube.com/watch?v=ucNgTr87ntk) · Alexandre Moufarek · [NDC26](../events/2026-ndc.md) · 35분
+- [내가 미소녀 목소리를 만들 수 있을 리 없잖아, 무리무리! (※무리가 아니었다?!) - SBV2 오픈소스를 활용한 한국어/일본어 TTS 모델 개발기](https://www.youtube.com/watch?v=nJAddd5KQS4) · 김명지 · [NDC26](../events/2026-ndc.md) · 35분
+- [어이쿠 손이 미끄러져 스킵해 버렸네 - 숏폼 시대의 \[마비노기 모바일\] 메인 퀘스트 제작기](https://www.youtube.com/watch?v=O2UOWdz4lxE) · 김혜진, 조설빈 · [NDC26](../events/2026-ndc.md) · 41분
+- [음성에서 표정으로 - 생성AI를 이용한 얼굴 애니메이션 제작 효율화](https://www.youtube.com/watch?v=fYPje0NU0tc) · 장한용 · [NDC26](../events/2026-ndc.md) · 32분
+- [당신이 AI에게 리뷰를 맡긴다면 - 시네마틱 제작 파이프라인에서 실험한 AI 리뷰의 가능성과 경계](https://www.youtube.com/watch?v=R648tl9gTJk) · 진승범 · [NDC26](../events/2026-ndc.md) · 29분
+- [\[메이플스토리M\] DevSecOps 전환기 - 라이브 게임을 멈추지 않고 바꾸는 비법](https://www.youtube.com/watch?v=AuXcp-yD3C4) · 김준원, 김희수 · [NDC26](../events/2026-ndc.md) · 44분
+- [랜덤에서 재미를 추구하면 안 되는 걸까 - \[블루 아카이브\] 보스 개선 포스트 모템](https://www.youtube.com/watch?v=7vhLSH3NKJA) · 서정우 · [NDC26](../events/2026-ndc.md) · 29분
+- [\[셰이프 오브 드림즈\] 유저 피드백과 데이터로 "재미" 깎는 법](https://www.youtube.com/watch?v=uMF4bumoyHg) · 심은섭 · [NDC26](../events/2026-ndc.md) · 28분
+- [\[퍼스트 디센던트\] 시네마틱에서 후디니 활용하기](https://www.youtube.com/watch?v=C5vOTiWzZZ4) · 김준영 · [NDC26](../events/2026-ndc.md) · 27분
+- [기술 면접은 무엇을 평가 하는가 "이 정도면 충분하다고 생각했습니다" (면접 전까지는)](https://www.youtube.com/watch?v=iMU8CBaLOW8) · 오윤호 · [NDC26](../events/2026-ndc.md) · 38분
+- [별을 잇다 - SPICA : 쌍성에서 우주까지, 게임서버의 진화](https://www.youtube.com/watch?v=DSQEJ9IA4SI) · 장주한 · [NDC26](../events/2026-ndc.md) · 30분
+- [\[메이플스토리 유니버스\] 자유와 책임의 딜레마 - Permissioned 체인이 만든 역설](https://www.youtube.com/watch?v=Hy3M1cKWyEE) · 류기혁 · [NDC26](../events/2026-ndc.md) · 45분
+- [복잡한 게임에 자동화 테스트 하기 - \[퍼스트 디센던트\] 맞춤 Auto Play Test tool 제작기](https://www.youtube.com/watch?v=EDarROsi23w) · 강장훈 · [NDC26](../events/2026-ndc.md) · 32분
+- [Steam 데이터로 읽는 유저와 시장 - 데이터 기반 전략 수립](https://www.youtube.com/watch?v=5mslb8r9ob0) · 서순기 · [NDC26](../events/2026-ndc.md) · 34분
+- [1개월 걸리던 광고, 하루 만에 완성하기 - AI 파이프라인이 만든 30배 생산성 혁명](https://www.youtube.com/watch?v=akCDMuZB0wk) · 최인선 · [NDC26](../events/2026-ndc.md) · 18분
+- [넥슨과 크래프톤의 AX 여정 - 무엇을 시도하고 무엇을 포기했나](https://www.youtube.com/watch?v=nbS_8eZLWLA) · 강덕원, 임경영, 김상균 · [NDC26](../events/2026-ndc.md) · 1시간 10분
+- [연결의 시대, 게임은 어디로 가는가 - 게이머의 일상에 접속하다](https://www.youtube.com/watch?v=q0FsvZAKidw) · 채정원, 김성회, 차우진 · [NDC26](../events/2026-ndc.md) · 1시간 15분
+- [\[AI 서치\] 대시보드를 넘어 에이전트로 - 게임 데이터 분석의 새로운 패러다임](https://www.youtube.com/watch?v=wHlgL4ifUeE) · 김서연 · [NDC26](../events/2026-ndc.md) · 44분
+- [\[블루 아카이브\] 포스트 모템 - 게임 디렉터의 관점에서](https://www.youtube.com/watch?v=cInypDKij5I) · 차민서 · [NDC26](../events/2026-ndc.md) · 31분
+- [바이브코딩으로 오픈월드 게임 개발용 인터렉티브 맵을 만들기까지](https://www.youtube.com/watch?v=alQozWLJKm8) · 김기진 · [NDC26](../events/2026-ndc.md) · 38분
+- [코드 리뷰부터 지식 자산화까지 게임 코드베이스를 위한 AI - CodeOnBoard](https://www.youtube.com/watch?v=Fm5tA66QFkI) · 진현호 · [NDC26](../events/2026-ndc.md) · 37분
+- [\[로블록스\] UGC로 성장하는 생태계](https://www.youtube.com/watch?v=fTbgtICzibg) · 성주현, 고명재 · [NDC26](../events/2026-ndc.md) · 31분
+- [게임과 AI 에이전트 그리고 온체인 경제 - 다음 10년의 신뢰 아키텍처](https://www.youtube.com/watch?v=3_GSEtCWBBI) · 김서준 · [NDC26](../events/2026-ndc.md) · 37분
+- [압도적 강자와 팀플레이의 공존 - 무한 성장 구조의 MMORPG에서 집단 전투 만들기](https://www.youtube.com/watch?v=MNxyuuQmbj4) · 이광호 · [NDC26](../events/2026-ndc.md) · 19분
+- [레거시에서 플랫폼으로 - NEXON Replay가 사랑받던 IP를 되살리는 법](https://www.youtube.com/watch?v=zySAEeh_L18) · 오세형 · [NDC26](../events/2026-ndc.md) · 28분
+- [아는 만큼 아낀다 - 클라우드 서비스를 깊이 파고들어 데이터 적재 비용 80% 줄인 이야기](https://www.youtube.com/watch?v=aXL-9ZD51WM) · 김준성 · [NDC26](../events/2026-ndc.md) · 20분
+- [최신 언리얼 엔진의 GPU 프로파일링과 크래시 디버깅](https://www.youtube.com/watch?v=dFNzbpwC1bo) · 박창현 · [NDC26](../events/2026-ndc.md) · 40분
+- [언리얼 카툰 렌더링을 활용한 2D 애니메이션 제작기](https://www.youtube.com/watch?v=6OAodY70FpM) · 이재홍 · [NDC26](../events/2026-ndc.md) · 33분
+- [차세대 카툰 렌더링을 위한 언리얼 엔진 카툰 스타터팩](https://www.youtube.com/watch?v=bxhikuYJ5tg) · 윤주성 · [NDC26](../events/2026-ndc.md) · 39분
 
 ## 2025년
 
@@ -376,4 +425,4 @@
 
 ---
 
-다른 주제: [AI (1283)](./ai.md) · [백엔드 (682)](./backend.md) · [프론트엔드 (269)](./frontend.md) · [모바일 (367)](./mobile.md) · [인프라·DevOps (1161)](./infra-devops.md) · [데이터 (501)](./data.md) · [보안 (281)](./security.md) · [디자인·기획 (106)](./design-product.md) · [문화·커리어 (397)](./culture-career.md) · [기타 (578)](./etc.md)
+다른 주제: [AI (1420)](./ai.md) · [백엔드 (702)](./backend.md) · [프론트엔드 (295)](./frontend.md) · [모바일 (377)](./mobile.md) · [인프라·DevOps (1236)](./infra-devops.md) · [데이터 (515)](./data.md) · [보안 (300)](./security.md) · [디자인·기획 (112)](./design-product.md) · [문화·커리어 (419)](./culture-career.md) · [기타 (601)](./etc.md)

@@ -1,16 +1,19 @@
 # 데이터 세션 다시보기
 
-> [← 행사 목록](../README.md) · 세션 501개
+> [← 행사 목록](../README.md) · 세션 515개
 
-> [2026년 (33)](#2026년) · [2025년 (67)](#2025년) · [2024년 (53)](#2024년) · [2023년 (78)](#2023년) · [2022년 (124)](#2022년) · [2021년 (101)](#2021년) · [2020년 (37)](#2020년) · [2019년 (7)](#2019년) · [2018년 (1)](#2018년)
+> [2026년 (36)](#2026년) · [2025년 (68)](#2025년) · [2024년 (55)](#2024년) · [2023년 (82)](#2023년) · [2022년 (128)](#2022년) · [2021년 (101)](#2021년) · [2020년 (37)](#2020년) · [2019년 (7)](#2019년) · [2018년 (1)](#2018년)
 
 ## 2026년
 
+- [비 오는 날, 배민은 라이더를 어떻게 모을까?](https://www.youtube.com/watch?v=ln7gOMqM2J8) · 신성찬, 주가람 · [우아콘 2026](../events/2026-woowacon.md) · 37분
+- [AI 시대, 데이터 분석가의 일하는 방식은 이렇게 변했습니다](https://www.youtube.com/watch?v=fWxOJZl1jaE) · 박준용, 김신성, 김남희 · [우아콘 2026](../events/2026-woowacon.md) · 36분
 - [차세대 로깅 플랫폼 구축기: 일 41TB, 200억 건 로그를 Clickstack으로 실시간 처리하기](https://www.youtube.com/watch?v=hjc_5C_5p1M) · 정혜연, 백수현 · [if(kakao)26](../events/2026-ifkakao.md) · 24분
 - ["이 데이터, 지금 바로 써도 됩니까?" 통제가 아니라 측정 : 리스크 스코어와 유틸리티 스코어로 전사 카탈로그를 평가하는 카카오의 데이터 거버넌스](https://www.youtube.com/watch?v=piWtLVZNA3o) · 백승원, 김승찬 · [if(kakao)26](../events/2026-ifkakao.md) · 24분
 - [Meaning as Code: Data Mesh와 AI를 연결하는 시맨틱·온톨로지 레이어](https://www.youtube.com/watch?v=iwyK9nnRQQs) · 최지은, 변수현 · [if(kakao)26](../events/2026-ifkakao.md) · 28분
 - [옮기는 것보다 증명이 어렵다: 클레임 검색 색인을 CDC 로 바꾸고 검증한 기록](https://www.youtube.com/watch?v=L_yUxc_980A) · 신호석 · [if(kakao)26](../events/2026-ifkakao.md) · 20분
 - [폴링으로 잘 돌아가는데, 왜 바꿨을까: 카카오워크 검색 색인 파이프라인의 CDC 전환기](https://www.youtube.com/watch?v=mRhHzQhTy-A) · 김승현 · [if(kakao)26](../events/2026-ifkakao.md) · 23분
+- [데이터 분석 못하는 사람 0명 만들기](https://www.youtube.com/watch?v=sqpsbMln6Sg) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 8분
 - [Dagster Asset으로 만드는 검증 가능한 데이터 파이프라인](https://www.youtube.com/watch?v=LfH2oAtPcLs) · 박래철 · [PyCon Korea 2026](../events/2026-pycon.md) · 18분
 - [Sleep&Sleep 채널 통합 데이터 대시보드](https://www.youtube.com/watch?v=yVuK4udOC9s) · 스초생 팀 · [제24회 보아즈(BOAZ) 빅데이터 컨퍼런스](../events/2026-boaz-24.md) · 10분
 - [HEART](https://www.youtube.com/watch?v=yzd4ZS24pRw) · Cachemere 팀 · [제24회 보아즈(BOAZ) 빅데이터 컨퍼런스](../events/2026-boaz-24.md) · 12분
@@ -43,6 +46,7 @@
 ## 2025년
 
 - [SmartThings, 빅데이터 DB 교체 여정 ‘데이터 혁신의 어드벤처’](https://www.youtube.com/watch?v=gnUbacD6bGI) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 22분
+- [AI를 위한 '데이터 파이프라인' 이란?](https://www.youtube.com/watch?v=q068YN8OTYk) · 엄상렬, Snowflake · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 10분
 - [물과 실험은 셀프입니다: 대규모 검색 서비스의 셀프서브 프로세스 정착기](https://www.youtube.com/watch?v=cw_gCB8TxrY) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 29분
 - [하루 수백억 건을 처리하는 똑똑한 로그 파이프라인 만들기: 비용·성능·안정성 삼박자](https://www.youtube.com/watch?v=19l5JrbUWWs) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 29분
 - [IDC Seamless HDFS: IDC의 한계를 넘어 도달한 데이터 통합의 세계](https://www.youtube.com/watch?v=1h4k_Dbt0t8) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 39분
@@ -113,6 +117,7 @@
 ## 2024년
 
 - [페어프로그래밍으로 실시간 데이터 복제 오픈소스 기여하기](https://www.youtube.com/watch?v=YYSYG5uVVK8) · 장동욱 (Debezium LAB) · [모두콘 2024](../events/2024-moducon.md) · 17분
+- [데이터 시각화를 통한 Insight 얻기](https://www.youtube.com/watch?v=Og3mEL2a6Mo) · 김채원, 염정 · [제7회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-7.md) · 34분
 - [Building a robust feature platform for data-powered recommendations (GBL208)](https://www.youtube.com/watch?v=aciRo1geadk) · [AWS re:Invent 2024 한국어 강연](../events/2024-aws-reinvent-korean.md) · 19분
 - [AI와 함께하는 빅데이터 카탈로그 : 데이터 검색 및 활용의 혁신](https://www.youtube.com/watch?v=I9hfE1kpEh0) · [삼성 개발자 콘퍼런스 코리아 2024](../events/2024-sdc-korea.md) · 20분
 - [삼성 계정 개인정보는 언제나 맑음: Kafka 와 함께하는 개인정보 암호화 및 스키마 전환](https://www.youtube.com/watch?v=8gFoufW2nvQ) · [삼성 개발자 콘퍼런스 코리아 2024](../events/2024-sdc-korea.md) · 25분
@@ -136,6 +141,7 @@
 - [ClickHouse로 토스증권 랭킹 서비스 구조 개선하기](https://www.youtube.com/watch?v=8P2OL7cwFEU) · [SLASH 24](../events/2024-slash.md) · 17분
 - [전천후 데이터 분석을 위한 DW 설계 및 운영하기](https://www.youtube.com/watch?v=MWDVBZycou4) · [SLASH 24](../events/2024-slash.md) · 25분
 - [오픈소스로 Hadoop 클러스터 구축하기](https://www.youtube.com/watch?v=4BcSVF4bLtU) · [SLASH 24](../events/2024-slash.md) · 21분
+- [SQL로 프로일잘러가 되는 길, LENS](https://www.youtube.com/watch?v=626aWY3enAk) · 우원 · [제6회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-6.md) · 35분
 - [제품 성장 단계에 따른 지표 찾기 여정](https://www.youtube.com/watch?v=axZLFQjrFKM) · [인프콘 2024](../events/2024-infcon.md) · 42분
 - [혹시 당신은 데이터를 모르는 백엔드 개발자 인가요?](https://www.youtube.com/watch?v=zn9-Mjp9jxo) · [인프콘 2024](../events/2024-infcon.md) · 33분
 - [SQL과 Jira 티켓 생성 슬랙봇 제작기](https://www.youtube.com/watch?v=0w6unWDvL1U) · 최종원 · [데이터야놀자 2024](../events/2024-datayanolja.md) · 26분
@@ -212,6 +218,7 @@
 - [Data Platform on NHN Cloud](https://www.youtube.com/watch?v=smVPohvQmQQ) · [NHN Cloud make IT 2023](../events/2023-nhn-make-it.md) · 42분
 - [AI 환경에서의 Data 관리 및 저장소 설계](https://www.youtube.com/watch?v=MkDZbabUuas) · [NHN Cloud make IT 2023](../events/2023-nhn-make-it.md) · 45분
 - [은행 데이터플랫폼 오픈소스로 전환하기](https://www.youtube.com/watch?v=RjsG-zKMuX8) · [SLASH 23](../events/2023-slash.md) · 21분
+- [차량 데이터 기반으로 도로 이상상태 고객에게 알림하기](https://www.youtube.com/watch?v=VKtJdhMipT0) · [1st Softeer Tech Meet-up](../events/2023-softeer-tech-meetup-1.md) · 17분
 - [챗GPT와 오정보](https://www.youtube.com/watch?v=3t9nPopr0QA) · Misinformation · [Seoul R Meetup 2023](../events/2023-seoul-r-meetup.md) · 38분
 - [Snowflake: 모든 데이터 워크로드를 위한 하나의 클라우드 데이터 플랫폼](https://www.youtube.com/watch?v=Vkc23br0o1k) · 이학수 이사, 스노우플레이크 · [AWS Summit Seoul 2023](../events/2023-aws-summit.md) · 31분
 - [SOCAR는 어떻게 2만대의 차량을 운영할까?: IoT Data의 수집부터 분석까지](https://www.youtube.com/watch?v=gZElFqytfac) · 조현수, 강명구, 안재홍 · [AWS Summit Seoul 2023](../events/2023-aws-summit.md) · 38분
@@ -240,6 +247,9 @@
 - [Global Grid System(H3)를 이용한 Last Mile 분야의 공간데이터 관리와 Mapping](https://www.youtube.com/watch?v=-z3DkQ2zrB4) · 손진, 전한샘 · [DEVIEW 2023](../events/2023-deview.md) · 32분
 - [Noir: 메일검색 서버를 반의 반으로 줄여준 신규 검색엔진 제작기](https://www.youtube.com/watch?v=23_tNjIzUPM) · 이창현, 신우진 · [DEVIEW 2023](../events/2023-deview.md) · 37분
 - [SCDF로 하루 N만곡 이상 VIBE 메타 데이터 실시간으로 적재하기!](https://www.youtube.com/watch?v=eXZ3W7zlpmk) · 김대성 · [DEVIEW 2023](../events/2023-deview.md) · 50분
+- [KAFKA 스터디 모임 소개](https://www.youtube.com/watch?v=x9Z4tL5zEM8) · 고승범 · [제3회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-3.md) · 21분
+- [Kafka MirrorMaker로 카오스 엔지니어링 맛보기!](https://www.youtube.com/watch?v=hkmyi6hpa1Y) · 황한희 · [제3회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-3.md) · 26분
+- [KafkaAdminClient API를 이용한 kafka Managing 서비스 개발](https://www.youtube.com/watch?v=e1gOiRDFjKo) · 이상헌 · [제3회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-3.md) · 19분
 - [실시간 데이터를 이용한 Elasticsearch 클러스터 최적화](https://www.youtube.com/watch?v=gzjbv3yRr6U) · 중고책나라 팀 · [제17회 보아즈(BOAZ) 빅데이터 컨퍼런스](../events/2023-boaz-17.md) · 21분
 - [스니커즈 중심의 리셀 시장 및 플랫폼 KREAM 분석](https://www.youtube.com/watch?v=4G0Rzg0AjO4) · 나만없어범고래 팀 · [제17회 보아즈(BOAZ) 빅데이터 컨퍼런스](../events/2023-boaz-17.md) · 19분
 - [아이디어스 작가를 위한 비지니스 대시보드](https://www.youtube.com/watch?v=d0YN4iBLfKQ) · 굿아이디어스 팀 · [제17회 보아즈(BOAZ) 빅데이터 컨퍼런스](../events/2023-boaz-17.md) · 18분
@@ -305,6 +315,9 @@
 - [데이터로 비즈니스 급속 성장 부스터 달기](https://www.youtube.com/watch?v=3Iy6lyzN71w) · [SOCAR DATA MeetUp 2022](../events/2022-socar-data-meetup.md) · 18분
 - [데이터로 고객 경험 개선하기](https://www.youtube.com/watch?v=pfyx7iR7vk0) · [SOCAR DATA MeetUp 2022](../events/2022-socar-data-meetup.md) · 16분
 - [기술로 쏘카의 핵심 비즈니스 문제 해결하기](https://www.youtube.com/watch?v=MmiNg7M19Lw) · [SOCAR DATA MeetUp 2022](../events/2022-socar-data-meetup.md) · 11분
+- [쏘카 데이터 엔지니어가 말하는 Airflow 고도화](https://www.youtube.com/watch?v=Id6lKhtAW7U) · [프로그래머스 데이터 엔지니어링 컨퍼런스](../events/2022-programmers-de-conference-1.md) · 24분
+- [뱅크샐러드 데이터 엔지니어의 눈물! 호락호락하지 않은 공공데이터와의 전쟁](https://www.youtube.com/watch?v=NYUjHSt654s) · [프로그래머스 데이터 엔지니어링 컨퍼런스](../events/2022-programmers-de-conference-1.md) · 22분
+- [노을 데이터 엔지니어의 데이터 기반 의사 결정 가능한 환경을 처음부터 만들 때 일어나는 일](https://www.youtube.com/watch?v=WJJ9OB4X7os) · [프로그래머스 데이터 엔지니어링 컨퍼런스](../events/2022-programmers-de-conference-1.md) · 29분
 - [IoT 데이터 스트리밍](https://www.youtube.com/watch?v=yLjJzKbWSxo) · [SOCAR Tech Summit 2022](../events/2022-socar-tech-summit.md) · 22분
 - [CloudTrail To OpenSearch](https://www.youtube.com/watch?v=QJLXZOEfSPE) · [SOCAR Tech Summit 2022](../events/2022-socar-tech-summit.md) · 17분
 - [데이터 시각화와 데이터 리터러시 Level UP](https://www.youtube.com/watch?v=PBDMcZZKrMk) · 강승일 · [데이터야놀자 2022](../events/2022-datayanolja.md) · 17분
@@ -324,6 +337,7 @@
 - [Data Engineering in Python](https://www.youtube.com/watch?v=rwZODfVBD-Q) · 한성민 · [파이콘 한국 2022](../events/2022-pycon.md) · 15분
 - [파이썬으로 실시간 데이터 처리를 시도해보자](https://www.youtube.com/watch?v=u8uzsZBFw0k) · 김태홍 · [파이콘 한국 2022](../events/2022-pycon.md) · 16분
 - [Openreview 분석 리뷰어들은 잘 될 연구의 떡잎을 알아볼까](https://www.youtube.com/watch?v=MqM2ROgWwhU) · 김기범 · [파이콘 한국 2022](../events/2022-pycon.md) · 14분
+- [KAFKA 한국 사용자 모임 소개](https://www.youtube.com/watch?v=cHaZvmhMi2E) · 고승범 · [제2회 데보션(DEVOCEAN) 테크 데이](../events/2022-devocean-techday-2.md) · 31분
 - [기술제품과 데이터를 통한 새로운 가치 발견](https://www.youtube.com/watch?v=qrnDPbMMezU) · 카카오모빌리티 이성우 · [NEMO 2022](../events/2022-nemo.md) · 11분
 - [이런 역량이 있다면 데이터 사이언티스트 도전해보세요! ⎮ 차현나](https://www.youtube.com/watch?v=vDjXHDq1v0U) · [SEF2022 Software Edu Fest](../events/2022-sef.md) · 21분
 - [데이터 과학을 공부하고 싶은 분들을 위한 강의 📊 ⎮ Tim Althoff (팀 알도프)](https://www.youtube.com/watch?v=SgsUKM3XZvc) · [SEF2022 Software Edu Fest](../events/2022-sef.md) · 20분
@@ -534,4 +548,4 @@
 
 ---
 
-다른 주제: [AI (1283)](./ai.md) · [백엔드 (682)](./backend.md) · [프론트엔드 (269)](./frontend.md) · [모바일 (367)](./mobile.md) · [인프라·DevOps (1161)](./infra-devops.md) · [보안 (281)](./security.md) · [게임 (352)](./game.md) · [디자인·기획 (106)](./design-product.md) · [문화·커리어 (397)](./culture-career.md) · [기타 (578)](./etc.md)
+다른 주제: [AI (1420)](./ai.md) · [백엔드 (702)](./backend.md) · [프론트엔드 (295)](./frontend.md) · [모바일 (377)](./mobile.md) · [인프라·DevOps (1236)](./infra-devops.md) · [보안 (300)](./security.md) · [게임 (401)](./game.md) · [디자인·기획 (112)](./design-product.md) · [문화·커리어 (419)](./culture-career.md) · [기타 (601)](./etc.md)

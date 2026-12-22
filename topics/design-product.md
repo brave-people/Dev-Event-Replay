@@ -1,12 +1,18 @@
 # 디자인·기획 세션 다시보기
 
-> [← 행사 목록](../README.md) · 세션 106개
+> [← 행사 목록](../README.md) · 세션 112개
 
-> [2026년 (2)](#2026년) · [2025년 (37)](#2025년) · [2024년 (31)](#2024년) · [2023년 (5)](#2023년) · [2022년 (11)](#2022년) · [2021년 (10)](#2021년) · [2020년 (9)](#2020년) · [2018년 (1)](#2018년)
+> [2026년 (8)](#2026년) · [2025년 (37)](#2025년) · [2024년 (31)](#2024년) · [2023년 (5)](#2023년) · [2022년 (11)](#2022년) · [2021년 (10)](#2021년) · [2020년 (9)](#2020년) · [2018년 (1)](#2018년)
 
 ## 2026년
 
+- [기획대로 안 움직이는 제품 기획하기: 배민 AI 검색 도입기](https://www.youtube.com/watch?v=0GeZBFcayMA) · 이서구, 손학영, 박세연 · [우아콘 2026](../events/2026-woowacon.md) · 35분
+- [시니어 디자이너는 코드를, 주니어 개발자는 협업을 고쳤다](https://www.youtube.com/watch?v=xkPN_PMzmNc) · 김선하, 성민제 · [우아콘 2026](../events/2026-woowacon.md) · 27분
+- [AI로 딴짓하는 디자인팀, 할짓하는 TF](https://www.youtube.com/watch?v=4crznEFjmXo) · 김효선, 최린아, 한상국, 조정상 · [우아콘 2026](../events/2026-woowacon.md) · 44분
 - [Kakao Playground: AI로 바꾼 디자이너의 일하는 방식](https://www.youtube.com/watch?v=DskTLNSkM0o) · 염수연, 김지선 · [if(kakao)26](../events/2026-ifkakao.md) · 19분
+- [Composable, But Designed.](https://www.youtube.com/watch?v=MQrh_mvY7dQ) · 공용준 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 30분
+- [어디까지 가능할까? PM이 해보는 직군 넘나들기](https://www.youtube.com/watch?v=P6jm55v0aw8) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 15분
+- [유저 문제, 진짜 해결됐나요?](https://www.youtube.com/watch?v=YDeKSaQeR6g) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 13분
 - [커뮤니티 라이브톡 \| 경도에서 감튀까지, 당근모임 붐은 온다!](https://www.youtube.com/watch?v=Vm4RKdg9tx4) · [2026 당근 채용 라이브톡](../events/2026-daangn-recruit-livetalk.md) · 1시간 0분
 
 ## 2025년
@@ -136,4 +142,4 @@
 
 ---
 
-다른 주제: [AI (1283)](./ai.md) · [백엔드 (682)](./backend.md) · [프론트엔드 (269)](./frontend.md) · [모바일 (367)](./mobile.md) · [인프라·DevOps (1161)](./infra-devops.md) · [데이터 (501)](./data.md) · [보안 (281)](./security.md) · [게임 (352)](./game.md) · [문화·커리어 (397)](./culture-career.md) · [기타 (578)](./etc.md)
+다른 주제: [AI (1420)](./ai.md) · [백엔드 (702)](./backend.md) · [프론트엔드 (295)](./frontend.md) · [모바일 (377)](./mobile.md) · [인프라·DevOps (1236)](./infra-devops.md) · [데이터 (515)](./data.md) · [보안 (300)](./security.md) · [게임 (401)](./game.md) · [문화·커리어 (419)](./culture-career.md) · [기타 (601)](./etc.md)

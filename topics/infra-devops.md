@@ -1,16 +1,33 @@
 # 인프라·DevOps 세션 다시보기
 
-> [← 행사 목록](../README.md) · 세션 1161개
+> [← 행사 목록](../README.md) · 세션 1236개
 
-> [2026년 (41)](#2026년) · [2025년 (159)](#2025년) · [2024년 (182)](#2024년) · [2023년 (267)](#2023년) · [2022년 (200)](#2022년) · [2021년 (170)](#2021년) · [2020년 (123)](#2020년) · [2019년 (15)](#2019년) · [2018년 (4)](#2018년)
+> [2026년 (64)](#2026년) · [2025년 (185)](#2025년) · [2024년 (188)](#2024년) · [2023년 (277)](#2023년) · [2022년 (209)](#2022년) · [2021년 (171)](#2021년) · [2020년 (123)](#2020년) · [2019년 (15)](#2019년) · [2018년 (4)](#2018년)
 
 ## 2026년
 
+- [장애를 보는 눈을 넓히다. SRE에서 AI 에이전트까지](https://www.youtube.com/watch?v=f3FJXf82C5c) · 이연수, 박민균 · [우아콘 2026](../events/2026-woowacon.md) · 35분
+- [AI 시대를 위한 옵저버빌리티와 보안](https://www.youtube.com/watch?v=rSKJUMdxSNM) · [Datadog Summit Seoul 2026](../events/2026-datadog-summit-seoul.md) · 45분
+- [금융 규제 환경에서 안전한 Observability](https://www.youtube.com/watch?v=5x-TlNrCos0) · [Datadog Summit Seoul 2026](../events/2026-datadog-summit-seoul.md) · 23분
 - ["카카오 데이터센터, 로봇과 만나다" 안정성 향상을 위한 고민과 운영 자동화 여정](https://www.youtube.com/watch?v=aRtM6AXG2n8) · 황해섭, 김혜영, 김완수 · [if(kakao)26](../events/2026-ifkakao.md) · 45분
 - [ClickHouse at Scale: Observability 플랫폼 운영에서 배운 것들](https://www.youtube.com/watch?v=SL06w0M2fbM) · 장석현, 김명준 · [if(kakao)26](../events/2026-ifkakao.md) · 23분
 - [사용자의 성공을 측정하는 SLO: 카카오 SLOdyssey](https://www.youtube.com/watch?v=KguYhxWZUp8) · 김성식 · [if(kakao)26](../events/2026-ifkakao.md) · 19분
 - [유휴 서버를 찾다가 Hybrid Cloud까지 갔습니다: 비용 가시화에서 Unit Economics를 향해가는 카카오의 FinOps 여정](https://www.youtube.com/watch?v=KnN0ganGhpk) · 백정태, 정원천 · [if(kakao)26](../events/2026-ifkakao.md) · 22분
 - [관측 경험을 연결하고, 분석 능력을 개방하다: AI가 바꾼 옵저버빌리티의 개발 방식과 사용 방식](https://www.youtube.com/watch?v=In-nHwHEA0Q) · 이강석 · [if(kakao)26](../events/2026-ifkakao.md) · 19분
+- [이슬라 소르나에서 공룡 기르기: 사내 멀티클라우드 IDP 이야기](https://www.youtube.com/watch?v=kVfOdATptPA) · 강시온 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 29분
+- [우리가 통제할 수 없는 인프라에 AI 플랫폼 배포하기](https://www.youtube.com/watch?v=aUDZCo7uruk) · 박종현 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 28분
+- [쿠버네티스에서의 GPU 활용 방법의 변화](https://www.youtube.com/watch?v=yC8XkwSVgsw) · 강대명 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 27분
+- [수십 분의 DB Failover를 수 초로 : Agent가 만든 130개의 PR](https://www.youtube.com/watch?v=Mpk5iSz1hIU) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 26분
+- [아무도 모르게 Elasticsearch 클러스터 마이그레이션하기](https://www.youtube.com/watch?v=IW84DNMFAmc) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 22분
+- [궁극의 CI 환경을 위한 여정 2 : 캐시 히트율 100%에 도전하다](https://www.youtube.com/watch?v=PTEZnscaSwE) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 25분
+- [코딩은 에이전트가 하는데 배포는 왜 제가 하죠? : CLI·MCP·Agent 실전 비교](https://www.youtube.com/watch?v=BL_PzxTtELM) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 23분
+- [EKS 노드를 재단하는 목수 : 당근의 Karpenter 도입 여정](https://www.youtube.com/watch?v=rmGEMwQIG-A) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 31분
+- [당근에서 값비싼 TPU를 효율적으로 활용하는 방법](https://www.youtube.com/watch?v=bK0vd8E8sC8) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 20분
+- [AI 시대의 옵저버빌리티 재설계 : Grafana를 걷어내고, 얼럿은 에이전트에게](https://www.youtube.com/watch?v=UV4-G58NLrw) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 25분
+- [당근 SRE의 eBPF 활용기 : 지나간 Alert의 원인을 찾다](https://www.youtube.com/watch?v=Wb6l9XTAKN8) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 29분
+- [GitHub Actions에서 정적 키를 없애는 과정 : feat. OIDC](https://www.youtube.com/watch?v=lEhFXFGYOMg) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 20분
+- [캐시가 서 말이라도 꿰어야 보배 : Redis to Valkey, 캐시 인프라 표준까지](https://www.youtube.com/watch?v=LXAkxqSmld4) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 23분
+- [우리는 왜 GitHub에서 GitHub로 옮겼나 : 개인 소유 계정에서 회사 관리 계정으로](https://www.youtube.com/watch?v=yRZ3MFZjwVc) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 31분
 - [OpenStack에서 Kubernetes까지: AI 인프라를 위한 GPU·NPU 구축 경험기](https://www.youtube.com/watch?v=xRFCYMfFfWc) · 신호철 · [KCD x Ceph x OpenInfra Day Korea 2026](../events/2026-kcodk.md) · 30분
 - [Petabyte에서 Exabyte까지, AI 규모의 스토리지 구축하기](https://www.youtube.com/watch?v=nkMK-ycc-j0) · 김정균 · [KCD x Ceph x OpenInfra Day Korea 2026](../events/2026-kcodk.md) · 34분
 - [디스크 사용률에 흔들리지 않는 BlueStore 최적화](https://www.youtube.com/watch?v=RX9diChAERc) · 박찬영 · [KCD x Ceph x OpenInfra Day Korea 2026](../events/2026-kcodk.md) · 23분
@@ -35,6 +52,12 @@
 - [AI가 경보 대응 엔지니어가 될 때까지 : 로그 해석과 판단의 자동화로 운영 부하를 삭감한 실천](https://www.youtube.com/watch?v=p7GYMRdsNjI) · [Tech-Verse 2026 (한국어)](../events/2026-tech-verse.md) · 16분
 - [LINE Messaging: From Active-Standby to Active-Active Multi-DC Architecture](https://www.youtube.com/watch?v=3mUk4btE71k) · [Tech-Verse 2026 (한국어)](../events/2026-tech-verse.md) · 44분
 - [기타큐슈 데이터 센터의 공조 전력 절감을 위한 끊임없는 도전](https://www.youtube.com/watch?v=KhpaiGOel5w) · [Tech-Verse 2026 (한국어)](../events/2026-tech-verse.md) · 15분
+- [Reactive에서 Proactive로 : AI 기반 예측으로 실현한 하이퍼 스케일 가용성 확보 여정](https://www.youtube.com/watch?v=M5uX1Z4Gmqk) · 김제민 · [Datadog Live Seoul 2026](../events/2026-datadog-live-seoul.md) · 19분
+- [Silo에서 End-to-End 로 : 미디어 서비스 관측과 런타임 코드 보안까지 한 번에](https://www.youtube.com/watch?v=c1ZrVUGbGzg) · 서범석 · [Datadog Live Seoul 2026](../events/2026-datadog-live-seoul.md) · 21분
+- [Observability를 통한 클라우드 및 로그 운영 효율화 사례](https://www.youtube.com/watch?v=cIE1GuliHzc) · 이태근 · [Datadog Live Seoul 2026](../events/2026-datadog-live-seoul.md) · 22분
+- [알림은 울렸는데, 아무도 뛰지 않았습니다.](https://www.youtube.com/watch?v=OgxiawwjZxs) · 김득희 · [Datadog Live Seoul 2026](../events/2026-datadog-live-seoul.md) · 30분
+- [통합 인프라 관제에서 AI 모니터링으로 : 온프레미스 데이터센터의 진화 여정](https://www.youtube.com/watch?v=WvdM7gb0mHw) · 송규동 · [Datadog Live Seoul 2026](../events/2026-datadog-live-seoul.md) · 21분
+- [Datadog을 활용한 스마트한 이커머스 관제탑 구축](https://www.youtube.com/watch?v=YFWNNNJ9LSw) · 정회성 · [Datadog Live Seoul 2026](../events/2026-datadog-live-seoul.md) · 17분
 - [BIM으로 구현하는 AIDC 구축 AX 전략](https://www.youtube.com/watch?v=YoFkGwK5YoE) · kt cloud DC PM팀 임태훈 · [kt cloud summit 2026](../events/2026-kt-cloud-summit.md) · 22분
 - [kt cloud AX Playbook: 사례 기반의 실전형 AX 도입 가이드](https://www.youtube.com/watch?v=yCHZ_lySd-Y) · kt cloud AI사업개발팀 이정택 · [kt cloud summit 2026](../events/2026-kt-cloud-summit.md) · 21분
 - [Direct to Chip Cooling System: 설계부터 Commissioning까지](https://www.youtube.com/watch?v=bPA78OQ828E) · kt cloud DC엔지니어링팀 이원민 · [kt cloud summit 2026](../events/2026-kt-cloud-summit.md) · 17분
@@ -51,6 +74,14 @@
 ## 2025년
 
 - [고 가용성을 위한 D-KMS 서비스의 무 중단 배포와 자동화 전략](https://www.youtube.com/watch?v=rAy2scV1foU) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 20분
+- [바이브 코딩을 활용한 플랫폼 엔지니어링 전략](https://www.youtube.com/watch?v=jkHQBl-2ILE) · 정도현, 로보코 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 33분
+- [EKS Karpenter, Graviton을 활용한 비용 최적화 여정](https://www.youtube.com/watch?v=jNjDqAC8KwM) · 문재승, 뱅크샐러드 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 23분
+- [Amazon EKS 장애, 이렇게 해결하세요](https://www.youtube.com/watch?v=OnNXj9DZ_f4) · 김보영, 박진희, 하영, AWS CSE · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 30분
+- [Splunk를 통해 LLM/GPU 모니터링하기](https://www.youtube.com/watch?v=cPPcwkyvhSg) · 강채희, Splunk · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 12분
+- [트래픽 폭주에도 흔들리지 않는 AI 서비스, Gateway API로 여는 안정적 확장성의 미래](https://www.youtube.com/watch?v=GceKWungnRQ) · 이재영, 무신사 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 26분
+- [클라우드도 결국 어딘가에 있는 온프레미스 아닌가요?](https://www.youtube.com/watch?v=p1EDfFPGhXk) · 강형준, 팀스파르타 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 25분
+- [Amazon Q와 CDK로 빠르게 검증하며 개발한 스타트업 인프라 설계](https://www.youtube.com/watch?v=77pm9qxbQXM) · 이도형, 알투씨컴퍼니 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 26분
+- [아직도 서버 관리, ‘수작업’ 하세요? AWS 서비스로 ‘딸깍’](https://www.youtube.com/watch?v=uG7sVvpiQ3o) · 정영진, LG유플러스 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 24분
 - [What's In Our Infra: 대규모 트래픽을 수용하기까지](https://www.youtube.com/watch?v=5OUS8uEwpR8) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 39분
 - [기본기가 경쟁력이다 : 네이버가 Ncloud Storage를 만든 이유](https://www.youtube.com/watch?v=0LpCi7M3004) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 42분
 - [보이지 않는 것을 보다 : Observability(O11y) Platform으로 여는 새로운 가능성](https://www.youtube.com/watch?v=YmiuXaTemw0) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 40분
@@ -102,6 +133,13 @@
 - [NHN Cloud - HPC 구축의 모든 것](https://www.youtube.com/watch?v=PcVh0_8k_Ys) · 정민 · [lab \| up &gt; /conf/5](../events/2025-lablup-conf.md) · 24분
 - [AI를 위한 반도체를 만든다는 것](https://www.youtube.com/watch?v=0KUTFIn9UyI) · 이진원 · [lab \| up &gt; /conf/5](../events/2025-lablup-conf.md) · 26분
 - [Tokens/$ 극대화를 위한 소프트웨어 기술](https://www.youtube.com/watch?v=hXYBF3ojePY) · 조강원 · [lab \| up &gt; /conf/5](../events/2025-lablup-conf.md) · 30분
+- [API 앞단에 CloudFront를 세우다: 더 빠르고 더 단단하게](https://www.youtube.com/watch?v=02UhM4wiSZg) · [당근 SRE 밋업 4회](../events/2025-daangn-sre-4.md) · 37분
+- [Istio ServiceEntry 자동생성으로 외부 트래픽 가시화하기](https://www.youtube.com/watch?v=Uf4_38HV9JY) · [당근 SRE 밋업 4회](../events/2025-daangn-sre-4.md) · 22분
+- [HPA Scale-in이 만든 AZ 불균형, Pod Deletion Cost로 바로잡기](https://www.youtube.com/watch?v=_8suLM4lrRo) · [당근 SRE 밋업 4회](../events/2025-daangn-sre-4.md) · 25분
+- [멋진 운영 경험을 위하여: Prometheus 레코딩 룰로 SLI 정하기](https://www.youtube.com/watch?v=f76i29l4aGs) · [당근 SRE 밋업 4회](../events/2025-daangn-sre-4.md) · 24분
+- [나가는 길을 다시 그리다: 당근페이 VPC 재설계](https://www.youtube.com/watch?v=nvSKvrP3Z7Y) · [당근 SRE 밋업 4회](../events/2025-daangn-sre-4.md) · 29분
+- [당근에서 Loki 1년간 운영기](https://www.youtube.com/watch?v=pzvzOmZOKWc) · [당근 SRE 밋업 4회](../events/2025-daangn-sre-4.md) · 32분
+- [당근 개발자 플랫폼은 어떻게 발전하고 있을까](https://www.youtube.com/watch?v=I1_0-kFghDM) · [당근 SRE 밋업 4회](../events/2025-daangn-sre-4.md) · 27분
 - [Agentic Ops 도입 사례 (Feat. AWS Bedrock)](https://www.youtube.com/watch?v=teUlTqlC3yc) · 이중호 · [제9회 데보션(DEVOCEAN) 테크 데이](../events/2025-devocean-techday-9.md) · 22분
 - [\[Keynote\] The Cloud Native AI : Now and the Future](https://www.youtube.com/watch?v=vd2xVcIQtok) · Keith Chan · [OpenInfra Days Korea 2025](../events/2025-openinfra.md) · 19분
 - [Weighing AI delivery between OpenStack and K8s?..](https://www.youtube.com/watch?v=3QQ93OxXGvY) · John Yuan · [OpenInfra Days Korea 2025](../events/2025-openinfra.md) · 30분
@@ -125,6 +163,11 @@
 - [Google OAuth 기반 OpenStack 개발 환경 자동화 – 사용자 인증부터 팀 공유, 리소스 회수까지](https://www.youtube.com/watch?v=vszl0okSquY) · 금동하 · [OpenInfra Days Korea 2025](../events/2025-openinfra.md) · 27분
 - [NHN Cloud OpenStack의 multi-region 배포 전략](https://www.youtube.com/watch?v=We76spWX0C4) · 조성수 · [OpenInfra Days Korea 2025](../events/2025-openinfra.md) · 32분
 - [Cilium과 Istio Ambient 모드를 활용한 차세대 Kubernetes 네트워킹 및 서비스 메시...](https://www.youtube.com/watch?v=kBMaCg9eGC4) · 이기하 · [OpenInfra Days Korea 2025](../events/2025-openinfra.md) · 30분
+- [작고 소중한 홈 서버와 친해지기](https://www.youtube.com/watch?v=v1J5UsqSfGQ) · 유승우 · [UbuCon Korea 2025](../events/2025-ubucon-korea.md) · 31분
+- [식탁보 프로젝트의 세계관 확장: LXD 기반 샌드박스 구현](https://www.youtube.com/watch?v=s0QtTPj_sG8) · 남정현 · [UbuCon Korea 2025](../events/2025-ubucon-korea.md) · 28분
+- [정적 호스팅를 이용한개인 APT 레포지토리를 제작해보자](https://www.youtube.com/watch?v=bfpNGk_QGXU) · 정규석 · [UbuCon Korea 2025](../events/2025-ubucon-korea.md) · 27분
+- [Ubuntu on Azure & Achieve AI Scale](https://www.youtube.com/watch?v=pJY2spmlkBo) · 김건아 · [UbuCon Korea 2025](../events/2025-ubucon-korea.md) · 26분
+- [더 빠르고, 더 가볍게: 오픈소스 미러 서버의 100G 전환 이야기](https://www.youtube.com/watch?v=tXpj2UEXhjA) · 신도윤, 김경택 · [UbuCon Korea 2025](../events/2025-ubucon-korea.md) · 25분
 - [작지만 강한 DevOps Team 운영하기](https://www.youtube.com/watch?v=_pz3CxNdXEU) · 김동석 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 19분
 - [레거시 인프라 작살내고 하이브라우드 클라우드 만든 썰](https://www.youtube.com/watch?v=x2jep67D698) · 박명순, 정상현 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 21분
 - [알림부터 대응까지, 장애 대응을 시스템으로](https://www.youtube.com/watch?v=SqF2D7OoiJA) · 최강혁 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 17분
@@ -133,6 +176,12 @@
 - [성장하는 엔터프라이즈를 위한 인터널 서비스 제공 전략](https://www.youtube.com/watch?v=pjLdsJCZ0VU) · 이재연, 주영환 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 22분
 - [급증하는 데이터를 위한 온프레미스 인프라 개선](https://www.youtube.com/watch?v=xae12xy3gC0) · 김수완, 이준환 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 26분
 - [비싼 GPU 클러스터 낭비 없이 제대로 운영하는 법](https://www.youtube.com/watch?v=_g8hmmIL0EA) · 김진웅, 엄태규 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 15분
+- [쿠버네티스로 구현하는 생성형 AI 클라우드 네이티브 아키텍처](https://www.youtube.com/watch?v=YYETIcL92NQ) · [제8회 데보션(DEVOCEAN) 테크 데이](../events/2025-devocean-techday-8.md) · 24분
+- [Petasus AI Cloud: AI 워크로드 최적화를 위한 쿠버네티스 기반 가상화 플랫폼](https://www.youtube.com/watch?v=U63qZE_AZrk) · 이건 · [제8회 데보션(DEVOCEAN) 테크 데이](../events/2025-devocean-techday-8.md) · 26분
+- [오픈스택 기반 AI 클라우드 플랫폼 설계 및 구축, 운영 경험](https://www.youtube.com/watch?v=6PcFsFKehFY) · 최규휘 · [제8회 데보션(DEVOCEAN) 테크 데이](../events/2025-devocean-techday-8.md) · 16분
+- [MPSFlow: NVIDIA MPS를 컨테이너 레벨의 분할 기술로 확장하기](https://www.youtube.com/watch?v=93ASL5B_3SQ) · 여상호 · [제8회 데보션(DEVOCEAN) 테크 데이](../events/2025-devocean-techday-8.md) · 24분
+- [AI Without Limits: From Alternative Compute to Green Hyperscaler](https://www.youtube.com/watch?v=eIGuDhZXyUs) · 예기헌 · [제8회 데보션(DEVOCEAN) 테크 데이](../events/2025-devocean-techday-8.md) · 30분
+- [Building Scalable and High-performance AI Infrastructure with DDN](https://www.youtube.com/watch?v=g8jzctlv5Ys) · Shuichi Ihara · [제8회 데보션(DEVOCEAN) 테크 데이](../events/2025-devocean-techday-8.md) · 30분
 - [어느 날, 이미지 CDN이 터졌습니다: 킬 스위치](https://www.youtube.com/watch?v=aPhn-FwDhuU) · [2025 당근 플랫폼 밋업](../events/2025-daangn-platform.md) · 27분
 - [\[DevOps\] CI/CD 플랫폼을 바꾼다는 것의 의미](https://www.youtube.com/watch?v=ovSQtRTz6jk) · [채널데브톡 2025](../events/2025-channel-devtalk.md) · 22분
 - [\[Keynote 4\] Cloud Native × AI: 인프라의 재정의와 진화](https://www.youtube.com/watch?v=qARXAXnLaLA) · 안재석 · [KCD Korea 2025](../events/2025-kcd.md) · 21분
@@ -325,6 +374,12 @@
 - [Vault 활용 및 통합사례](https://www.youtube.com/watch?v=pNf11H9PaGc) · [HashiCorp Strategy Day Korea 2024](../events/2024-hashicorp-strategy-day.md) · 22분
 - [Terraform 운영 전략](https://www.youtube.com/watch?v=JJZAPnGnGss) · [HashiCorp Strategy Day Korea 2024](../events/2024-hashicorp-strategy-day.md) · 31분
 - [HashiCorp Strategy Day Korea 2024: Keynote (Armon Dadgar)](https://www.youtube.com/watch?v=CCsdK20hpTM) · [HashiCorp Strategy Day Korea 2024](../events/2024-hashicorp-strategy-day.md) · 48분
+- [개발자가 알아야 할 NAT, DNS](https://www.youtube.com/watch?v=q6iRZRawpQQ) · 고재민 · [제6회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-6.md) · 21분
+- [NHN Cloud 오픈스택, CentOS에서 Ubuntu로 이사하기](https://www.youtube.com/watch?v=_Bzr2gZmrQc) · [UbuCon Korea 2024](../events/2024-ubucon-korea.md) · 32분
+- [Dockerfile 없이도 컨테이너 앱 빌드할 수 있어요 (feat. .NET Aspire)](https://www.youtube.com/watch?v=gwwvGJqcP_8) · [UbuCon Korea 2024](../events/2024-ubucon-korea.md) · 32분
+- [Ubuntu 24.04 LTS에서 Canonical Landscape Server를 LXD Container로 구축하기](https://www.youtube.com/watch?v=dd27ED2AW60) · [UbuCon Korea 2024](../events/2024-ubucon-korea.md) · 20분
+- [LXD-UI를 이용해 웹에서 VM, 컨테이너 프로비저닝하기](https://www.youtube.com/watch?v=zlcr_63zDoo) · [UbuCon Korea 2024](../events/2024-ubucon-korea.md) · 23분
+- [VMware Migration (to Open source OpenStack?)](https://www.youtube.com/watch?v=8R5iX_Dxkns) · [UbuCon Korea 2024](../events/2024-ubucon-korea.md) · 31분
 - [지난 4년간 6번의 무진장 행사를 통해 성장한 DevOps 이야기](https://www.youtube.com/watch?v=t-Xa_Dj22O4) · [인프콘 2024](../events/2024-infcon.md) · 39분
 - [데이터독은 데이터독을 어떻게 모니터링할까?](https://www.youtube.com/watch?v=v7QUIoGIhZQ) · [인프콘 2024](../events/2024-infcon.md) · 1시간 11분
 - [플랫폼 엔지니어링 기반 개발자 생산성 극대화](https://www.youtube.com/watch?v=zJQokt9DP5Y) · 김성민, 김승호 · [AWS Summit Seoul 2024](../events/2024-aws-summit.md) · 38분
@@ -439,6 +494,11 @@
 - [Amazon Kendra를 이용한 검색 엔진 구축하기](https://www.youtube.com/watch?v=bd2k9HsKk6Q) · 권기호, AUSG · [AWS Community Day 2023 - Seoul](../events/2023-awscd.md) · 19분
 - [고속 NFS 스토리지 통합 지원](https://www.youtube.com/watch?v=0f-MSsZJxwI) · 이상훈(Lablup) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 27분
 - [Backend.AI와 AI 반도체](https://www.youtube.com/watch?v=f8UPNG8gK1U) · 서상현(Lablup) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 28분
+- [The Windows Subsystem for Linux - Run Linux workflows on Windows!](https://www.youtube.com/watch?v=J2bFkLff-fA) · Craig Loewen · [UbuCon Korea 2023](../events/2023-ubucon-korea.md) · 29분
+- [Bird를 활용하여 나만의 ISP 및 CDN 구축하기](https://www.youtube.com/watch?v=8PwVs4v8fDk) · [UbuCon Korea 2023](../events/2023-ubucon-korea.md) · 32분
+- [닷넷과 함께 하는 경량 컨테이너 얼마까지 알아보셨어요?](https://www.youtube.com/watch?v=qhwb5vrnImY) · [UbuCon Korea 2023](../events/2023-ubucon-korea.md) · 24분
+- [WSL을 이용해 개발용 NAS 구축하기](https://www.youtube.com/watch?v=3S9oxBZeEpM) · [UbuCon Korea 2023](../events/2023-ubucon-korea.md) · 28분
+- [우분투 OS 기반으로 운영하는 컨테이너 관리 스케줄링 프로그램](https://www.youtube.com/watch?v=Tehdg4Mc05g) · [UbuCon Korea 2023](../events/2023-ubucon-korea.md) · 13분
 - [미리보는 Observability 2024 전략 및 비지니스 가치](https://www.youtube.com/watch?v=p32DT4H0xlc) · [Datadog Observability Day 2023](../events/2023-datadog-observability-day.md) · 18분
 - [TVING FinOps와 Datadog이 만나다!](https://www.youtube.com/watch?v=qHLxTgACAOs) · 강전희, 이현진 · [Datadog Observability Day 2023](../events/2023-datadog-observability-day.md) · 39분
 - [AIOps 활용 모니터링 및 운영 전략](https://www.youtube.com/watch?v=2ZiWhoF-wFo) · 정영석, 조용원, 이누리 · [Datadog Observability Day 2023](../events/2023-datadog-observability-day.md) · 42분
@@ -633,6 +693,11 @@
 - [Strategy Day 2023 기조 연설 (Keynote)](https://www.youtube.com/watch?v=y6vAc8bv0vE) · HashiCorp Armon Dadgar 공동창업자 겸 CTO · [HashiCorp Strategy Day 2023](../events/2023-hashicorp-strategy-day.md) · 56분
 - [Strategy Day 2023 HashiCorp Product의 성공적인 도입을 위한 메가존클라우드의 역할과 비전](https://www.youtube.com/watch?v=RsNg6U48WpY) · 김종찬 상무 (메가존클라우드) · [HashiCorp Strategy Day 2023](../events/2023-hashicorp-strategy-day.md) · 24분
 - [Strategy Day 2023 엔터프라이즈 운영 환경에서 컨테이너 인프라 운영](https://www.youtube.com/watch?v=TbQxWR40aqk) · 정재열 부장 (아모레퍼시픽) · [HashiCorp Strategy Day 2023](../events/2023-hashicorp-strategy-day.md) · 20분
+- [오프닝](https://www.youtube.com/watch?v=da7hLKJRT0g) · [제4회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-4.md) · 11분
+- [Kubernets Korea Group 소개](https://www.youtube.com/watch?v=mhwgOhGzD38) · 안승규 · [제4회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-4.md) · 13분
+- [Everything on Kubernetes](https://www.youtube.com/watch?v=yiEilzjelAc) · 이호동 · [제4회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-4.md) · 42분
+- [Kubernetes 기반 앱 배포 시스템 만들기](https://www.youtube.com/watch?v=JxkPIwu7ASY) · 안승규 · [제4회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-4.md) · 55분
+- [Cluster API로 쿠버네티스 클러스터 구축하기](https://www.youtube.com/watch?v=Ytx88CKC0ZE) · 엄주관 · [제4회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-4.md) · 44분
 - [Datadog의 FrontEnd에서 BackEnd까지의 여정](https://www.youtube.com/watch?v=Y_XWnw-ESeY) · 유도영 · [데보션 3월 Tech 세미나 · Datadog의 FrontEnd에서 BackEnd까지의 여정](../events/2023-devocean-seminar-03.md) · 2시간 4분
 - [\[DevOps](https://www.youtube.com/watch?v=dCMsVnl-Kts) · Container\] AWS에 세들어 사는 컨테이너들의 생생한 인터뷰 · [AWS Startup Week 2023](../events/2023-aws-startup-week.md) · 35분
 - [\[Cost Optimization](https://www.youtube.com/watch?v=5Iyaeam3B1w) · 비용최적화\] 코 묻은 돈도 아껴 쓰자 · [AWS Startup Week 2023](../events/2023-aws-startup-week.md) · 42분
@@ -692,6 +757,7 @@
 - [Cloud 그냥 쓰면 비용 폭탄, 어떻게 관리할 것인가](https://www.youtube.com/watch?v=D-VdQsQhFAQ) · 이효성 · [11번가 TechTalk 2022](../events/2022-11st-techtalk.md) · 26분
 - [열길 물속은 알아도 한길 소프트웨어속은 몰라요](https://www.youtube.com/watch?v=PIfm-3POna0) · 안희석 · [11번가 TechTalk 2022](../events/2022-11st-techtalk.md) · 21분
 - [데일리 리캡 (11/29) - Peter의 Monday Night Live 요약 (인프라)](https://www.youtube.com/watch?v=1fzQLAfNs3k) · [AWS re:Invent 2022 Korean Daily Recap Live](../events/2022-aws-reinvent-recap.md) · 46분
+- [로우 레벨 리눅스는 처음이라: 파이썬 개발자의 심연 탐방기](https://www.youtube.com/watch?v=Tyjp-cwY8oM) · 조규진 · [Lablup Conf 2nd](../events/2022-lablup-conf.md) · 28분
 - [SW Optimization with oneAPI for Cloud](https://www.youtube.com/watch?v=TrQuA10oIfI) · [NHN FORWARD 22](../events/2022-nhn-forward.md) · 37분
 - [더 나은 이커머스 서비스를 위한 클라우드로 이전하기](https://www.youtube.com/watch?v=Owwa3sFGvfA) · [NHN FORWARD 22](../events/2022-nhn-forward.md) · 31분
 - [HPC 인프라 구축하기](https://www.youtube.com/watch?v=MwqQmVMohsM) · [NHN FORWARD 22](../events/2022-nhn-forward.md) · 37분
@@ -769,6 +835,8 @@
 - [아빠 몰래 청소하기](https://www.youtube.com/watch?v=47x1Z4khpB0) · [SOCAR Tech Summit 2022](../events/2022-socar-tech-summit.md) · 18분
 - [쏘카 개발의 온보딩](https://www.youtube.com/watch?v=oUuMO0kU6Ao) · [SOCAR Tech Summit 2022](../events/2022-socar-tech-summit.md) · 22분
 - [Learning container from scratch](https://www.youtube.com/watch?v=fnZXXL4uGqQ) · [데보션 9월 Tech 세미나 · Learning container from scratch](../events/2022-devocean-seminar-09.md) · 2시간 5분
+- [Kubernetes 핵심 개념 및 커뮤니티 성장기](https://www.youtube.com/watch?v=OiDx3TmQjZI) · 안승규 · [제2회 데보션(DEVOCEAN) 테크 데이](../events/2022-devocean-techday-2.md) · 42분
+- [네트워크 전문가 따라잡기 10년 운영 노하우](https://www.youtube.com/watch?v=qN4DpCukxgg) · 고재성 · [제2회 데보션(DEVOCEAN) 테크 데이](../events/2022-devocean-techday-2.md) · 30분
 - [서버비 0원, 클라우드 큐 도입으로 해냈습니다!](https://www.youtube.com/watch?v=jCABSro3NR0) · [인프콘 2022](../events/2022-infcon.md) · 33분
 - [인프런 DevOps 엔지니어의 Terragrunt 도입기](https://www.youtube.com/watch?v=wpVRc3q1Pc0) · [인프콘 2022](../events/2022-infcon.md) · 30분
 - [AWS로 알아보는 서비스 아키텍쳐의 변화와 진화](https://www.youtube.com/watch?v=mXL7cAQKcQo) · [인프콘 2022](../events/2022-infcon.md) · 40분
@@ -832,6 +900,12 @@
 - [Amazon EKS! 효율적 이용을 위한 첫걸음](https://www.youtube.com/watch?v=IBIAn6iyQ3I) · 김석태 매니저, NDS · [AWS Summit Online Korea 2022](../events/2022-aws-summit-online.md) · 27분
 - [Kubernetes를 위한 Observability (LG유플러스 성공사례)](https://www.youtube.com/watch?v=Oj9VU1ubRmE) · 김성조, WhaTap Labs / 김규환, LG유플러스 · [AWS Summit Online Korea 2022](../events/2022-aws-summit-online.md) · 24분
 - [주요 서비스별 전문 파트너를 활용하여 AWS 사용하기](https://www.youtube.com/watch?v=Zp5nDIHBij0) · 하민수 부장, Youngwoo Digital · [AWS Summit Online Korea 2022](../events/2022-aws-summit-online.md) · 14분
+- [오프닝](https://www.youtube.com/watch?v=G0CHa5sB8HA) · [제1회 데보션(DEVOCEAN) 테크 데이](../events/2022-devocean-techday-1.md) · 14분
+- [반갑습니다. SKT 컨테이너 기술을 소개합니다.](https://www.youtube.com/watch?v=iMokH2FoFAc) · [제1회 데보션(DEVOCEAN) 테크 데이](../events/2022-devocean-techday-1.md) · 46분
+- [Everything on Kubernetes GitOps기반의 배포기술 이야기](https://www.youtube.com/watch?v=AhjSPjmtBFg) · [제1회 데보션(DEVOCEAN) 테크 데이](../events/2022-devocean-techday-1.md) · 46분
+- [Kubernetes Anywhere Application을 넘어 Infrastructure도 GitOps로!](https://www.youtube.com/watch?v=cDwxxh4B38M) · [제1회 데보션(DEVOCEAN) 테크 데이](../events/2022-devocean-techday-1.md) · 38분
+- [Kubernetes Backup, DR, Migration with Veeam Kasten Veeam Korea](https://www.youtube.com/watch?v=rZktUgJGHEo) · [제1회 데보션(DEVOCEAN) 테크 데이](../events/2022-devocean-techday-1.md) · 30분
+- [Kubernetes 부여 잡고 우주로 가자 New things are coming](https://www.youtube.com/watch?v=NlJKOmBj8t4) · [제1회 데보션(DEVOCEAN) 테크 데이](../events/2022-devocean-techday-1.md) · 55분
 - [클라우드 엔지니어에게 클라우드를 묻다](https://www.youtube.com/watch?v=jE3Vgv_PpMk) · [네이버클라우드 퇴근길 테크밋업](../events/2022-ncp-techmeetup.md) · 1시간 43분
 - [Azure 와 함께하는 미래, 메타버스](https://www.youtube.com/watch?v=0AYt8V9oEqo) · [Microsoft Everywhere 2022](../events/2022-microsoft-everywhere.md) · 20분
 - [파이낸스에서의 Azure 활용방법](https://www.youtube.com/watch?v=bXSsMJDaZho) · [Microsoft Everywhere 2022](../events/2022-microsoft-everywhere.md) · 28분
@@ -915,6 +989,7 @@
 - [Robostics와 AWS IoT 기술을 결합한 무인 로봇 카페 운영 시스템 구축 사례](https://www.youtube.com/watch?v=eahaYP99wBQ) · [AWS re:Invent 2021 한국어 트랙](../events/2021-aws-reinvent-korean.md) · 30분
 - [현대차그룹 커넥티드카 서비스를 위한 AWS와 함께한 하이브리드 클라우드 여정](https://www.youtube.com/watch?v=Qbq78op_nTk) · [AWS re:Invent 2021 한국어 트랙](../events/2021-aws-reinvent-korean.md) · 34분
 - [AWS와 함께한 야놀자 Fullstack Hospitality Solution 구축기](https://www.youtube.com/watch?v=sBH7Ly8sh-Y) · [AWS re:Invent 2021 한국어 트랙](../events/2021-aws-reinvent-korean.md) · 29분
+- [스토리지 솔루션 입출력 파이프라인 가속화와 개발 범위 간의 균형 잡기](https://www.youtube.com/watch?v=itCEkuO2DtE) · [Lablup Conf 1st](../events/2021-lablup-conf.md) · 15분
 - [우리는 모의장애훈련에 진심입니다](https://www.youtube.com/watch?v=TkYm33_9ZoQ) · [우아콘 2021](../events/2021-woowacon.md) · 34분
 - [cdk8s 활용 당근마켓 서비스 배포 탬플릿 만들기](https://www.youtube.com/watch?v=tPEXZI2JO-g) · [당근 SRE 밋업 2회](../events/2021-daangn-sre-2.md) · 30분
 - [당근페이, 6개월 간의 인프라 구축 이야기](https://www.youtube.com/watch?v=8a2-b9X7Xno) · [당근 SRE 밋업 2회](../events/2021-daangn-sre-2.md) · 29분
@@ -1194,4 +1269,4 @@
 
 ---
 
-다른 주제: [AI (1283)](./ai.md) · [백엔드 (682)](./backend.md) · [프론트엔드 (269)](./frontend.md) · [모바일 (367)](./mobile.md) · [데이터 (501)](./data.md) · [보안 (281)](./security.md) · [게임 (352)](./game.md) · [디자인·기획 (106)](./design-product.md) · [문화·커리어 (397)](./culture-career.md) · [기타 (578)](./etc.md)
+다른 주제: [AI (1420)](./ai.md) · [백엔드 (702)](./backend.md) · [프론트엔드 (295)](./frontend.md) · [모바일 (377)](./mobile.md) · [데이터 (515)](./data.md) · [보안 (300)](./security.md) · [게임 (401)](./game.md) · [디자인·기획 (112)](./design-product.md) · [문화·커리어 (419)](./culture-career.md) · [기타 (601)](./etc.md)

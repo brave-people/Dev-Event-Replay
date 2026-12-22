@@ -4,7 +4,7 @@
 
 - 분류: `AI`
 - 주최: 래블업
-- 일시: 2023
+- 일시: 2023. 10. 21
 - 다시보기: [유튜브 재생목록](https://www.youtube.com/playlist?list=PLYkiFpaI5DIKqbLKrFP_GSoh_TRIRrlnw) · [행사 페이지](https://festa.io/events/4070)
 - 세션 15개 · 총 6시간 분량
 

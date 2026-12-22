@@ -1,11 +1,14 @@
 # 기타 세션 다시보기
 
-> [← 행사 목록](../README.md) · 세션 578개
+> [← 행사 목록](../README.md) · 세션 601개
 
-> [2026년 (10)](#2026년) · [2025년 (96)](#2025년) · [2024년 (59)](#2024년) · [2023년 (127)](#2023년) · [2022년 (132)](#2022년) · [2021년 (100)](#2021년) · [2020년 (42)](#2020년) · [2019년 (4)](#2019년) · [2018년 (8)](#2018년)
+> [2026년 (13)](#2026년) · [2025년 (108)](#2025년) · [2024년 (64)](#2024년) · [2023년 (129)](#2023년) · [2022년 (133)](#2022년) · [2021년 (100)](#2021년) · [2020년 (42)](#2020년) · [2019년 (4)](#2019년) · [2018년 (8)](#2018년)
 
 ## 2026년
 
+- [오프닝 키노트](https://www.youtube.com/watch?v=okHar9mF9RU) · 김범석, 고명석 · [우아콘 2026](../events/2026-woowacon.md) · 25분
+- [1분을 만든 기획자, 1분을 지키는 플랫폼](https://www.youtube.com/watch?v=I0NU2fqWwcE) · 박지선, 이한을, 김정규 · [우아콘 2026](../events/2026-woowacon.md) · 39분
+- [B마트 로봇 배달 서비스의 비하인드 기술: 과거, 현재, 미래](https://www.youtube.com/watch?v=WejSmSvlZng) · 김병오 · [우아콘 2026](../events/2026-woowacon.md) · 32분
 - [모든 연결에 지능을](https://www.youtube.com/watch?v=8jKyaSdM74Y) · [if(kakao)26](../events/2026-ifkakao.md) · 1시간 15분
 - [\[KEYNOTE\] Open Source for the AI Era: OpenInfra, CNCF and the Future of AI Infrastructure](https://www.youtube.com/watch?v=X8CEZ6jI9lM) · [KCD x Ceph x OpenInfra Day Korea 2026](../events/2026-kcodk.md) · 20분
 - [교육 행정을 바꾸는 Python](https://www.youtube.com/watch?v=NaqTGF1QwJo) · 노창균 · [PyCon Korea 2026](../events/2026-pycon.md) · 22분
@@ -37,6 +40,14 @@
 - [Seamless Experience, Core Intelligence - Tizen 10](https://www.youtube.com/watch?v=FQMHsn-5NTI) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 29분
 - [스몰 웨딩? 야외 결혼식? 우리는 코딩 결혼식으로 갑니다](https://www.youtube.com/watch?v=rb8_Rj_-R-I) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 26분
 - [초음파 시스템 SW 플랫폼 개발](https://www.youtube.com/watch?v=Gmo6PAHItgU) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 29분
+- [Plain Text Accounting with hledger](https://www.youtube.com/watch?v=FRw0NiYqyJc) · 한영빈 · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 32분
+- [Lessons Learned from Raspberry Pi Use Cases](https://www.youtube.com/watch?v=Mhxka198x54) · Masafumi Ohta · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 29분
+- [AT-protocol and Bluesky, a new approach to Open Social](https://www.youtube.com/watch?v=RTl60BKSnOg) · 이성민 · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 30분
+- [The Hitchhiker's Guide to Linux Kernel Contribution](https://www.youtube.com/watch?v=Qjw66AhTnCY) · 김윤성 · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 30분
+- [Unstoppable Force Behind Linux on RISC-V](https://www.youtube.com/watch?v=Gw2F1dx_X9s) · Joey · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 13분
+- [Keynote](https://www.youtube.com/watch?v=ctAy8iMX2d8) · 장형기 (Chang Hyunggi) · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 31분
+- [Keynote](https://www.youtube.com/watch?v=1igX_HAyGiM) · 홍민희 (Hong Minhee) · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 21분
+- [Keynote](https://www.youtube.com/watch?v=zCmsUkPkIlI) · Richard "RichiH" Hartmann · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 22분
 - [오프닝 키노트: 연결의 진화, 경험의 확장](https://www.youtube.com/watch?v=EgJ40n58G7c) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 10분
 - [Keynote 03: 입체적 경험이 가능한 콘텐츠 플랫폼](https://www.youtube.com/watch?v=PycK3ODv4kg) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 17분
 - [Deep Dive 04-2 NOW IS VIRTUAL](https://www.youtube.com/watch?v=jDcDexfP3C0) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 37분
@@ -85,6 +96,10 @@
 - [\[Keynote\] My OpenStack Business Footprint since 2010](https://www.youtube.com/watch?v=pjgpnXkTzLI) · 장승욱 · [OpenInfra Days Korea 2025](../events/2025-openinfra.md) · 28분
 - [멀리서 읽는 법](https://www.youtube.com/watch?v=Gsaf5-WJsSE) · 김재윤 · [PyCon Korea 2025](../events/2025-pycon.md) · 31분
 - [Python Meets the Real World: 3 Physical Computing Projects in Action](https://www.youtube.com/watch?v=4i3KMmk4mNc) · 김도혁 · [PyCon Korea 2025](../events/2025-pycon.md) · 25분
+- [리브레오피스 소개 및 문서 표준과 ODF](https://www.youtube.com/watch?v=Kd43K8vKK-U) · 성대현 · [UbuCon Korea 2025](../events/2025-ubucon-korea.md) · 29분
+- [글로벌 오픈소스 개발자들은 왜 페디버스에 모일까? 지금, 우리도 페디버스를 탐험할 시간!](https://www.youtube.com/watch?v=FhEhBdvN0Wg) · 이재열 · [UbuCon Korea 2025](../events/2025-ubucon-korea.md) · 22분
+- [Ubuntu Studio를 활용한 오디오 편집 실전](https://www.youtube.com/watch?v=bXHYudYcsno) · 이한구 · [UbuCon Korea 2025](../events/2025-ubucon-korea.md) · 33분
+- [TOPST Single Board Computer 에 Ubuntu 적용 사례 소개](https://www.youtube.com/watch?v=s5Ist8dmjOw) · 박기용 · [UbuCon Korea 2025](../events/2025-ubucon-korea.md) · 43분
 - [100번 실패하고 살려 낸 문서 시스템](https://www.youtube.com/watch?v=zlXsomDPQ_U) · 박서진, 한주연 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 25분
 - [포스를 확장하는 가장 빠른 방법, 포스 플러그인](https://www.youtube.com/watch?v=PlATDROnWfQ) · 고태완, 윤보미 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 23분
 - [Keynote](https://www.youtube.com/watch?v=PoqjBJxQHNk) · [DroidKnights 2025](../events/2025-droidknights.md) · 16분
@@ -122,6 +137,8 @@
 - [함께 있다, 마음을 잇다 - 연결과 대화를 통한 기술과 사람의 따뜻한 동행](https://www.youtube.com/watch?v=G2J-z-SVarg) · 장혜정(모두의연구소), 김규호(이화여대), 김지희(효돌) · [모두콘 2024](../events/2024-moducon.md) · 38분
 - [안전을 위한 기술, 사람을 위한 여정](https://www.youtube.com/watch?v=bjM3m0D6Wuk) · 김경목(별따러가자), 이수연(브라이언임팩트), 이효은(브라이언임팩트) · [모두콘 2024](../events/2024-moducon.md) · 39분
 - [기후 위기로 인해 빼앗긴 들에도 봄은 오는가?](https://www.youtube.com/watch?v=qQ-vloIfTp4) · 김형진 (캡스티치) · [모두콘 2024](../events/2024-moducon.md) · 29분
+- [Web3 개발의 미래: 기술적 도전과 기회 탐구하기](https://www.youtube.com/watch?v=Y_MfPVfR0SU) · 구정태 · [제7회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-7.md) · 21분
+- [토이프로젝트 반려견 산책 서비스 \[발밤발밤\]](https://www.youtube.com/watch?v=8r_77aNUILI) · 이지훈, 박종대 · [제7회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-7.md) · 31분
 - [임베디드 디바이스 신세계](https://www.youtube.com/watch?v=-EV_kyaYZ3o) · 김정(고드름) · [Let'Swift 2024](../events/2024-letswift.md) · 36분
 - [Keynote1](https://www.youtube.com/watch?v=mhJevOVdJKA) · [삼성 개발자 콘퍼런스 코리아 2024](../events/2024-sdc-korea.md) · 25분
 - [Keynote2](https://www.youtube.com/watch?v=DCAm-MJS_9U) · [삼성 개발자 콘퍼런스 코리아 2024](../events/2024-sdc-korea.md) · 17분
@@ -163,6 +180,9 @@
 - [인공지능의 씨앗을!: 인공지능 중싱 사업융합 집적단지 조성사업 소개](https://www.youtube.com/watch?v=NN1WcaV0GOc) · 곽재도(인공지능산업융합사업단) · [lab \| up &gt; /conf/4](../events/2024-lablup-conf.md) · 21분
 - [얼마나 운동하고 있나요?](https://www.youtube.com/watch?v=22hgFlJrg4o) · 조희주(Fitculator) · [lab \| up &gt; /conf/4](../events/2024-lablup-conf.md) · 32분
 - [kt cloud의 AI 사업 성장기, 이래서 파트너가 중요합니다.](https://www.youtube.com/watch?v=DOQSQvlfAB4) · 황성진(kt cloud) · [lab \| up &gt; /conf/4](../events/2024-lablup-conf.md) · 28분
+- [C++ 개발자가 바라보는 Rust](https://www.youtube.com/watch?v=1JfytY509qA) · 양유석 · [제6회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-6.md) · 30분
+- [로봇 소프트웨어 배포 사례](https://www.youtube.com/watch?v=MV6CzcGc6lE) · [UbuCon Korea 2024](../events/2024-ubucon-korea.md) · 25분
+- [Ubuntu Frame & Ubuntu Core 기반 체크인 키오스크 개발기](https://www.youtube.com/watch?v=BIiFJcYfxKI) · [UbuCon Korea 2024](../events/2024-ubucon-korea.md) · 35분
 - [오프닝 키노트](https://www.youtube.com/watch?v=SWBuddsKSlQ) · [인프콘 2024](../events/2024-infcon.md) · 28분
 - [AWS Summit 2024 Day 1 기조 연설 - 송재하 (우아한형제들), 정석근 (SK텔레콤), 니라브 킹스랜드 (앤스로픽), 함기호, 프란체스카 바스케즈 (AWS)](https://www.youtube.com/watch?v=FIqDX1gDLiU) · [AWS Summit Seoul 2024](../events/2024-aws-summit.md) · 1시간 13분
 - [AWS Summit 2024 Day 2 기조 연설 - 이동욱 (인프랩), 조지훈 (카카오페이증권), 구정진 (센드버드), 윤석찬, 버너 보겔스, 맷우드, 이진선, 김광영 (AWS)](https://www.youtube.com/watch?v=Vz1Je07gl5A) · [AWS Summit Seoul 2024](../events/2024-aws-summit.md) · 1시간 15분
@@ -268,10 +288,11 @@
 - [차량용 롤러블 디스플레이](https://www.youtube.com/watch?v=FcrsKoPpcaA) · 김신영 · [제3회 HMG Developer Conference](../events/2023-hmg-devcon.md) · 13분
 - [고성능 전기차 사운드 개발](https://www.youtube.com/watch?v=uVBve9On_V0) · 윤태건 · [제3회 HMG Developer Conference](../events/2023-hmg-devcon.md) · 14분
 - [HUD로 증강현실을?! AR HUD를 위한 AR Engine SW 개발기](https://www.youtube.com/watch?v=k5V-qpIAMOg) · 김병조 · [제3회 HMG Developer Conference](../events/2023-hmg-devcon.md) · 25분
-- [오프닝](https://www.youtube.com/watch?v=PxZW9GQ6EeY) · [제5회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-5.md) · 7분
-- [RPA를 통한 디지털 업무 전환 이야기: 단순 반복 업무는 봇(bot)에게](https://www.youtube.com/watch?v=gslQDTKvbps) · 박경덕 · [데이터야놀자 2023](../events/2023-datayanolja.md) · 20분
 - [\[Keynote\] Slipstream: AI 레이싱에서 치고 나가는 방법](https://www.youtube.com/watch?v=o_eOd-G2nus) · 신정규 · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 14분
 - [\[Keynote\] 하드웨어와 소프트웨어 사이 어딘가에서 AI를 외치다](https://www.youtube.com/watch?v=VUMsDumS5Ag) · 김준기 · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 23분
+- [오프닝](https://www.youtube.com/watch?v=PxZW9GQ6EeY) · [제5회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-5.md) · 7분
+- [RPA를 통한 디지털 업무 전환 이야기: 단순 반복 업무는 봇(bot)에게](https://www.youtube.com/watch?v=gslQDTKvbps) · 박경덕 · [데이터야놀자 2023](../events/2023-datayanolja.md) · 20분
+- [전국구 규모의 해커톤 운영 플랫폼을 자동화 해 본 썰](https://www.youtube.com/watch?v=dCMr30PVxfs) · [UbuCon Korea 2023](../events/2023-ubucon-korea.md) · 22분
 - [KEYNOTE](https://www.youtube.com/watch?v=RsEMJuhLHps) · [NEMO 2023](../events/2023-nemo.md) · 1시간 24분
 - [\[Keynote\] AI로 움직이는 이동의 미래](https://www.youtube.com/watch?v=20kz0oZ3EJg) · 카카오모빌리티 유승일 CTO · [NEMO 2023](../events/2023-nemo.md) · 24분
 - [\[Keynote\] AI 전환 시대의 진화와 혁신](https://www.youtube.com/watch?v=mdfvsSiPSDM) · Google DA/AI Oliver Ratzesberger VP  · [NEMO 2023](../events/2023-nemo.md) · 14분
@@ -307,6 +328,7 @@
 - [축산 현장에서의 Deep-tech: 터프하지만 매력적인 이 산업에서의 공대생 생존기](https://www.youtube.com/watch?v=1DZf4q9n-8E) · 경노겸 · [DEVIEW 2023](../events/2023-deview.md) · 46분
 - [사실적인 AR 오브젝트 렌더링을 위한 도전 : AR Viewer 개발기](https://www.youtube.com/watch?v=sgKj-2GeI68) · 정재민, 전한경, 이정호 · [DEVIEW 2023](../events/2023-deview.md) · 40분
 - [키노트 영상](https://www.youtube.com/watch?v=3wG0aAKMaOA) · [DEVIEW 2023](../events/2023-deview.md) · 46분
+- [오프닝](https://www.youtube.com/watch?v=z5gNZPRfYY4) · [제3회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-3.md) · 5분
 
 ## 2022년
 
@@ -407,6 +429,7 @@
 - [\[키노트\] 고등학교에서 파이써니스타로 살아간다는것](https://www.youtube.com/watch?v=5NjMaxYQuIc) · 이한결 · [파이콘 한국 2022](../events/2022-pycon.md) · 24분
 - [\[키노트\] Do clinical psychology With Python 해 보았다](https://www.youtube.com/watch?v=YA5oANXtzS8) · 고은경 · [파이콘 한국 2022](../events/2022-pycon.md) · 22분
 - [\[키노트\] 제로부터 다시 시작하는 공정가치 평가 시스템](https://www.youtube.com/watch?v=DPuJ68OEVoc) · 박영태 · [파이콘 한국 2022](../events/2022-pycon.md) · 24분
+- [오프닝](https://www.youtube.com/watch?v=513nTMMfHrY) · [제2회 데보션(DEVOCEAN) 테크 데이](../events/2022-devocean-techday-2.md) · 10분
 - [직거래보다 편한 개인 간 거래 배송 경험](https://www.youtube.com/watch?v=BMCPnkra2dM) · 번개장터 정용준 · [NEMO 2022](../events/2022-nemo.md) · 12분
 - [Ask KM Anything](https://www.youtube.com/watch?v=ut_UUb4bNbI) · 카카오모빌리티 박창수, 이유정, 송승관, 장성욱 · [NEMO 2022](../events/2022-nemo.md) · 20분
 - [3차원의 모빌리티: 당신의 여정을 다채롭게 UAM하다](https://www.youtube.com/watch?v=lhL3garW7No) · 카카오모빌리티 장성욱 · [NEMO 2022](../events/2022-nemo.md) · 10분
@@ -611,4 +634,4 @@
 
 ---
 
-다른 주제: [AI (1283)](./ai.md) · [백엔드 (682)](./backend.md) · [프론트엔드 (269)](./frontend.md) · [모바일 (367)](./mobile.md) · [인프라·DevOps (1161)](./infra-devops.md) · [데이터 (501)](./data.md) · [보안 (281)](./security.md) · [게임 (352)](./game.md) · [디자인·기획 (106)](./design-product.md) · [문화·커리어 (397)](./culture-career.md)
+다른 주제: [AI (1420)](./ai.md) · [백엔드 (702)](./backend.md) · [프론트엔드 (295)](./frontend.md) · [모바일 (377)](./mobile.md) · [인프라·DevOps (1236)](./infra-devops.md) · [데이터 (515)](./data.md) · [보안 (300)](./security.md) · [게임 (401)](./game.md) · [디자인·기획 (112)](./design-product.md) · [문화·커리어 (419)](./culture-career.md)

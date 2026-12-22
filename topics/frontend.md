@@ -1,11 +1,32 @@
 # 프론트엔드 세션 다시보기
 
-> [← 행사 목록](../README.md) · 세션 269개
+> [← 행사 목록](../README.md) · 세션 295개
 
-> [2026년 (4)](#2026년) · [2025년 (27)](#2025년) · [2024년 (49)](#2024년) · [2023년 (39)](#2023년) · [2022년 (68)](#2022년) · [2021년 (40)](#2021년) · [2020년 (38)](#2020년) · [2018년 (4)](#2018년)
+> [2026년 (25)](#2026년) · [2025년 (28)](#2025년) · [2024년 (51)](#2024년) · [2023년 (40)](#2023년) · [2022년 (69)](#2022년) · [2021년 (40)](#2021년) · [2020년 (38)](#2020년) · [2018년 (4)](#2018년)
 
 ## 2026년
 
+- [세 번 그리던 화면을 한 번에: ClayDesign 개발기](https://www.youtube.com/watch?v=p18kuOmW4k0) · 김상국, 류현승 · [우아콘 2026](../events/2026-woowacon.md) · 36분
+- [개발이 편해지는 데는 이유가 있습니다](https://www.youtube.com/watch?v=E6OwKT61PWA) · 황창재, 조호정, 이범희 · [우아콘 2026](../events/2026-woowacon.md) · 32분
+- [배달의민족 웹뷰 로딩 성능을 30% 개선한 최적화 전략](https://www.youtube.com/watch?v=HZNAyiPeQSo) · 추용혁 · [우아콘 2026](../events/2026-woowacon.md) · 26분
+- [흩어져 있던 배민주문접수: 크로스 플랫폼으로 다시 쓰기](https://www.youtube.com/watch?v=FjdllqoFgIc) · 홍영민 · [우아콘 2026](../events/2026-woowacon.md) · 27분
+- [디자인과 개발의 경계가 사라진다면 — Figma가 그리는 프론트엔드의 미래](https://www.youtube.com/watch?v=CR3iA8_sly4) · [FEConf 2026](../events/2026-feconf.md) · 28분
+- [절대 지워지지 않는 E2E 테스트를 위해 필요한 것들: 디바이스 팜부터 JavaScript의 새 문법까지](https://www.youtube.com/watch?v=Nt5a6GHSOj8) · [FEConf 2026](../events/2026-feconf.md) · 29분
+- [어느 날 옆자리 동료가 localhost:3000 링크를 보냈다](https://www.youtube.com/watch?v=wkAtfh3bw0A) · [FEConf 2026](../events/2026-feconf.md) · 28분
+- [React Native에 현대적인 빌드 도구 더하기: Rollipop 구현기](https://www.youtube.com/watch?v=PT8uvdbojd0) · [FEConf 2026](../events/2026-feconf.md) · 19분
+- [오프라인 우선 Micro Frontend 구축기](https://www.youtube.com/watch?v=_jF_5FjFRsk) · [FEConf 2026](../events/2026-feconf.md) · 33분
+- [조합이 폭발하는 디자인 시스템, 이걸 눈으로도 테스트하라고요?](https://www.youtube.com/watch?v=7ykCGCsa96I) · [FEConf 2026](../events/2026-feconf.md) · 27분
+- [붙어야 할 때와 떨어져야 할 때: Module Federation과 Web Component로 보는 결합의 트레이드오프](https://www.youtube.com/watch?v=PqhrQkiF5_g) · [FEConf 2026](../events/2026-feconf.md) · 24분
+- [외부 SDK를 뜯어 다시 만들었습니다: 번들 최적화와 테스트의 빈틈](https://www.youtube.com/watch?v=i8oHro3XfJw) · [FEConf 2026](../events/2026-feconf.md) · 28분
+- [법대로 하는 프론트엔드 개발](https://www.youtube.com/watch?v=v6wfHSrGvzI) · [FEConf 2026](../events/2026-feconf.md) · 26분
+- [웹처럼 배포하고, 앱처럼 그리기: 당근 앱에 Lynx 도입하기](https://www.youtube.com/watch?v=AKZ4bRSfAlQ) · [FEConf 2026](../events/2026-feconf.md) · 32분
+- [디자인 시스템, 더 나아가서](https://www.youtube.com/watch?v=9RlDSGh60LQ) · [FEConf 2026](../events/2026-feconf.md) · 27분
+- [수백개 패키지의 모노레포와 함께 micro frontends로 전환하기](https://www.youtube.com/watch?v=I7PfunkG5QM) · [FEConf 2026](../events/2026-feconf.md) · 25분
+- [신대륙을 향한 카카오페이증권 프론트엔드 항해기](https://www.youtube.com/watch?v=lzC2kbUEDkU) · [FEConf 2026](../events/2026-feconf.md) · 29분
+- [Lighthouse는 100점인데 왜 느릴까? - 미리캔버스로 짚어본 런타임 성능 개선 포인트](https://www.youtube.com/watch?v=FpSp9SIMl0s) · [FEConf 2026](../events/2026-feconf.md) · 28분
+- [Agent First CMS](https://www.youtube.com/watch?v=Au83-HEIMGM) · [FEConf 2026](../events/2026-feconf.md) · 29분
+- [이미지 한 장을 편집 가능한 레이어로: Cloud AI에서 On-device AI와 WebGPU까지](https://www.youtube.com/watch?v=fr5gc3uJHmM) · [FEConf 2026](../events/2026-feconf.md) · 33분
+- [UI가 포함된 PR인데, AI 믿고 그냥 merge할까요?](https://www.youtube.com/watch?v=QUglAFnEj1w) · 김수진 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 17분
 - [Frontend Developer - 토스증권 AI 개발로 배운 실전 인터랙션 팁](https://www.youtube.com/watch?v=G7yn-oqYcUA) · 이승현 · [토스증권 Tech Talk Talk 2026](../events/2026-toss-techtalktalk.md) · 13분
 - [Frontend Developer - 우당탕탕 디자인 시스템](https://www.youtube.com/watch?v=euhTCY3u4Mo) · 박건영 · [토스증권 Tech Talk Talk 2026](../events/2026-toss-techtalktalk.md) · 19분
 - [Frontend Developer - 토스증권 FE 인프라 전반](https://www.youtube.com/watch?v=7lOahOMThrA) · 장재영 · [토스증권 Tech Talk Talk 2026](../events/2026-toss-techtalktalk.md) · 23분
@@ -13,6 +34,7 @@
 
 ## 2025년
 
+- [Let's speak about Accessibility](https://www.youtube.com/watch?v=ZSuEIYBHX1M) · Matthias Geisler · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 32분
 - [배민 모션시스템 二.O: ≪春의 호흡≫ 제 1형 Spring 주무르기](https://www.youtube.com/watch?v=DX3GBKycgJM) · 허준 · [우아콘 2025](../events/2025-woowacon.md) · 37분
 - [당연해진 디자인시스템, 그다음 이야기: AST와 MCP로 여는 미래](https://www.youtube.com/watch?v=HTHcsVgI_CM) · 권현아, 이상철 · [우아콘 2025](../events/2025-woowacon.md) · 38분
 - ["어드민스튜디오" 웹 에디터 설계하기: 스키마 기반 렌더링, 데이터 연동과 인프라까지](https://www.youtube.com/watch?v=_GljZPe4_G4) · 김요욱, 이재원 · [우아콘 2025](../events/2025-woowacon.md) · 38분
@@ -43,6 +65,7 @@
 
 ## 2024년
 
+- [웹 프론트엔드 성능 최적화 적용하기](https://www.youtube.com/watch?v=9zGFFnzcAp0) · 장세영, 이유진, 임수현 · [제7회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-7.md) · 29분
 - [LLM Chatbot 브라우저 익스텐션 개발기](https://www.youtube.com/watch?v=V_-qqEM3P5w) · [삼성 개발자 콘퍼런스 코리아 2024](../events/2024-sdc-korea.md) · 22분
 - [복잡한 비즈니스에서 중복 개발을 줄이기 위한 Module Federation Platform 구축](https://www.youtube.com/watch?v=QCrfQhRguss) · 마광휘 · [우아콘 2024](../events/2024-woowacon.md) · 42분
 - [통합테스트로 보다 안전한 웹프런트엔드 서비스 제공하기](https://www.youtube.com/watch?v=W1wXw3uQya8) · 이호빈 · [우아콘 2024](../events/2024-woowacon.md) · 29분
@@ -80,6 +103,7 @@
 - [모던 웹 기술로 C++ 기반 렌더링 엔진 테스트 자동화하기](https://www.youtube.com/watch?v=oYcUSmt78VA) · [FEConf 2024](../events/2024-feconf.md) · 39분
 - [메타버스 서비스(ZEP)에서 게임과 WebRTC를 함께 적용하기](https://www.youtube.com/watch?v=3al1OqO6y0k) · [FEConf 2024](../events/2024-feconf.md) · 39분
 - [7가지 플랫폼 서버로 프론트엔드 버프 마법 걸기](https://www.youtube.com/watch?v=C2HCHVXJNPs) · [FEConf 2024](../events/2024-feconf.md) · 40분
+- [프론트엔드 개발자가 Linux를 만났을 때 : 우분투 환경에서 electron기반 소프트웨어 구축하기](https://www.youtube.com/watch?v=X7Doqm48q7c) · [UbuCon Korea 2024](../events/2024-ubucon-korea.md) · 26분
 - [달리는 기차의 바퀴 갈아끼우기: 인프런 프론트엔드 마이그레이션 여정](https://www.youtube.com/watch?v=iBEEdMIU6Kk) · [인프콘 2024](../events/2024-infcon.md) · 38분
 - [디자인 시스템의 명과 암](https://www.youtube.com/watch?v=_CTE7f4SSH8) · [인프콘 2024](../events/2024-infcon.md) · 42분
 - [7년 동안 하나 만들었습니다: 프론트엔드 개발의 결정적 순간](https://www.youtube.com/watch?v=XmCcQvqlHs0) · [인프콘 2024](../events/2024-infcon.md) · 30분
@@ -128,6 +152,7 @@
 - [Server-driven UI로 다이나믹한 서비스 효율화하기](https://www.youtube.com/watch?v=EuDOn7255gI) · [SLASH 23](../events/2023-slash.md) · 10분
 - [퍼널: 쏟아지는 페이지 한 방에 관리하기](https://www.youtube.com/watch?v=NwLWX2RNVcw) · [SLASH 23](../events/2023-slash.md) · 16분
 - [Server-driven UI로 토스의 마지막 어드민 만들기](https://www.youtube.com/watch?v=3wxG1WLDONI) · [SLASH 23](../events/2023-slash.md) · 13분
+- [공동편집 기술로 FMS(차량관리시스템) 양방향/실시간 동기화를?](https://www.youtube.com/watch?v=yuaR5qFl4Z4) · [1st Softeer Tech Meet-up](../events/2023-softeer-tech-meetup-1.md) · 27분
 - [하나의 코드로 React, Vue, Svelte 등 모든 프레임워크를 지원할 수 있는 CFCs Reactive](https://www.youtube.com/watch?v=wyuQ9na8r40) · 최연규 · [DEVIEW 2023](../events/2023-deview.md) · 41분
 - [UI 빌더를 지탱하는 레고 블록 같은 아키텍처 만들기](https://www.youtube.com/watch?v=zncmO90s0sk) · 김훈민 · [DEVIEW 2023](../events/2023-deview.md) · 43분
 - [중요한 건 꺾이지 않는 마음: 스마트에디터의 도전](https://www.youtube.com/watch?v=jRdIoxi_xIU) · 김성원, 이진 · [DEVIEW 2023](../events/2023-deview.md) · 43분
@@ -146,6 +171,7 @@
 - [마이크로프론트엔드. 실무에 쓸만할까?](https://www.youtube.com/watch?v=DOS0YPwdnhk) · [if(kakao)dev2022](../events/2022-ifkakao.md) · 10분
 - [카카오페이 프론트엔드 개발팀의 Client Side Rendering 환경 고도화](https://www.youtube.com/watch?v=CUSy500EuDs) · [if(kakao)dev2022](../events/2022-ifkakao.md) · 28분
 - [Sentry를 이용한 에러 추적기, React의 선언적 에러 처리](https://www.youtube.com/watch?v=012IPbMX_y4) · [if(kakao)dev2022](../events/2022-ifkakao.md) · 28분
+- [비동기가 없는 것처럼 작성하는 리액트 컴포넌트](https://www.youtube.com/watch?v=ypj2rCP1vr4) · 이종은 · [Lablup Conf 2nd](../events/2022-lablup-conf.md) · 26분
 - [거대한 서비스 쪼개서 마이크로 프런트엔드 만들기](https://www.youtube.com/watch?v=BWyCH_fv81g) · [NHN FORWARD 22](../events/2022-nhn-forward.md) · 42분
 - [괴물 같이 변한 Dooray! 웹앱 정리하기](https://www.youtube.com/watch?v=PxQK9LsCrWA) · [NHN FORWARD 22](../events/2022-nhn-forward.md) · 40분
 - [밑바닥부터 만들어 보는 UI 프레임워크](https://www.youtube.com/watch?v=VREoOWBOUW8) · [NHN FORWARD 22](../events/2022-nhn-forward.md) · 34분
@@ -299,4 +325,4 @@
 
 ---
 
-다른 주제: [AI (1283)](./ai.md) · [백엔드 (682)](./backend.md) · [모바일 (367)](./mobile.md) · [인프라·DevOps (1161)](./infra-devops.md) · [데이터 (501)](./data.md) · [보안 (281)](./security.md) · [게임 (352)](./game.md) · [디자인·기획 (106)](./design-product.md) · [문화·커리어 (397)](./culture-career.md) · [기타 (578)](./etc.md)
+다른 주제: [AI (1420)](./ai.md) · [백엔드 (702)](./backend.md) · [모바일 (377)](./mobile.md) · [인프라·DevOps (1236)](./infra-devops.md) · [데이터 (515)](./data.md) · [보안 (300)](./security.md) · [게임 (401)](./game.md) · [디자인·기획 (112)](./design-product.md) · [문화·커리어 (419)](./culture-career.md) · [기타 (601)](./etc.md)

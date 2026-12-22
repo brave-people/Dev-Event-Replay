@@ -1,11 +1,41 @@
 # AI 세션 다시보기
 
-> [← 행사 목록](../README.md) · 세션 1283개
+> [← 행사 목록](../README.md) · 세션 1420개
 
-> [2026년 (88)](#2026년) · [2025년 (296)](#2025년) · [2024년 (266)](#2024년) · [2023년 (236)](#2023년) · [2022년 (168)](#2022년) · [2021년 (124)](#2021년) · [2020년 (53)](#2020년) · [2019년 (23)](#2019년) · [2018년 (29)](#2018년)
+> [2026년 (161)](#2026년) · [2025년 (314)](#2025년) · [2024년 (289)](#2024년) · [2023년 (243)](#2023년) · [2022년 (177)](#2022년) · [2021년 (131)](#2021년) · [2020년 (53)](#2020년) · [2019년 (23)](#2019년) · [2018년 (29)](#2018년)
 
 ## 2026년
 
+- [AI도 연구하는 시대, 모두의 연구는 어디로 가는가](https://www.youtube.com/watch?v=ESridSp7Kok) · 김덕진(IT커뮤니케이션연구소 소장) · [모두콘 2026](../events/2026-moducon.md) · 37분
+- [AI 아이들링: 엔진은 도는데, 왜 우리는 제자리일까](https://www.youtube.com/watch?v=31Q6hgq0Lik) · 장동선(POSTECH 특임교수)·강명구(미래탐험공동체 이사) · [모두콘 2026](../events/2026-moducon.md) · 1시간 6분
+- [Scaling Intelligence: Infrastructure for the Agentic AI Era](https://www.youtube.com/watch?v=bX4FuBXyuE0) · 이진원(하이퍼엑셀 CTO) · [모두콘 2026](../events/2026-moducon.md) · 41분
+- [배민 검색이 AI 검색이 되기까지](https://www.youtube.com/watch?v=bI3anrKR3-E) · 이승효, 염하늘 · [우아콘 2026](../events/2026-woowacon.md) · 29분
+- [연결은 가볍게, 보안은 단단하게: 우아한 MCP HUB](https://www.youtube.com/watch?v=31onI2i0cYY) · 김동환, 이소민 · [우아콘 2026](../events/2026-woowacon.md) · 33분
+- [옆자리 동료에게 AI를 알려주지 않기로 했다](https://www.youtube.com/watch?v=0QAevSFDb9A) · 김사랑 · [우아콘 2026](../events/2026-woowacon.md) · 34분
+- [5년의 다국어 숙제, LLM으로 해결하기](https://www.youtube.com/watch?v=s9IJkSg7pCc) · 박경태, 남진호 · [우아콘 2026](../events/2026-woowacon.md) · 29분
+- [확률적 모델 위에 결정적 시스템: 배민 에이전트 개발기](https://www.youtube.com/watch?v=EGv665g_K0w) · 성시형, 장재주 · [우아콘 2026](../events/2026-woowacon.md) · 35분
+- [해커톤 우승작을 실시간 콜봇으로: 하네스 엔지니어링](https://www.youtube.com/watch?v=vwebK45M2YM) · 김영남, 김동화 · [우아콘 2026](../events/2026-woowacon.md) · 33분
+- [AI 네이티브 워크플로: 개인의 역량을 넘어 조직의 역량으로](https://www.youtube.com/watch?v=8JbMx8msb3E) · 유동식 · [우아콘 2026](../events/2026-woowacon.md) · 33분
+- [의도와 코드는 언제부터 어긋났을까](https://www.youtube.com/watch?v=6cbiWeNie1s) · 김은영, 이광기 · [우아콘 2026](../events/2026-woowacon.md) · 38분
+- [헤드리스 어드민: UI에서 AI로 환승한 어드민 이야기](https://www.youtube.com/watch?v=Q1sbhmZI8BQ) · 이주영 · [우아콘 2026](../events/2026-woowacon.md) · 32분
+- [SQL에서 AI 에이전트로: 개인화 마케팅 플랫폼 구축기](https://www.youtube.com/watch?v=tY7maGUlP_Y) · 김정림, 이범석 · [우아콘 2026](../events/2026-woowacon.md) · 35분
+- ["AI야, 네 글 너무 밤티나" 18년 기록을 AI 스킬로](https://www.youtube.com/watch?v=J6nGjm_VPOU) · 유영경, 조은현, 임동준 · [우아콘 2026](../events/2026-woowacon.md) · 50분
+- [맥락을 읽는 사람, 단어를 읽는 에이전트: 물류 지식저장소](https://www.youtube.com/watch?v=1ZAcapkXwFM) · 반선호, 김현우, 최우창 · [우아콘 2026](../events/2026-woowacon.md) · 31분
+- [AI로 만든 도구가 더 많은 사람과 동료들에게 쓰이려면](https://www.youtube.com/watch?v=oAv9R-4sGgo) · 고재형, 이재원 · [우아콘 2026](../events/2026-woowacon.md) · 38분
+- [만들긴 했는데, 이걸 정말 운영해도 될까요?](https://www.youtube.com/watch?v=3ezVdG-3Blc) · 김지은, 이주현 · [우아콘 2026](../events/2026-woowacon.md) · 39분
+- [CS 인입 예측: LightGBM부터 파운데이션 모델까지](https://www.youtube.com/watch?v=ZjBLGuaY26k) · 윤빛나 · [우아콘 2026](../events/2026-woowacon.md) · 27분
+- [Visual Intelligence, 빠르게 실제 서비스까지](https://www.youtube.com/watch?v=4sglRTOprjA) · 임현호, 조은진 · [우아콘 2026](../events/2026-woowacon.md) · 34분
+- [트랜스포머 인코더 CPU 추론 최적화](https://www.youtube.com/watch?v=EOvdTkGhQlU) · 손규빈 · [우아콘 2026](../events/2026-woowacon.md) · 37분
+- [우아한형제들의 AI 거버넌스, 플랫폼에 담다](https://www.youtube.com/watch?v=pNFwuToIPxU) · 이준수 · [우아콘 2026](../events/2026-woowacon.md) · 34분
+- [물어볼 사람이 없어 AI에게 묻고, 틀리면 들키게 했습니다](https://www.youtube.com/watch?v=1LjpXU6Egrg) · 김정훈 · [우아콘 2026](../events/2026-woowacon.md) · 24분
+- [로봇 자율주행의 End-to-End 학습과 시뮬레이션 검증](https://www.youtube.com/watch?v=2Ko4ayyAJTA) · 이범희, 여승훈 · [우아콘 2026](../events/2026-woowacon.md) · 39분
+- [에이전트와 LLM을 위한 실무 중심의 AI 기반 옵저버빌리티](https://www.youtube.com/watch?v=aCLRcbZ8yys) · [Datadog Summit Seoul 2026](../events/2026-datadog-summit-seoul.md) · 30분
+- [데이터독을 활용한 AI 에이전트 자기 강화 루프 시스템 구축 여정](https://www.youtube.com/watch?v=Q0-S4QV3gzA) · [Datadog Summit Seoul 2026](../events/2026-datadog-summit-seoul.md) · 29분
+- [Datadog 옵저버빌리티에서 MCP 기반 자율형 SRE AI 시스템 구축까지](https://www.youtube.com/watch?v=w7iQ1E0gkbQ) · [Datadog Summit Seoul 2026](../events/2026-datadog-summit-seoul.md) · 26분
+- [Observability for AI: 다시, 표준화](https://www.youtube.com/watch?v=r5IkhHDbkaU) · [Datadog Summit Seoul 2026](../events/2026-datadog-summit-seoul.md) · 13분
+- [토스 추천 파운데이션 모델 TASTE 개발기](https://www.youtube.com/watch?v=b-6ZgPmz4x8) · [SLASH Live Ep. 1 - 토스의 AI 모델](../events/2026-toss-slash-live-1.md) · 18분
+- [토스는 AI모델을 어떻게 서빙할까](https://www.youtube.com/watch?v=t_35VpGYgiY) · [SLASH Live Ep. 1 - 토스의 AI 모델](../events/2026-toss-slash-live-1.md) · 21분
+- [기계음 같던 AI 콜, 토스는 진짜 대화로 바꿨습니다](https://www.youtube.com/watch?v=j41oq_xbTgs) · [SLASH Live Ep. 1 - 토스의 AI 모델](../events/2026-toss-slash-live-1.md) · 19분
 - [개발 라이프사이클에서 AI가 변화시킨 것들](https://www.youtube.com/watch?v=QMYWRoIlJqs) · 이기택, 유호현, 염수연, 이진석, 김성민 · [if(kakao)26](../events/2026-ifkakao.md) · 36분
 - [AI로 오래 미뤄둔 변화를 실행하는 법](https://www.youtube.com/watch?v=y0EOzr24Sbw) · 김광수, 이승아, 최원섭, 박경태 · [if(kakao)26](../events/2026-ifkakao.md) · 42분
 - [AI를 계속 쓰기 위해, 우리가 정한 것들](https://www.youtube.com/watch?v=dfkKVbeBXew) · 오영은, 김준호, 노지영, 류하선 · [if(kakao)26](../events/2026-ifkakao.md) · 42분
@@ -39,6 +69,47 @@
 - [좋은 AI를 모으면, 모두의 AI가 될까요? : 카카오가 "모두의 AI"를 만드는 방법](https://www.youtube.com/watch?v=RBJQTqq9aUo) · 유용하 · [if(kakao)26](../events/2026-ifkakao.md) · 34분
 - [Viking: 개발 지식은 아무것도 몰라도 되는 카카오의 바이브코딩 플랫폼 탄생기](https://www.youtube.com/watch?v=e_RDlflNs9Q) · 임희섭 · [if(kakao)26](../events/2026-ifkakao.md) · 26분
 - ["이 광고 왜 잘됐죠?" 광고주 성과를 진단하는 똑똑한 AI 에이전트 서비스 개발기](https://www.youtube.com/watch?v=Nl6SyZmBnoU) · 제현승, 신보현 · [if(kakao)26](../events/2026-ifkakao.md) · 28분
+- [Opening](https://www.youtube.com/watch?v=F3G4_KSd8Hg) · [KVCache Meetup Korea](../events/2026-kvcache-meetup.md) · 9분
+- [CXL for KVCache](https://www.youtube.com/watch?v=DS5Z-DJcEJg) · [KVCache Meetup Korea](../events/2026-kvcache-meetup.md) · 22분
+- [Analyzing Utilization of GPU and HBM in LLM Serving Systems](https://www.youtube.com/watch?v=NE4b_GNDCtQ) · [KVCache Meetup Korea](../events/2026-kvcache-meetup.md) · 17분
+- [LLM Inference Engine for RNGD](https://www.youtube.com/watch?v=3V9rgesRano) · [KVCache Meetup Korea](../events/2026-kvcache-meetup.md) · 33분
+- [LMCache: An Unified KV Cache Management Layer with Multi-Platform Architecture](https://www.youtube.com/watch?v=TfBwm3xBTjs) · [KVCache Meetup Korea](../events/2026-kvcache-meetup.md) · 32분
+- [Opening Keynote: Chatbots to Agentic Workflows](https://www.youtube.com/watch?v=oUuKHS2LK1M) · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 58분
+- [Keynote 1: From Individual Productivity to Enterprise Wide Impact](https://www.youtube.com/watch?v=d361uHdb0Uo) · David Green · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 40분
+- [Keynote 2: Visual Reasoning: will be bigger than language reasoning](https://www.youtube.com/watch?v=yaulETBVlic) · Ranjay Krishna · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 27분
+- [Keynote 3: Architectures for Agentic Intelligence](https://www.youtube.com/watch?v=PcjXZbKEu8w) · 김윤형 · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 21분
+- [Panel Discussion: The Convergence of Agentic AI and Physical AI](https://www.youtube.com/watch?v=ApSOnpKDkUg) · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 30분
+- [Toward Human-Level Efficiency in AI](https://www.youtube.com/watch?v=2QXyKGeG0XU) · 황인철 · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 23분
+- [On-Device AI Platform of Samsung](https://www.youtube.com/watch?v=icLpvDc-u-s) · 이윤수 · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 20분
+- [World Modelling: Promise & Perils](https://www.youtube.com/watch?v=Bc81qkQjJBU) · Timothy Hospedales · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 22분
+- [The Promise and Limitations of Robot Foundation Models for Massive Robot Scaling](https://www.youtube.com/watch?v=kgX-E_cRoc8) · Kris Hauser · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 25분
+- [Self-evolving AI: AI That Learns and Improves Itself](https://www.youtube.com/watch?v=JMSv70peGvI) · 이강욱 · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 19분
+- [Personalizing AI without Forgetting](https://www.youtube.com/watch?v=FK6avhG_2DQ) · Juan Carlos Niebles · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 23분
+- [Business Value Creation Cases through External AX](https://www.youtube.com/watch?v=9fPj9uAxHPQ) · Ajaz Munsiff · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 52분
+- [Putting Claude to Work Safely](https://www.youtube.com/watch?v=Lk6SNk2PFV0) · 최상근 · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 48분
+- [Toward AI-Native DS](https://www.youtube.com/watch?v=9hnkybD6_8Q) · 한재준 · [삼성 AI 포럼 2026 (제10회)](../events/2026-samsung-ai-forum.md) · 48분
+- [기업환경에서 AI Agent부터 ML까지 하나의 워크플로우로](https://www.youtube.com/watch?v=I1Sfm-YlPhQ) · 하유정 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 13분
+- [오프닝 키노트: AI 산업 시대의 엔드투엔드에 대하여](https://www.youtube.com/watch?v=pEykuNNSqEU) · 신정규 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 35분
+- [패널토크: AI 병목을 해결하는 인퍼런스 최적화](https://www.youtube.com/watch?v=eTMBPbkPFJw) · 김준기, 김태호, 이진원, 이활석 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 55분
+- [LLM Inference 가속 트렌드와 Diffusion LLM 개발기](https://www.youtube.com/watch?v=RglakU0gC6Q) · 이준범 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 30분
+- [AI Factory를 성공으로 이끄는 5가지 핵심 원칙](https://www.youtube.com/watch?v=KUuKVDBMov0) · 홍준혁 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 30분
+- [Furiosa-LLM: High-performance LLM Serving for RNGD](https://www.youtube.com/watch?v=JEd2JnhDaEs) · 최현식 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 29분
+- [AI Agents Platform: 에이전트 생성과 협업을 한자리에](https://www.youtube.com/watch?v=zL1xeuGtBz4) · 문현경 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 31분
+- [그래서 토큰은 누가 관리하나요?](https://www.youtube.com/watch?v=bs4JjF-innI) · 김종민 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 31분
+- [Mannequin: 인간 시연을 로봇 데이터로 바꾸는 RLWRLD의 데이터 파이프라인](https://www.youtube.com/watch?v=KalK7lp8l0k) · 김상우 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 21분
+- [AI는 점점 잘하는데, 어디까지 맡겨도 될까요?](https://www.youtube.com/watch?v=PQBryacMZbo) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 31분
+- [저도 할 수 있어요! 제품이 만들어지는 길목마다 AI 사용하기](https://www.youtube.com/watch?v=40Z9tkkzWbo) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 21분
+- [당근은 왜 LLM Router 를 직접 만들었을까?](https://www.youtube.com/watch?v=anmRVnqdyco) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 21분
+- [너의 문제 곁에 머물고 싶어 : 시행착오를 배움으로 바꾸는 당근 AI 플랫폼 이야기](https://www.youtube.com/watch?v=VPEkpGHUCgs) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 22분
+- [멀티에이전트 플랫폼 구축기 : 덮어놓고 만들다보면 거지꼴을 못 면한다](https://www.youtube.com/watch?v=mz62uqAXhxo) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 28분
+- [당근의 AX와 그 기반](https://www.youtube.com/watch?v=YGxh7rYV9No) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 19분
+- [망치를 쓰지 마세요](https://www.youtube.com/watch?v=NoPi4GV3jFw) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 13분
+- [1년차 PM이 팀 인프라를 만들기까지](https://www.youtube.com/watch?v=GnMbjePKtXg) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 13분
+- [무조건 AI가 정답은 아니었어요](https://www.youtube.com/watch?v=4B04AvfKAV0) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 9분
+- [바이브코딩으로 신사업 돌파하기](https://www.youtube.com/watch?v=0cYwNGATD7U) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 20분
+- [운영 매니저 머릿속을 AI가 읽게 하기](https://www.youtube.com/watch?v=rKiMUJYyBNU) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 12분
+- [신사업에서 팀이 함께 쓸 AI 인프라 만들기](https://www.youtube.com/watch?v=n0PkvTDYt7M) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 8분
+- [이것도 로건이 만든 거예요? 피플팀 담당자가 AI와 함께 일하는 방법](https://www.youtube.com/watch?v=pLaE9SismxI) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 29분
 - [ML Engineer - AI에게 투자정보를 말하게 하기까지](https://www.youtube.com/watch?v=VcWMjGHSOfA) · 정현규 · [토스증권 Tech Talk Talk 2026](../events/2026-toss-techtalktalk.md) · 20분
 - [ML Engineer - 토스증권 추천과 검색은 어떻게 진화하고 있을까?](https://www.youtube.com/watch?v=7jINAKEjXXc) · 황호익 · [토스증권 Tech Talk Talk 2026](../events/2026-toss-techtalktalk.md) · 19분
 - [ML Engineer - LLM 서빙, 띄우는 것과 잘 띄우는 것 사이](https://www.youtube.com/watch?v=Z6JfgjIauSw) · 김민규 · [토스증권 Tech Talk Talk 2026](../events/2026-toss-techtalktalk.md) · 17분
@@ -66,6 +137,8 @@
 - [AI에게 코드의 "작법"을 가르치다 ─ 품질과 속도를 양립하는 팀 개발의 설계](https://www.youtube.com/watch?v=EerAw1_pN9w) · [Tech-Verse 2026 (한국어)](../events/2026-tech-verse.md) · 12분
 - [Flava MCP Hub가 뚫어온 길: AI 시대의 배관 공사](https://www.youtube.com/watch?v=uJK-_Y-vM9M) · [Tech-Verse 2026 (한국어)](../events/2026-tech-verse.md) · 31분
 - [미디어 콘텐츠 생태계 설계 — AI 생성 콘텐츠 통합 사례 소개](https://www.youtube.com/watch?v=HUd1oV9I7aU) · [Tech-Verse 2026 (한국어)](../events/2026-tech-verse.md) · 27분
+- [When AI Breaks, Who Do You Blame?](https://www.youtube.com/watch?v=Muv4aYlxYHc) · Yadi Narayana, 정영석 · [Datadog Live Seoul 2026](../events/2026-datadog-live-seoul.md) · 23분
+- [Slack에서 물어봤더니, Datadog이 대답했다.](https://www.youtube.com/watch?v=kFtcYhRJHjw) · 이종서 · [Datadog Live Seoul 2026](../events/2026-datadog-live-seoul.md) · 26분
 - [사내망에 Claude Code를 심다 — 엔비디아 DGX Spark 128GB로 구현하는 로컬 코딩 에이전트 SquareCode & DeepWork 하네스 개발기](https://www.youtube.com/watch?v=-UqIL078r08) · [데이터야놀자 2026](../events/2026-datayanolja.md) · 34분
 - [AI가 깊이를 가질 수 있는가?](https://www.youtube.com/watch?v=8mvAdwjOGAM) · 김지영 · [데이터야놀자 2026](../events/2026-datayanolja.md) · 27분
 - [나는 올해 채용 계획을 취소했다. - Claude Code와 데이터 직군의 방향성](https://www.youtube.com/watch?v=LnU0u_fajpA) · 임정 · [데이터야놀자 2026](../events/2026-datayanolja.md) · 37분
@@ -135,6 +208,15 @@
 - [생성형 AI가 빅데이터를 만났을 때: Agentic AI를 통한 Big Data Assistant의 진화](https://www.youtube.com/watch?v=i_D-v_u-2AU) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 22분
 - [연구실에서 주머니 속으로: Audio Eraser의 온디바이스 여정](https://www.youtube.com/watch?v=_EVg6rzTm2A) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 26분
 - [한 장의 사진, 수백 개의 상상력: 참조 이미지 기반 생성 기술](https://www.youtube.com/watch?v=0yWf4PiKUJ4) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 22분
+- [기조 연설: 에이전트 AI 시대 클라우드 네이티브 개발자의 대응](https://www.youtube.com/watch?v=F3OzEEIubF4) · 윤석찬, 최용호, AWS · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 27분
+- [대용량 트래픽 CDN 로그 분석을 위한 LLM Agent 설계 방안](https://www.youtube.com/watch?v=0gZbvgCIOgI) · 최성우, GS네오텍 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 10분
+- [Live Demo로 알아보는 100% Serverless기반 AI Agent 구현](https://www.youtube.com/watch?v=8oZXMoxg5Vg) · 박상운, RECON Labs · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 29분
+- [AI Observability 관리를 통해 AI Agent 투명하게 다루기](https://www.youtube.com/watch?v=xgjlsfv5sEw) · 오형근, AUSG · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 23분
+- [Amazon Nova로 혁신하는 인플루언서 마케팅: 수동 검수에서 AI 자동 평가로의 전환](https://www.youtube.com/watch?v=IPN-sTfQ2FE) · 송종근, 누리하우스 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 26분
+- [Bedrock AgentCore 기반 인프라 관리 에이전트 개발 후기](https://www.youtube.com/watch?v=YrHAWWr2VSA) · 김현민, 메가존클라우드 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 12분
+- [해커톤 수상자들이 밝히는 Amazon Q Developer 활용 비법](https://www.youtube.com/watch?v=pKCs5yvwNmc) · 이은지, AUSG · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 25분
+- [AI 글쓰기](https://www.youtube.com/watch?v=4TstWSk1Zm0) · 이광춘 · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 30분
+- [OSS Case Study: Connect Any LLM](https://www.youtube.com/watch?v=FX_P7_hVo1s) · Justin Yoo, Yewon Lim · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 28분
 - [Keynote 01: 검색을 넘어 실행까지: 사용자 경험의 진화](https://www.youtube.com/watch?v=BMkTS2hfFY4) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 28분
 - [Keynote 02: 도구를 넘어 파트너로: 비즈니스 에이전트의 시작](https://www.youtube.com/watch?v=1B4J4ZAV-hA) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 20분
 - [Keynote 04: AI, 모두를 위한 도전](https://www.youtube.com/watch?v=cIgs5aDuz7U) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 24분
@@ -275,6 +357,7 @@
 - [문의 대응을 효율화하기 위한 RAG 기반 봇 도입하기](https://www.youtube.com/watch?v=AR8ZURQX-b0) · 이채승 · [PyCon Korea 2025](../events/2025-pycon.md) · 30분
 - [MCP로 데이터 엔지니어 업무 자동화하기](https://www.youtube.com/watch?v=AGwlhE02cpc) · 이왕원 · [PyCon Korea 2025](../events/2025-pycon.md) · 20분
 - [자비스, 내 서비스에 무슨 문제가 있는거야? 자연어 기반 운영 흐름과 MCP 개발기](https://www.youtube.com/watch?v=23_1DPvbuPg) · 김민석 · [PyCon Korea 2025](../events/2025-pycon.md) · 28분
+- [AI를 활용한 리눅스 커널 파라미터 자동 최적화](https://www.youtube.com/watch?v=IeCsAIqiuOk) · 최정민 · [UbuCon Korea 2025](../events/2025-ubucon-korea.md) · 29분
 - [Context-Aware Real-time Sentiment for Stock Trading](https://www.youtube.com/watch?v=dN7ZJe9vdms) · 英雄豪傑(영웅호걸) 팀 · [제22회 보아즈(BOAZ) 빅데이터 컨퍼런스](../events/2025-boaz-22.md) · 11분
 - [소마챗 Agentic RAG 기반 소아마취 업무지원 챗봇](https://www.youtube.com/watch?v=MWDYzUQjHuY) · 땡큐쏘아마취 팀 · [제22회 보아즈(BOAZ) 빅데이터 컨퍼런스](../events/2025-boaz-22.md) · 13분
 - [Wispy: 3D 친구 'Wispy'와 함께하는 특별한 AI 대화](https://www.youtube.com/watch?v=JKmAq6KH8Zc) · 토이스토리 팀 · [제22회 보아즈(BOAZ) 빅데이터 컨퍼런스](../events/2025-boaz-22.md) · 18분
@@ -286,6 +369,8 @@
 - [STEAL THE SHOW 작고 빠르게, 자동화로 만드는 금융 특화 LLM 내재화 전략](https://www.youtube.com/watch?v=VulWhToQUp8) · 김민규 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 22분
 - [극한 AI 활용기, 부족한 레이블로 쇼핑 카탈로그 자동화하기](https://www.youtube.com/watch?v=1RG8-24Sb0c) · 이동준 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 21분
 - [LG AI Talk Concert 2025 - Shaping the Future of AI](https://www.youtube.com/watch?v=EGzIMo4AizA) · [LG AI Talk Concert 2025](../events/2025-lg-ai-talk-concert.md) · 1시간 10분
+- [Keynote](https://www.youtube.com/watch?v=X3ZwqbUkNmA) · 이동기 · [제8회 데보션(DEVOCEAN) 테크 데이](../events/2025-devocean-techday-8.md) · 11분
+- [리벨리온의 LLM Serving Stack](https://www.youtube.com/watch?v=BNejw0Hjo7k) · [제8회 데보션(DEVOCEAN) 테크 데이](../events/2025-devocean-techday-8.md) · 26분
 - [난 spring에서 ml 서빙을 해봤어요](https://www.youtube.com/watch?v=iQqG6PgAW9w) · 김수원 · [스프링캠프 2025](../events/2025-springcamp.md) · 31분
 - [Amazon Q Developer와 함께 하는 생성형 AI시대 헤쳐나가기!](https://www.youtube.com/watch?v=Die_elisP8M) · 이상현 · [스프링캠프 2025](../events/2025-springcamp.md) · 41분
 - [모델 컨텍스트 프로토콜(MCP)로 진화하는 지능형 실무 자동화- 클로드와 OpenAI를 곁들인](https://www.youtube.com/watch?v=gr3tODRYM1M) · 맹윤호 · [데이터야놀자 2025](../events/2025-datayanolja.md) · 41분
@@ -357,6 +442,12 @@
 - [AI기반 DC Ops Total Platform](https://www.youtube.com/watch?v=kW2xzSSBnSw) · 윤정림 (kt cloud DC플랫폼기술팀) · [kt cloud: summit 2025](../events/2025-kt-cloud-summit.md) · 23분
 - [AI 반도체를 이용한 국책사업 성공 사례](https://www.youtube.com/watch?v=3H9XJW1aMCw) · 곽재도 (과학기술정보통신부 인공지능산업융합사업단 본부장) · [kt cloud: summit 2025](../events/2025-kt-cloud-summit.md) · 19분
 - [AI 코딩 에이전트, 더 똑똑하게 쓰기](https://www.youtube.com/watch?v=LVc3FUDlE7o) · 김대권 (당근마켓) · [구름 COMMIT · AI 코딩 에이전트, 더 똑똑하게 쓰기](../events/2025-goorm-commit-0423.md) · 57분
+- [A Journey From TCP architecture To Production-level LLMs](https://www.youtube.com/watch?v=7ZMhDH_n8ps) · 김솔(FuriosaAI) · [PyTorchKR Conference 2025](../events/2025-pytorchkr-conference.md) · 32분
+- [TheJourneyToReproduceDeepseek-R1](https://www.youtube.com/watch?v=2biZOkcL98A) · 이정엽(Dnotitia) · [PyTorchKR Conference 2025](../events/2025-pytorchkr-conference.md) · 36분
+- [Backend.AI: 모든 AI 가속기를 위한 통합 플랫폼](https://www.youtube.com/watch?v=iR5hTsrgpAk) · 조규진(Lablup) · [PyTorchKR Conference 2025](../events/2025-pytorchkr-conference.md) · 32분
+- [PyTorch Foundation 소개](https://www.youtube.com/watch?v=fIWYc5uEE80) · 이제응(Linux Foundation) · [PyTorchKR Conference 2025](../events/2025-pytorchkr-conference.md) · 8분
+- [PyTorch On Rebellions\_AIAccelerators](https://www.youtube.com/watch?v=5FpeLaeDHaU) · 김홍석(rebellions\_) · [PyTorchKR Conference 2025](../events/2025-pytorchkr-conference.md) · 33분
+- [PyTorch Roadmap 및 개발 이야기](https://www.youtube.com/watch?v=zlXhyeBeQJ0) · Alban Desmaison(Meta) · [PyTorchKR Conference 2025](../events/2025-pytorchkr-conference.md) · 34분
 - [Gleo AI SDK](https://www.youtube.com/watch?v=WTP-wqC-PyY) · [Pleos 25](../events/2025-pleos.md) · 38분
 - [End-to-End Autonomous Driving Models for Real-world Deployment](https://www.youtube.com/watch?v=5_lSaE9Uzh8) · [Pleos 25](../events/2025-pleos.md) · 24분
 - [Expanding Mobility Intelligence with Data](https://www.youtube.com/watch?v=P224kQpLtI0) · [Pleos 25](../events/2025-pleos.md) · 21분
@@ -411,11 +502,20 @@
 - [사람과 세상을 이해하는 AI와 SW](https://www.youtube.com/watch?v=hDx_bUthvkY) · 류석영 (KAIST \| 카카오임팩트) · [모두콘 2024](../events/2024-moducon.md) · 33분
 - [종단간 학습 기반 멀티모달 자율주행 기술 연구](https://www.youtube.com/watch?v=8qw35AiK65A) · 이성진 (동서울대학교 \| Autonomous Driving LAB) · [모두콘 2024](../events/2024-moducon.md) · 14분
 - ["생성형 AI의 설명력”을 평가하기 위한 Gold Label 데이터 찾기](https://www.youtube.com/watch?v=L5CRHBW09VI) · 강나현 (Explainable AI for finance LAB) · [모두콘 2024](../events/2024-moducon.md) · 8분
+- [AI시대 자동화 시스템과 대화하는 새로운 방법](https://www.youtube.com/watch?v=47Zs6NxuK8U) · 허홍수 · [제7회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-7.md) · 28분
+- [클라우드에서 AI 탐험기 with AWS](https://www.youtube.com/watch?v=-uKrlVHvMXA) · 강호현 · [제7회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-7.md) · 25분
+- [AI와 떠나는 더 자유로운 여행, Travel GO!](https://www.youtube.com/watch?v=VwJDUlHYnNQ) · 이민우 · [제7회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-7.md) · 27분
 - [Unlock business value with gen AI in the robotics and battery industry (GBL204)](https://www.youtube.com/watch?v=Vft0x8zvOaA) · [AWS re:Invent 2024 한국어 강연](../events/2024-aws-reinvent-korean.md) · 54분
 - [CATCHTABLE’s wait time prediction journey with Amazon SageMaker Canvas (GBL209)](https://www.youtube.com/watch?v=2gQGndni0j8) · [AWS re:Invent 2024 한국어 강연](../events/2024-aws-reinvent-korean.md) · 20분
 - [생성형 AI를 활용한 카카오스타일의 패션 앱 혁신 \[한국어\] (GBL214)](https://www.youtube.com/watch?v=NBGSXrq125U) · [AWS re:Invent 2024 한국어 강연](../events/2024-aws-reinvent-korean.md) · 23분
 - [Improve enterprise business productivity using generative AI (GBL202)](https://www.youtube.com/watch?v=sj_C58AYaR4) · [AWS re:Invent 2024 한국어 강연](../events/2024-aws-reinvent-korean.md) · 1시간 3분
 - [How startups can create disruptive innovations with gen AI on AWS (GBL201)](https://www.youtube.com/watch?v=41nlFHF8a50) · [AWS re:Invent 2024 한국어 강연](../events/2024-aws-reinvent-korean.md) · 53분
+- [Opensource Al with Linux Foundation](https://www.youtube.com/watch?v=n61j8IHkdg8) · 이제응 · [파이토치 한국 사용자 모임 제4회 오프라인 세미나](../events/2024-pytorchkr-seminar-4.md) · 20분
+- [MultimodalLLM 학습기: 강력한 M-LLM 학습에 어떤 점들이 고려되어야 하는가?](https://www.youtube.com/watch?v=jLjepyam628) · 강우영 · [파이토치 한국 사용자 모임 제4회 오프라인 세미나](../events/2024-pytorchkr-seminar-4.md) · 38분
+- [오프닝 및 커뮤니티 소개](https://www.youtube.com/watch?v=c0SPjIiDdjQ) · 박정환 · [파이토치 한국 사용자 모임 제4회 오프라인 세미나](../events/2024-pytorchkr-seminar-4.md) · 10분
+- [ELLAR: An Action Recognition Dataset](https://www.youtube.com/watch?v=U46e_hRLT1M) · 하민세 · [파이토치 한국 사용자 모임 제4회 오프라인 세미나](../events/2024-pytorchkr-seminar-4.md) · 31분
+- [PyTorch 2024 Conference 참석 후기](https://www.youtube.com/watch?v=6Uhb69K0u-A) · 장영 · [파이토치 한국 사용자 모임 제4회 오프라인 세미나](../events/2024-pytorchkr-seminar-4.md) · 19분
+- [왜 AI 백엔드 개발자인가? - NLP(자연어처리), LLM(대형언어모델) 중심 백엔드 개발에 대해](https://www.youtube.com/watch?v=1DKqGSi7Re4) · 최남규 · [파이토치 한국 사용자 모임 제4회 오프라인 세미나](../events/2024-pytorchkr-seminar-4.md) · 43분
 - [애플 인텔리전스를 통해 엿보는 AI 패러다임의 방향](https://www.youtube.com/watch?v=lswSgR5AbJI) · 꼼꼼한 재은씨 · [Let'Swift 2024](../events/2024-letswift.md) · 38분
 - [On-device AI : 생성형 AI 모델의 개발 부터 기기 탑재까지](https://www.youtube.com/watch?v=l_axMXG2VfM) · [삼성 개발자 콘퍼런스 코리아 2024](../events/2024-sdc-korea.md) · 12분
 - [code.i: 삼성의 AI 코딩 어시스턴트를 이해하다](https://www.youtube.com/watch?v=zRtT2wzRGfM) · [삼성 개발자 콘퍼런스 코리아 2024](../events/2024-sdc-korea.md) · 20분
@@ -593,10 +693,20 @@
 - [AI를 가르칠 것인가, AI로 가르칠 것인가](https://www.youtube.com/watch?v=B7Xv6ZC2IS0) · 이수인(에누마 대표) · [SEF2024 Software Edu Fest](../events/2024-sef.md) · 29분
 - [발달장애인 전문가의 시선: AI 서비스 및 품질을 높이는 두 가지 핵심 직무 l 테스트웍스 (QA 서비스팀 이준희, AI 서비스팀 김태민)](https://www.youtube.com/watch?v=BTEmAKHlpl8) · [SEF2024 Software Edu Fest](../events/2024-sef.md) · 29분
 - [생성AI로 똑똑하게 일하는 법](https://www.youtube.com/watch?v=v2icwh-nyl4) · 송요창 · [8월 우아한테크세미나 · 생성AI로 똑똑하게 일하는 법](../events/2024-woowa-seminar-08.md) · 1시간 37분
+- [GraphRAG로 여행 100% 준비하고 떠나기](https://www.youtube.com/watch?v=-Opz2dWc_YQ) · 정이태 · [제6회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-6.md) · 29분
+- [AI Travel Agent, Travel GO](https://www.youtube.com/watch?v=De-1tqMHICQ) · 김하림 · [제6회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-6.md) · 25분
+- [Kubeflow 알아보기](https://www.youtube.com/watch?v=zBqRpSnkdkY) · 김예은 · [제6회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-6.md) · 22분
+- [OpenLLM / RAG 업무 필요 사례](https://www.youtube.com/watch?v=kBdORBDwaKA) · 이길호 · [제6회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-6.md) · 28분
 - [데이터부터 실제 업무에 냅-다 활용하는 ChatGPT 실전 활용편](https://www.youtube.com/watch?v=zmg9fJ7AcPo) · [인프콘 2024](../events/2024-infcon.md) · 41분
 - [AI와 데이터로 실제 운영 효율화가 가능할까? : AI 세차 도입기](https://www.youtube.com/watch?v=0U9SnpIISRM) · [인프콘 2024](../events/2024-infcon.md) · 23분
 - [우리 회사에도 LLM 기반의 서비스를 도입할 수 있을까요?](https://www.youtube.com/watch?v=RF1MGEUvOnE) · [인프콘 2024](../events/2024-infcon.md) · 40분
 - [질문이 답을 바꾼다: AI시대, 좋은 답을 이끄는 질문](https://www.youtube.com/watch?v=OSfT5RYeZCg) · [인프콘 2024](../events/2024-infcon.md) · 22분
+- [Visual AutoRegressive Modeling (VAR)](https://www.youtube.com/watch?v=prvW3pYjdt0) · 김준호 · [파이토치 한국 사용자 모임 제3회 오프라인 세미나](../events/2024-pytorchkr-seminar-3.md) · 48분
+- [AI 투자 전략과 함정](https://www.youtube.com/watch?v=ofN2pICeM70) · 곽호빈 · [파이토치 한국 사용자 모임 제3회 오프라인 세미나](../events/2024-pytorchkr-seminar-3.md) · 37분
+- [김 굽듯이 알아보는 Multimodal Trend](https://www.youtube.com/watch?v=_1xlmw7lRng) · 박정환 · [파이토치 한국 사용자 모임 제3회 오프라인 세미나](../events/2024-pytorchkr-seminar-3.md) · 36분
+- [오프닝 및 커뮤니티 소개](https://www.youtube.com/watch?v=VanqpzMm0Ok) · 박정환 · [파이토치 한국 사용자 모임 제3회 오프라인 세미나](../events/2024-pytorchkr-seminar-3.md) · 19분
+- [퀀트 투자로 돈 잃기](https://www.youtube.com/watch?v=LVQ4rmZUX-I) · 장영 · [파이토치 한국 사용자 모임 제3회 오프라인 세미나](../events/2024-pytorchkr-seminar-3.md) · 39분
+- [LLM 성능의 정점에 선 MoA (Mixture-of-Agents) Flowise로 3분 만에 구현하기](https://www.youtube.com/watch?v=52UZa7MyRFg) · 맹윤호 · [파이토치 한국 사용자 모임 제3회 오프라인 세미나](../events/2024-pytorchkr-seminar-3.md) · 51분
 - [이미지 기반 스팸 대응을 위한 카카오의 AI 기술 활용](https://www.youtube.com/watch?v=s1ah_zcPqFk) · 오창화 Herschel · [kakao tech meet 제6회](../events/2024-kakao-tech-meet-6.md) · 25분
 - [스팸 콘텐츠 대응을 위한 카카오의 대규모 언어 모델(LLM) 도입 사례](https://www.youtube.com/watch?v=W0WvXVlaPS4) · 조혜연 Zoey · [kakao tech meet 제6회](../events/2024-kakao-tech-meet-6.md) · 20분
 - [딥러닝 싸게싸게 서빙하기](https://www.youtube.com/watch?v=bFPprutYkCo) · 이왕원 · [데이터야놀자 2024](../events/2024-datayanolja.md) · 40분
@@ -643,6 +753,10 @@
 - [데이터기반 의사결정을 위한 AI를 활용한 ESG Report 생성하기](https://www.youtube.com/watch?v=LQgUzfyEyB0) · 최유진 · [AWS Summit Seoul 2024](../events/2024-aws-summit.md) · 43분
 - [DeepSpeed을 활용한 Fine-tuning 및 OpsNow Insight 구축 사례](https://www.youtube.com/watch?v=2yVaQPW0DIM) · 조창윤, 이태주 · [AWS Summit Seoul 2024](../events/2024-aws-summit.md) · 29분
 - [From Code to Cloud in the era of AI](https://www.youtube.com/watch?v=0Zyn20KYywY) · 김수영 · [AWS Summit Seoul 2024](../events/2024-aws-summit.md) · 33분
+- [우리는 Customer Service에 ML을 잘못 적용하고 있었다!](https://www.youtube.com/watch?v=TAxFt3w5p-M) · [당근 ML 밋업 1회](../events/2024-daangn-ml-1.md) · 27분
+- [당근 홈피드의 진화와 역사](https://www.youtube.com/watch?v=TcG3JjPIXVc) · [당근 ML 밋업 1회](../events/2024-daangn-ml-1.md) · 25분
+- [LLM을 프로덕션에 적용하며 배운 것들](https://www.youtube.com/watch?v=NzxlIGPbICY) · [당근 ML 밋업 1회](../events/2024-daangn-ml-1.md) · 26분
+- [당근 ML인프라 A to Z : 현재와 미래](https://www.youtube.com/watch?v=gTXBr2r1104) · [당근 ML 밋업 1회](../events/2024-daangn-ml-1.md) · 21분
 - [kt cloud AI 사업현황 및 상품 라인업 소개](https://www.youtube.com/watch?v=GlNIbJSWlp4) · 이태경 AI사업팀장 (kt cloud) · [kt cloud : summit 2024](../events/2024-kt-cloud-summit.md) · 20분
 - [생성 AI 개발과 서비스를 위한 하이퍼스케일러 인프라의 과제](https://www.youtube.com/watch?v=oDhCKkzw2XA) · 신정규 CEO (래블업) · [kt cloud : summit 2024](../events/2024-kt-cloud-summit.md) · 19분
 - [kt cloud에서 만나는 고성능 저비용 AI 추론 반도체](https://www.youtube.com/watch?v=3rRfZlZlSf0) · 박성현 대표 (리벨리온) · [kt cloud : summit 2024](../events/2024-kt-cloud-summit.md) · 18분
@@ -778,6 +892,11 @@
 - [AWS AI/ML 서비스를 활용한 질문 답변(Q/A) 시스템 구축 방법](https://www.youtube.com/watch?v=rhnUoDL8jo8) · 임지훈, GS네오텍 · [AWS Community Day 2023 - Seoul](../events/2023-awscd.md) · 27분
 - [실시간 음성 인식 및 Gen AI 기반 상담사 지원 시스템 구축 사례](https://www.youtube.com/watch?v=1m6ZT_bvoA8) · 김한성, AWSKRUG · [AWS Community Day 2023 - Seoul](../events/2023-awscd.md) · 37분
 - [최신 LLM을 배포하겠습니다. 근데 이제 서버리스를 곁들인](https://www.youtube.com/watch?v=pzkTSAHut3g) · 김민준, 전북대 · [AWS Community Day 2023 - Seoul](../events/2023-awscd.md) · 24분
+- [GenAI on Backend.AI](https://www.youtube.com/watch?v=nv4xAJ1lXhg) · 조규진(Lablup) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 26분
+- [WebGPU를 통한 private 생성 AI의 Hybrid inference 동향](https://www.youtube.com/watch?v=wI6mNOYAxqU) · 고석현(Sionic AI) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 28분
+- [음성 뉴비의 whisper fine-turning 해보기](https://www.youtube.com/watch?v=Qiy9L4Au4zo) · 최성철(부경대학교) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 24분
+- [생성형 AI 어디까지 알아보고 오셨어요?](https://www.youtube.com/watch?v=_Jqn6UMbpiQ) · 김현수(Microsoft) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 29분
+- [VisuTale's AI Vision: Pioneering the Next Wave of Generative Storytelling](https://www.youtube.com/watch?v=11SlI4-ufq4) · Leksikov(Lablup) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 23분
 - [I Love Hands-On과 말로 개발하는 시대](https://www.youtube.com/watch?v=bvKmyBGGt1w) · 이재석 · [제5회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-5.md) · 23분
 - [머신러닝 작가 성장기](https://www.youtube.com/watch?v=I8TnqprIIXA) · 박해선 · [제5회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-5.md) · 17분
 - [2023년의 딥러닝과 LLM 생태계](https://www.youtube.com/watch?v=7zh8Kmv6kcs) · 신정규 · [데보션 10월 Tech 세미나 · 2023년의 딥러닝과 LLM 생태계](../events/2023-devocean-seminar-10.md) · 2시간 18분
@@ -791,11 +910,6 @@
 - [AI로 투자하기...가능? ※주가 예측 X](https://www.youtube.com/watch?v=cRM3phbIQbo) · 곽호빈 · [데이터야놀자 2023](../events/2023-datayanolja.md) · 33분
 - [뭐? 모델링을 안해도 된다구?: Data-centric AI](https://www.youtube.com/watch?v=hX7H-4ZruyM) · 안창배 · [데이터야놀자 2023](../events/2023-datayanolja.md) · 16분
 - [Whisper 모델의 불필요한 Weight 줄여서 학습 비용 절약하기](https://www.youtube.com/watch?v=MDE2HRsfr7g) · 조충현 · [데이터야놀자 2023](../events/2023-datayanolja.md) · 25분
-- [GenAI on Backend.AI](https://www.youtube.com/watch?v=nv4xAJ1lXhg) · 조규진(Lablup) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 26분
-- [WebGPU를 통한 private 생성 AI의 Hybrid inference 동향](https://www.youtube.com/watch?v=wI6mNOYAxqU) · 고석현(Sionic AI) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 28분
-- [음성 뉴비의 whisper fine-turning 해보기](https://www.youtube.com/watch?v=Qiy9L4Au4zo) · 최성철(부경대학교) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 24분
-- [생성형 AI 어디까지 알아보고 오셨어요?](https://www.youtube.com/watch?v=_Jqn6UMbpiQ) · 김현수(Microsoft) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 29분
-- [VisuTale's AI Vision: Pioneering the Next Wave of Generative Storytelling](https://www.youtube.com/watch?v=11SlI4-ufq4) · Leksikov(Lablup) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 23분
 - [자율주행 AI 시대의 주차와 KM 주차관제 솔루션](https://www.youtube.com/watch?v=342KaWS_6TE) · RS Solutions 김형욱, 시흥도시공사 최윤미 · [NEMO 2023](../events/2023-nemo.md) · 24분
 - [새로운 길 안내: 인공지능을 이용한 차선 단위 내비게이션](https://www.youtube.com/watch?v=thqZn03gNAg) · 카카오모빌리티 서정훈 · [NEMO 2023](../events/2023-nemo.md) · 12분
 - [HD Map 자동화를 위한 인공지능 기술](https://www.youtube.com/watch?v=Sj-9MYPG9Zc) · 카카오모빌리티 홍승환 · [NEMO 2023](../events/2023-nemo.md) · 14분
@@ -862,6 +976,13 @@
 - [AI자원의 한계를 뛰어넘는 Hybrid MLOps 플랫폼](https://www.youtube.com/watch?v=-GdiXcbdpUA) · 메가존클라우드 강민주 그룹장 · [kt cloud : SUMMIT 2023](../events/2023-kt-cloud-summit.md) · 20분
 - [ChatGPT로 인한 새로운 패러다임](https://www.youtube.com/watch?v=Aa02UFAB9To) · [데보션 4월 Tech 세미나 · ChatGPT로 인한 새로운 패러다임](../events/2023-devocean-seminar-04.md) · 2시간 14분
 - [오픈소스 SW 기반 MLOps 환경 구축의 어려움과 마키나락스의 MLOps 전종섭](https://www.youtube.com/watch?v=3fveweu37A0) · [프로그래머스 데이터 엔지니어링 컨퍼런스 2회](../events/2023-programmers-de-conference-2.md) · 21분
+- [오프닝](https://www.youtube.com/watch?v=KCpIYgB6zZY) · 장보우 · [파이토치 한국 사용자 모임 제2회 오프라인 세미나](../events/2023-pytorchkr-seminar-2.md) · 10분
+- [키노트 및 커뮤니티 소개](https://www.youtube.com/watch?v=X-zK84bkk8I) · 박정환 · [파이토치 한국 사용자 모임 제2회 오프라인 세미나](../events/2023-pytorchkr-seminar-2.md) · 17분
+- [ChatGPT와 추천 시스템 - 너희 둘 한번 만나볼래?](https://www.youtube.com/watch?v=1T6lHSVVEDg) · 이수진 · [파이토치 한국 사용자 모임 제2회 오프라인 세미나](../events/2023-pytorchkr-seminar-2.md) · 24분
+- [딥러닝 프로젝트 협업 가이드](https://www.youtube.com/watch?v=RgUjyaP0FKw) · 팀공룡알 · [파이토치 한국 사용자 모임 제2회 오프라인 세미나](../events/2023-pytorchkr-seminar-2.md) · 24분
+- [PyTorch Mobile : How to start](https://www.youtube.com/watch?v=HyXJMniHsFo) · 김현길 · [파이토치 한국 사용자 모임 제2회 오프라인 세미나](../events/2023-pytorchkr-seminar-2.md) · 28분
+- [ChatGPT만 쓸까? 한국어 LM도 섞어쓸까?](https://www.youtube.com/watch?v=atuOimljHWc) · 이준범 · [파이토치 한국 사용자 모임 제2회 오프라인 세미나](../events/2023-pytorchkr-seminar-2.md) · 24분
+- [Whisper : OpenAI의 All-in-one 음성 인식](https://www.youtube.com/watch?v=Jyx1LUT53gI) · 황성수 · [파이토치 한국 사용자 모임 제2회 오프라인 세미나](../events/2023-pytorchkr-seminar-2.md) · 25분
 - [\[AI/ML\] 클릭 몇 번만으로 ChatGPT 같은 생성 AI (Generative AI) 모델 만들기](https://www.youtube.com/watch?v=-vMD3jGFnRE) · [AWS Startup Week 2023](../events/2023-aws-startup-week.md) · 36분
 - [\[AI/ML\] Show Me Your Startup! Brandi](https://www.youtube.com/watch?v=pRnkyFcosgY) · 커머스 플랫폼 Brandi의 Amazon Personalize를 이용한 구매전환율 상승 · [AWS Startup Week 2023](../events/2023-aws-startup-week.md) · 19분
 - [비즈니스 분석가의 No-Code ML 적용사례 및 시작하기](https://www.youtube.com/watch?v=3Yy2Y8vE8D4) · 이우진, 솔루션즈 아키텍트, AWS · [AWS Innovate 2023 - Data and AI/ML](../events/2023-aws-innovate.md) · 27분
@@ -934,6 +1055,9 @@
 - [클라우드로 이런 것도 가능해? 유해컨텐츠 필터 시스템 구축기](https://www.youtube.com/watch?v=SLJuY33QlF8) · 김학철 · [11번가 TechTalk 2022](../events/2022-11st-techtalk.md) · 17분
 - [사고 사례로 보는 FDS(Fraud Detection System) 도전과 응전](https://www.youtube.com/watch?v=yuioFTxWhd4) · 김성우 · [11번가 TechTalk 2022](../events/2022-11st-techtalk.md) · 15분
 - [MSA - 뭉치면 죽고, 흩어지면 산다! (DB Analytics)](https://www.youtube.com/watch?v=wgSlrzeGDGA) · 조미란 · [11번가 TechTalk 2022](../events/2022-11st-techtalk.md) · 20분
+- [Beyond AI](https://www.youtube.com/watch?v=y6yWx_QBU3c) · 신정규 · [Lablup Conf 2nd](../events/2022-lablup-conf.md) · 36분
+- [NVIDIA Omniverse for Generating Virtual Worlds](https://www.youtube.com/watch?v=60vyS2bu9es) · Dr. Pallavi Mohan · [Lablup Conf 2nd](../events/2022-lablup-conf.md) · 34분
+- [머신러닝을 씁니다 - mostly write, little use](https://www.youtube.com/watch?v=7lKeKrRUFw0) · 박해선 · [Lablup Conf 2nd](../events/2022-lablup-conf.md) · 32분
 - [회사와 커뮤니티에서, 주니어 ML 엔지니어로 살아남기](https://www.youtube.com/watch?v=FKyFkO5ApRM) · 박다원/AUSG · [프로그래머스 온라인 컨퍼런스 1st](../events/2022-programmers-conference.md) · 35분
 - [강화학습으로 사람보다 잘하는 윷놀이 AI 만들기](https://www.youtube.com/watch?v=ATvSMkJwCbA) · [NHN FORWARD 22](../events/2022-nhn-forward.md) · 33분
 - [딥러닝 OCR(문자 인식) 모델 성능 향상 경험기](https://www.youtube.com/watch?v=FvXzYnFj7Sg) · [NHN FORWARD 22](../events/2022-nhn-forward.md) · 40분
@@ -988,6 +1112,12 @@
 - [Neural Architecture Search: Learning for Deep Learning!](https://www.youtube.com/watch?v=hUG301q3bRQ) · [시큐레이어 개발자 컨퍼런스 STICK 2022](../events/2022-stick.md) · 25분
 - [XAI 이미지 및 테이블 분석을 위한 개발 알고리즘](https://www.youtube.com/watch?v=5E72AUpjVG4) · [시큐레이어 개발자 컨퍼런스 STICK 2022](../events/2022-stick.md) · 16분
 - [원시 광물 구리 및 코발트 이미지 분류를 위한 Modular Neural Networks의 NASNet 기반 특징 추출](https://www.youtube.com/watch?v=w4Rj9sZyQH4) · [시큐레이어 개발자 컨퍼런스 STICK 2022](../events/2022-stick.md) · 11분
+- [오프닝 및 커뮤니티 소개](https://www.youtube.com/watch?v=aV2lNdf1UHc) · 장보우, 박정환 · [파이토치 한국 사용자 모임 제1회 오프라인 세미나](../events/2022-pytorchkr-seminar-1.md) · 18분
+- [OSS 멘티부터 멘토까지](https://www.youtube.com/watch?v=ud8FEWt9-qc) · 김태영 · [파이토치 한국 사용자 모임 제1회 오프라인 세미나](../events/2022-pytorchkr-seminar-1.md) · 9분
+- [OSSCA & 프로젝트 회고](https://www.youtube.com/watch?v=lYv8sSdCO0k) · 조윤진 · [파이토치 한국 사용자 모임 제1회 오프라인 세미나](../events/2022-pytorchkr-seminar-1.md) · 18분
+- [프로젝트에서 실제 세계의 데이터를 사용할 때 주의하면 좋을 부분들](https://www.youtube.com/watch?v=b1VO4l0mfBk) · 민동준 · [파이토치 한국 사용자 모임 제1회 오프라인 세미나](../events/2022-pytorchkr-seminar-1.md) · 25분
+- [PyTorch on Mobile](https://www.youtube.com/watch?v=tplV6C9jP3A) · 김현길 · [파이토치 한국 사용자 모임 제1회 오프라인 세미나](../events/2022-pytorchkr-seminar-1.md) · 17분
+- [End To End 음성인식](https://www.youtube.com/watch?v=7HL6_ebSoJk) · 황성수 · [파이토치 한국 사용자 모임 제1회 오프라인 세미나](../events/2022-pytorchkr-seminar-1.md) · 35분
 - [무려 2만대의 차량을 AI로 관리하는 방법](https://www.youtube.com/watch?v=hNXHGwzwUOk) · [SOCAR DATA MeetUp 2022](../events/2022-socar-data-meetup.md) · 21분
 - [EDSR Super-resolution 소개 및 Keras 코드 실습](https://www.youtube.com/watch?v=YEJhKLVZf4o) · 김종희 · [대전러닝데이 DLD 2022](../events/2022-dld.md) · 50분
 - [Advanced Augmentation Strategy in Keras](https://www.youtube.com/watch?v=1VKi_aIJpSw) · 김종석 · [대전러닝데이 DLD 2022](../events/2022-dld.md) · 52분
@@ -1100,6 +1230,13 @@
 - [주린이를 위한 기업분석 근데 이제 AI까지 곁들인](https://www.youtube.com/watch?v=UunsENLIP1w) · [모두콘 2021](../events/2021-moducon.md) · 25분
 - [삼성전자 'Mobile R&D Hub 3.0', AWS 기반 자연어 처리를 통한 대규모 버그](https://www.youtube.com/watch?v=EbPndLdQ_Rg) · 이슈 추적 서비스 · [AWS re:Invent 2021 한국어 트랙](../events/2021-aws-reinvent-korean.md) · 35분
 - [Amazon Connect를 활용한 LG 전자의 기계 학습 기반 글로벌 클라우드 콜센터 구축 사례](https://www.youtube.com/watch?v=PNSTlP3wUs8) · [AWS re:Invent 2021 한국어 트랙](../events/2021-aws-reinvent-korean.md) · 27분
+- [People don't know what they want until LABLUP show it to them](https://www.youtube.com/watch?v=GMYWKF993J8) · [Lablup Conf 1st](../events/2021-lablup-conf.md) · 20분
+- [Paving the road to AI-powered world](https://www.youtube.com/watch?v=kAGSl99U0Bo) · [Lablup Conf 1st](../events/2021-lablup-conf.md) · 22분
+- [IoT에서 BI까지, 조선소 ML 파이프라인 만들기](https://www.youtube.com/watch?v=ECD9KJNjetk) · [Lablup Conf 1st](../events/2021-lablup-conf.md) · 20분
+- [Application of machine learning to classify normal and dementia brains(EN)](https://www.youtube.com/watch?v=2mD-sD_TcaU) · [Lablup Conf 1st](../events/2021-lablup-conf.md) · 10분
+- [Application of DL in fight against COVID-19(EN)](https://www.youtube.com/watch?v=K6JXXMvIR3s) · [Lablup Conf 1st](../events/2021-lablup-conf.md) · 16분
+- [MLOps를 활용한 AI빅데이터 교육 사례](https://www.youtube.com/watch?v=HjZhtrFuR54) · [Lablup Conf 1st](../events/2021-lablup-conf.md) · 19분
+- [The good, the bad, the weird: Future of Backend.AI](https://www.youtube.com/watch?v=5askMmSumP4) · [Lablup Conf 1st](../events/2021-lablup-conf.md) · 26분
 - [300GB 데이터로 어떻게 학습을 할 수 있을까](https://www.youtube.com/watch?v=N5BzaTsp00s) · [if(kakao) 2021](../events/2021-ifkakao.md) · 18분
 - [BERT보다 10배 빠른 BERT 모델 구축](https://www.youtube.com/watch?v=jV6OqEbu98I) · [if(kakao) 2021](../events/2021-ifkakao.md) · 15분
 - [ML로 기프트권 받을 유저 정하기](https://www.youtube.com/watch?v=kjE2sdzjLYk) · [if(kakao) 2021](../events/2021-ifkakao.md) · 10분
@@ -1316,4 +1453,4 @@
 
 ---
 
-다른 주제: [백엔드 (682)](./backend.md) · [프론트엔드 (269)](./frontend.md) · [모바일 (367)](./mobile.md) · [인프라·DevOps (1161)](./infra-devops.md) · [데이터 (501)](./data.md) · [보안 (281)](./security.md) · [게임 (352)](./game.md) · [디자인·기획 (106)](./design-product.md) · [문화·커리어 (397)](./culture-career.md) · [기타 (578)](./etc.md)
+다른 주제: [백엔드 (702)](./backend.md) · [프론트엔드 (295)](./frontend.md) · [모바일 (377)](./mobile.md) · [인프라·DevOps (1236)](./infra-devops.md) · [데이터 (515)](./data.md) · [보안 (300)](./security.md) · [게임 (401)](./game.md) · [디자인·기획 (112)](./design-product.md) · [문화·커리어 (419)](./culture-career.md) · [기타 (601)](./etc.md)

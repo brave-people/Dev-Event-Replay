@@ -12,11 +12,11 @@
 
 <!-- replay:start -->
 
-행사 467개 · 세션 5,977개
+행사 505개 · 세션 6,378개
 
 **주제별로 보기**
 
-> [AI (1283)](./topics/ai.md) · [백엔드 (682)](./topics/backend.md) · [프론트엔드 (269)](./topics/frontend.md) · [모바일 (367)](./topics/mobile.md) · [인프라·DevOps (1161)](./topics/infra-devops.md) · [데이터 (501)](./topics/data.md) · [보안 (281)](./topics/security.md) · [게임 (352)](./topics/game.md) · [디자인·기획 (106)](./topics/design-product.md) · [문화·커리어 (397)](./topics/culture-career.md) · [기타 (578)](./topics/etc.md)
+> [AI (1420)](./topics/ai.md) · [백엔드 (702)](./topics/backend.md) · [프론트엔드 (295)](./topics/frontend.md) · [모바일 (377)](./topics/mobile.md) · [인프라·DevOps (1236)](./topics/infra-devops.md) · [데이터 (515)](./topics/data.md) · [보안 (300)](./topics/security.md) · [게임 (401)](./topics/game.md) · [디자인·기획 (112)](./topics/design-product.md) · [문화·커리어 (419)](./topics/culture-career.md) · [기타 (601)](./topics/etc.md)
 
 **행사별로 보기**
 
@@ -26,8 +26,20 @@
 
 | 행사 | 다시보기 | 세션 | 분류 | 주최 | 일시 |
 |---|---|---|---|---|---|
+| 모두콘 2026 | [유튜브](https://www.youtube.com/playlist?list=PLQPybUL58vX4) | [4개 보기](./events/2026-moducon.md) | `AI` | 모두의연구소 | 12. 12 |
+| [파이썬 AI 공급망 보안 심포지엄 2026](https://event-us.kr/pythonkorea/event/141733) | [유튜브](https://www.youtube.com/playlist?list=PLJZzBI-5siSo) | [3개 보기](./events/2026-pyai-supply-chain.md) | `보안` | 파이썬 한국 사용자 모임 | 12. 09 |
+| [SLASH Live Ep. 2 - iPhone Duo 대응기](https://toss.im/builder/to/f478d459ab4d4480a37798912f788c10) | [유튜브](https://www.youtube.com/playlist?list=PLTLra0v_4_5c) | [3개 보기](./events/2026-toss-slash-live-2.md) | `iOS` | 토스 | 11. 18 |
 | GUARDIANS 26 | [유튜브](https://www.youtube.com/playlist?list=PLSlwhZ7xh_jo) | [7개 보기](./events/2026-guardians.md) | `보안` | 토스 | 11. 06 |
+| 2026 CodeEngn Conference 22 | [유튜브](https://www.youtube.com/playlist?list=PLH1CSNILVarA) | [4개 보기](./events/2026-codeengn.md) | `보안` | 코드엔진 | - |
+| [우아콘 2026](https://woowacon.com/) | [유튜브](https://www.youtube.com/playlist?list=PLflgdDssJCc8) | [37개 보기](./events/2026-woowacon.md) | `기술일반` | 우아한형제들 | 10. 28 |
+| Datadog Summit Seoul 2026 | [유튜브](https://www.youtube.com/playlist?list=PLQVnciPj5E-0) | [7개 보기](./events/2026-datadog-summit-seoul.md) | `인프라` | Datadog Korea | 10. 27 |
+| [FEConf 2026](https://2026.feconf.kr/) | [A Track](https://www.youtube.com/playlist?list=PLI6CrQt_knvs) · [B Track](https://www.youtube.com/playlist?list=PLHAbhbWaSD4Y) | [16개 보기](./events/2026-feconf.md) | `프론트엔드` | FEConf | 10. 24 |
+| SLASH Live Ep. 1 - 토스의 AI 모델 | [유튜브](https://www.youtube.com/playlist?list=PLTLra0v_4_5c) | [3개 보기](./events/2026-toss-slash-live-1.md) | `AI` | 토스 | 10. 14 |
 | [if(kakao)26](https://if.kakao.com/2026) | [Keynote](https://www.youtube.com/playlist?list=PLb_R72QrkLhc) · [Day 1](https://www.youtube.com/playlist?list=PLV_adSVojhSg) · [Day 2](https://www.youtube.com/playlist?list=PLbOki5R2QjIU) | [56개 보기](./events/2026-ifkakao.md) | `기술일반` | 카카오 | 10. 13 ~ 14 |
+| [KVCache Meetup Korea](https://event-us.kr/pytorchkr/event/133718) | [유튜브](https://www.youtube.com/playlist?list=PLQxkB_v4d6ZU) | [5개 보기](./events/2026-kvcache-meetup.md) | `AI` | 파이토치 한국 사용자 모임 | 09. 30 |
+| [삼성 AI 포럼 2026 (제10회)](https://event-us.kr/saif2026/event/135379) | [유튜브](https://www.youtube.com/playlist?list=PLBisMDr-k27g) | [14개 보기](./events/2026-samsung-ai-forum.md) | `AI` | 삼성전자 | 09. 30 |
+| [lab \| up &gt; /conf/6](https://event-us.kr/lablup/event/133741) | [유튜브](https://www.youtube.com/playlist?list=PLCiTkG3RTwYQ) | [16개 보기](./events/2026-lablup-conf.md) | `AI` | 래블업 | 09. 29 |
+| [2026 당근 빌더 밋업](https://ticketa.co/event/x0u2znh1) | [Android Day](https://www.youtube.com/playlist?list=PLNj63jHslldU) · [Platform Day](https://www.youtube.com/playlist?list=PLVhwom3i65fA) · [SRE Day](https://www.youtube.com/playlist?list=PLVJW6xP-wT5Q) · [AX Day](https://www.youtube.com/playlist?list=PLDWa7vgTdDtA) | [37개 보기](./events/2026-daangn-builder-meetup.md) | `기술일반` | 당근 | 09. 14 ~ 17 |
 | 토스증권 Tech Talk Talk 2026 | [유튜브](https://www.youtube.com/playlist?list=PL-245_cWUfl8fOj-0eIX2T_qFWxY3zEwm) | [8개 보기](./events/2026-toss-techtalktalk.md) | `기술일반` | 토스증권 | - |
 | [KCD x Ceph x OpenInfra Day Korea 2026](https://community2.cncf.io/events/details/cncf-kcd-south-korea-presents-kcd-x-ceph-x-openinfra-day-korea-2026/) | [유튜브](https://www.youtube.com/playlist?list=PLWMwPDj3o8hM) | [27개 보기](./events/2026-kcodk.md) | `클라우드` | Kubernetes Korea Group | 09. 01 |
 | .NET Universe: Busan Edition | [유튜브](https://www.youtube.com/playlist?list=PLFVJi7gR5oaNSNllCX6xqVG3X9BTHNZcl) | [13개 보기](./events/2026-dotnet-universe-busan.md) | `.NET` | 닷넷데브 | 08. 26 |
@@ -37,6 +49,8 @@
 | LG AI Talk Concert 2026 | [유튜브](https://www.youtube.com/playlist?list=PL8gIGFY2fYQSMXOINKgJBp0v_UP92-4UZ) | [1개 보기](./events/2026-lg-ai-talk-concert.md) | `AI` | LG AI연구원 | - |
 | 리벨리온×모두의연구소 AI for Science/Engineering 2026 | [유튜브](https://www.youtube.com/playlist?list=PLNOhRyzpeR1U) | [7개 보기](./events/2026-rebellions-modulabs-ai-science.md) | `AI` | 리벨리온 · 모두의연구소 | - |
 | [Tech-Verse 2026 (한국어)](https://tech-verse.lycorp.co.jp/2026/ko/) | [유튜브](https://www.youtube.com/playlist?list=PLGIkkJsrT83Y) | [17개 보기](./events/2026-tech-verse.md) | `기술일반` | LY Corporation | 06. 29 |
+| Datadog Live Seoul 2026 | [유튜브](https://www.youtube.com/playlist?list=PLtoDdE_CaqrTcGcIQdmKcZRLMYs1Rwg_Q) | [11개 보기](./events/2026-datadog-live-seoul.md) | `인프라` | Datadog Korea | - |
+| NDC26 | [1일차](https://www.youtube.com/playlist?list=PLcVKIh-iZwYA) · [2일차](https://www.youtube.com/playlist?list=PLLXF6W76RebM) · [3일차](https://www.youtube.com/playlist?list=PLWXKZX10S9MI) | [49개 보기](./events/2026-ndc.md) | `게임` | 넥슨 | 06. 16 ~ 18 |
 | 데이터야놀자 2026 | [유튜브](https://www.youtube.com/playlist?list=PL7yPwpDiPFlIopEaDdupVosRq3-TmHXyt) | [12개 보기](./events/2026-datayanolja.md) | `데이터` | 데이터야놀자 | 06. 06 |
 | Seoul iOS Meetup 2026 | [유튜브](https://www.youtube.com/playlist?list=PLAFxr8OPgeVHRUPJEL64d9Jy2hhWKv9xl) | [3개 보기](./events/2026-seoul-ios-meetup.md) | `iOS` | Seoul iOS Meetup | - |
 | .NET Universe x CloudBro | [유튜브](https://www.youtube.com/playlist?list=PLFVJi7gR5oaMXZZKHwWXa0bdrEQAGZsre) | [3개 보기](./events/2026-dotnet-universe-cloudbro.md) | `.NET` | 닷넷데브 | - |
@@ -61,6 +75,8 @@
 | GUARDIANS 25 | [유튜브](https://www.youtube.com/playlist?list=PL-245_cWUfl-kQNdnn0bqox1f5iNSc65V) | [22개 보기](./events/2025-guardians.md) | `보안` | 토스 | 11. 20 |
 | [Samsung Tech Conference 2025](https://developer.samsung.com/sdp/events/ko/2025/11/13/samsung-tech-conference-2025) | [유튜브](https://www.youtube.com/playlist?list=PL7PfK8Mp1rLFfWkWgGcQIUkuz0zJKDrjc) | [46개 보기](./events/2025-stc.md) | `기술일반` | 삼성전자 | 11. 20 |
 | [구름 COMMIT · 오늘부터 스타트업 개발자입니다](https://tech.goorm.io/2511_commit/) | [유튜브](https://www.youtube.com/watch?v=7btsmKBIN-I) | [1개 보기](./events/2025-goorm-commit-1119.md) | `커리어` | 구름 | 11. 19 |
+| [AWS Community Day 2025 - Seoul](https://event-us.kr/awskrug/event/111847) | [유튜브](https://www.youtube.com/playlist?list=PLX2fs3661XpMusFtD7Zug7QKuTPVp9on1) | [22개 보기](./events/2025-awscd.md) | `클라우드` | AWSKRUG | 11. 08 ~ 09 |
+| [FOSS for All Conference 2025](https://2025.fossforall.org/) | [유튜브](https://www.youtube.com/playlist?list=PLvSp-TJwCUMzKVN0JMHTFzYhK_y_6Cbkt) | [19개 보기](./events/2025-foss-for-all.md) | `오픈소스` | FOSS for All | 11. 08 |
 | [팀네이버 컨퍼런스 DAN25](https://dan.naver.com/25) | [유튜브](https://www.youtube.com/playlist?list=PLCct9_ckBx7-ZsGXBneookwydQNrjO1PW) | [72개 보기](./events/2025-dan.md) | `기술일반` | 네이버 | 11. 06 ~ 07 |
 | [Open Source Summit Korea 2025](https://events.linuxfoundation.org/archive/2025/open-source-summit-korea/) | [유튜브](https://www.youtube.com/playlist?list=PLbzoR-pLrL6qlU90MjLsXfvNaG25PWEX_) | [46개 보기](./events/2025-oss-summit-korea.md) | `오픈소스` | The Linux Foundation | 11. 04 ~ 05 |
 | [SK AI SUMMIT 2025](https://www.skaisummit.com/) | [AI Infra](https://www.youtube.com/playlist?list=PLwZwCc2PHzL9w6Npr4ZFMv7qtFdXQ5HPG) · [AI Model](https://www.youtube.com/playlist?list=PLwZwCc2PHzL8qBtL3BpDiv28LWjZ6qKC1) · [AIX](https://www.youtube.com/playlist?list=PLwZwCc2PHzL8Dmr85psRf0vaFZlMu7TbG) · [Special Session](https://www.youtube.com/playlist?list=PLwZwCc2PHzL8kpNxCvrcUrC-fcdrY5Sag) | [69개 보기](./events/2025-sk-ai-summit.md) | `AI` | SK | 11. 03 ~ 04 |
@@ -74,14 +90,17 @@
 | lab \| up &gt; /conf/5 | [유튜브](https://www.youtube.com/playlist?list=PLYkiFpaI5DIKqbLKrFP_GSoh_TRIRrlnw) | [20개 보기](./events/2025-lablup-conf.md) | `AI` | 래블업 | 09. 24 |
 | [if(kakao)25](https://if.kakao.com/2025) | [Day 1](https://www.youtube.com/playlist?list=PLwe9WEhzDhwG1H81qHrjc05sj75cGa1fi) · [Day 2](https://www.youtube.com/playlist?list=PLwe9WEhzDhwGaTnz0fR4Zb817vVCh6T2_) | [43개 보기](./events/2025-ifkakao.md) | `기술일반` | 카카오 | 09. 23 ~ 25 |
 | 삼성 AI 포럼 2025 (제9회) | [유튜브](https://www.youtube.com/watch?v=yCcNLhoG1eo) | - | `AI` | 삼성전자 | 09. 16 |
+| 당근 SRE 밋업 4회 | [유튜브](https://www.youtube.com/playlist?list=PLaHcMRg2hoBqC1-U5vlkOYozlw9cujYzt) | [7개 보기](./events/2025-daangn-sre-4.md) | `인프라` | 당근 | - |
 | 제9회 데보션(DEVOCEAN) 테크 데이 | [유튜브](https://www.youtube.com/playlist?list=PLxMQvxfkXLNnTleL8HK6zFfe3pzCf6jHx) | [8개 보기](./events/2025-devocean-techday-9.md) | `AI` | DEVOCEAN | 09. 01 |
 | OpenInfra Days Korea 2025 | [유튜브](https://www.youtube.com/playlist?list=PLkgLtPJ7Lg3oPDnyXZDl_cXpTEz_DiXoh) | [28개 보기](./events/2025-openinfra.md) | `클라우드` | 오픈인프라 한국 사용자 모임 | 08. 26 |
 | [FEConf 2025](https://2025.feconf.kr/) | [A Track](https://www.youtube.com/playlist?list=PLZl3coZhX98rPVUEkC6bm4FXV3SlX5nR_) · [B Track](https://www.youtube.com/playlist?list=PLZl3coZhX98rzinAgczSLQAtxPpxCJaC4) | [12개 보기](./events/2025-feconf.md) | `프론트엔드` | FEConf | 08. 23 |
 | [PyCon Korea 2025](https://2025.pycon.kr/) | [유튜브](https://www.youtube.com/playlist?list=PLZPhyNeJvHRkVYFbIocUURt0XzlHs-r_J) | [33개 보기](./events/2025-pycon.md) | `파이썬` | 파이콘 한국 | 08. 15 ~ 17 |
+| [UbuCon Korea 2025](https://2025.ubuntu-kr.org/ko) | [유튜브](https://www.youtube.com/playlist?list=PLumkkj1MBmYuX9KKrO_T5pnByF23keWCv) | [12개 보기](./events/2025-ubucon-korea.md) | `오픈소스` | 우분투한국커뮤니티 | 08. 10 |
 | 제22회 보아즈(BOAZ) 빅데이터 컨퍼런스 | [유튜브](https://www.youtube.com/playlist?list=PLThNmt_l7b6DSLXfltgnkmf-051-TsYLA) | [11개 보기](./events/2025-boaz-22.md) | `데이터` | 보아즈 | 07. 26 |
 | [Toss Makers Conference 25 · Engineering Day](https://toss.im/tmc-25) | [유튜브](https://www.youtube.com/playlist?list=PL-245_cWUfl9K4rVaVWpXziiH9LziJuXS) | [44개 보기](./events/2025-tmc.md) | `기술일반` | 토스 | 07. 25 |
 | LG AI Talk Concert 2025 | [유튜브](https://www.youtube.com/playlist?list=PL8gIGFY2fYQSMXOINKgJBp0v_UP92-4UZ) | [1개 보기](./events/2025-lg-ai-talk-concert.md) | `AI` | LG AI연구원 | 07. 22 |
 | 31년차 개발자가 전하는 "AI시대, 개발자로 살아가는 법" (토비) | [인프런 (유료)](https://www.inflearn.com/course/ai%EC%8B%9C%EB%8C%80-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A1%9C-%EC%82%B4%EC%95%84%EA%B0%80%EB%8A%94%EB%B2%95) | - | `커리어` | 인프런 | 07. 10 |
+| [제8회 데보션(DEVOCEAN) 테크 데이](https://devocean.sk.com/events/view.do?id=209) | [유튜브](https://www.youtube.com/playlist?list=PLxMQvxfkXLNkP5d_-1U0HZPFDsX1yVPP1) | [8개 보기](./events/2025-devocean-techday-8.md) | `AI` | DEVOCEAN | 07월 |
 | AI시대, 왜 지금 TDD 인가요? (이규원) | [인프런](https://www.inflearn.com/course/%EB%B0%8B%EC%97%85-ai%EC%8B%9C%EB%8C%80-%EC%99%9C-tdd%EC%9D%B8%EA%B0%80%EC%9A%94) | - | `기술일반` | 인프런 | 07. 02 |
 | 2025 CodeEngn Conference 21 | [유튜브](https://www.youtube.com/playlist?list=PLscYqoBID5Z7HnxEh_aZ02K5zRtQNtHbH) | [4개 보기](./events/2025-codeengn.md) | `보안` | 코드엔진 | - |
 | 스프링캠프 2025 | [유튜브](https://www.youtube.com/playlist?list=PLdHtZnJh1KdYYFaaJCCis_swbqbYPrtYC) | [12개 보기](./events/2025-springcamp.md) | `백엔드` | KSUG | 06. 28 |
@@ -100,6 +119,7 @@
 | kt cloud: summit 2025 | [유튜브](https://www.youtube.com/playlist?list=PLaRqSfWeygEeJFzz9ZqhHg959MOBY-63N) | [22개 보기](./events/2025-kt-cloud-summit.md) | `클라우드` | kt cloud | 04. 30 |
 | [구름 COMMIT · AI 코딩 에이전트, 더 똑똑하게 쓰기](https://tech.goorm.io/2504_commit/) | [유튜브](https://www.youtube.com/watch?v=LVc3FUDlE7o) | [1개 보기](./events/2025-goorm-commit-0423.md) | `AI` | 구름 | 04. 23 |
 | Unite Seoul 2025 | [유튜브](https://www.youtube.com/playlist?list=PL412Ym60h6uuQDJRQLvNvi-xGTnF5LfQg) | [37개 보기](./events/2025-unite-seoul.md) | `게임` | 유니티 코리아 | 04. 15 |
+| [PyTorchKR Conference 2025](https://event-us.kr/pytorchkr/event/100142) | [유튜브](https://www.youtube.com/playlist?list=PLZPcfGDXL3NlS2JrsgkRlhVPhnJ37lFPN) | [6개 보기](./events/2025-pytorchkr-conference.md) | `AI` | 파이토치 한국 사용자 모임 | 03. 29 |
 | Pleos 25 | [유튜브](https://www.youtube.com/playlist?list=PLS4edoctnapv9Kn4910H8LkoION0ePxJf) | [20개 보기](./events/2025-pleos.md) | `기술일반` | 현대자동차그룹 | 03. 28 |
 | [구름 COMMIT · 고객을 사로잡는 사용자 가이드 쓰기](https://tech.goorm.io/2503_commit/) | [유튜브](https://www.youtube.com/watch?v=66pwwL5JO4A) | [1개 보기](./events/2025-goorm-commit-0319.md) | `기술일반` | 구름 | 03. 19 |
 | AWS Unicorn Day 2025 | [유튜브](https://www.youtube.com/playlist?list=PLORxAVAC5fUUU10mOSw02F7jqwlsaCKY4) | [36개 보기](./events/2025-aws-unicorn-day.md) | `클라우드` | AWS | 03. 18 |
@@ -118,10 +138,12 @@
 | [판교 퇴근길 밋업 with 인프런 #10 연말회고](https://www.inflearn.com/course/offline/%ED%8C%90%EA%B5%90-%ED%87%B4%EA%B7%BC%EA%B8%B8-%EB%B0%8B%EC%97%85-%EC%9D%B8%ED%94%84%EB%9F%B0-%EC%97%B0%EB%A7%90%ED%9A%8C%EA%B3%A0) | [인프런](https://www.inflearn.com/course/%EC%9D%B8%ED%94%84%EB%9F%B0-%ED%87%B4%EA%B7%BC%EA%B8%B8%EB%B0%8B%EC%97%85-%EC%97%B0%EB%A7%90%ED%9A%8C%EA%B3%A0) | - | `커리어` | 인프런 | 12. 18 |
 | 12월 우아한테크세미나 · 올해의 기술 콘퍼런스, 핵심만 골라봤습니다 – LLM 편 | [유튜브](https://www.youtube.com/watch?v=wEVPnYOuAf8) | [1개 보기](./events/2024-woowa-seminar-12.md) | `AI` | 우아한형제들 | 12. 17 |
 | 모두콘 2024 | [유튜브](https://www.youtube.com/playlist?list=PLv6H9ngYdJbJYYhfeFdQv9JanN_tG-F5y) | [25개 보기](./events/2024-moducon.md) | `AI` | 모두의연구소 | 12월 |
+| [제7회 데보션(DEVOCEAN) 테크 데이](https://devocean.sk.com/events/view.do?id=206) | [유튜브](https://www.youtube.com/playlist?list=PLxMQvxfkXLNkfWRiOVpj43ZCk-1624KTV) | [8개 보기](./events/2024-devocean-techday-7.md) | `기술일반` | DEVOCEAN | 12월 |
 | INNO-CON 2024 · 이노베이션아카데미 성과 공유 컨퍼런스 | [유튜브](https://www.youtube.com/watch?v=qcIf8i1QRio) | - | `기술일반` | 이노베이션 아카데미 | 12. 04 |
 | [제12회 널리 웨비나](https://nuli.navercorp.com/seminar/s12th) | [NULI](https://nuli.navercorp.com/seminar/s12th) | - | `기술일반` | 네이버 | 12. 03 |
 | AWS re:Invent 2024 한국어 강연 | [유튜브](https://www.youtube.com/playlist?list=PLORxAVAC5fUW40w3WpbSbACrHZqhoQmG6) | [8개 보기](./events/2024-aws-reinvent-korean.md) | `클라우드` | AWS | 12월 |
 | MeetLab 2024 | [유튜브](https://www.youtube.com/playlist?list=PLG7ETkC2WT3QBgAffhU4robX-HXWzuYOl) | [4개 보기](./events/2024-meetlab.md) | `기술일반` | Coding Lab | - |
+| 파이토치 한국 사용자 모임 제4회 오프라인 세미나 | [유튜브](https://www.youtube.com/playlist?list=PLZPcfGDXL3NkYguwhD7wWCiQxPbXWt8-k) | [6개 보기](./events/2024-pytorchkr-seminar-4.md) | `AI` | 파이토치 한국 사용자 모임 | 11. 30 |
 | [판교 퇴근길 밋업 with 인프런 #09 AI 개발](https://www.inflearn.com/course/offline/%ED%8C%90%EA%B5%90-%ED%87%B4%EA%B7%BC%EA%B8%B8-%EB%B0%8B%EC%97%85-%EC%9D%B8%ED%94%84%EB%9F%B0-ai%EA%B0%9C%EB%B0%9C) | [인프런](https://www.inflearn.com/course/%EC%9D%B8%ED%94%84%EB%9F%B0-%ED%87%B4%EA%B7%BC%EA%B8%B8-%EB%B0%8B%EC%97%85-ai%EA%B0%9C%EB%B0%9C) | - | `AI` | 인프런 | 11. 27 |
 | Let'Swift 2024 | [유튜브](https://www.youtube.com/playlist?list=PLbLXHxr9x-G5MdBwE5Jo8zxTZz1U6cxfI) | [14개 보기](./events/2024-letswift.md) | `iOS` | Let'Swift | 11월 |
 | [삼성 개발자 콘퍼런스 코리아 2024](https://developer.samsung.com/sdp/events/ko/2024/11/21/삼성-개발자-콘퍼런스-코리아-2024-sdc24-korea) | [유튜브](https://www.youtube.com/playlist?list=PL7PfK8Mp1rLGnw4zvROueF35lGYabMFoe) | [31개 보기](./events/2024-sdc-korea.md) | `기술일반` | 삼성전자 | 11. 21 |
@@ -153,8 +175,11 @@
 | HashiCorp Strategy Day Korea 2024 | [유튜브](https://www.youtube.com/playlist?list=PL81sUbsFNc5YrFDysEhtcgP7Fa5-GZuoL) | [6개 보기](./events/2024-hashicorp-strategy-day.md) | `인프라` | HashiCorp | 08. 27 |
 | [FEConf 2024](https://2024.feconf.kr/) | [A Track](https://www.youtube.com/playlist?list=PLZl3coZhX98p9OOlEHtFy8Qp-1ECOH49Q) · [B Track](https://www.youtube.com/playlist?list=PLZl3coZhX98opIA5HS7eH5w-VYAswMWvc) | [10개 보기](./events/2024-feconf.md) | `프론트엔드` | FEConf | 08. 24 |
 | [구름 COMMIT · 현지 시장을 위한 글로벌 UX 연구 문화와 방법](https://tech.goorm.io/2408_commit/) | [유튜브](https://www.youtube.com/watch?v=eHrwjCJzhuo) | [1개 보기](./events/2024-goorm-commit-0821.md) | `기술일반` | 구름 | 08. 21 |
+| [제6회 데보션(DEVOCEAN) 테크 데이](https://devocean.sk.com/events/view.do?id=201) | [유튜브](https://www.youtube.com/playlist?list=PLxMQvxfkXLNnprE1pHCMhs6diWZwvp_zQ) | [10개 보기](./events/2024-devocean-techday-6.md) | `기술일반` | DEVOCEAN | 08월 |
+| [UbuCon Korea 2024](https://2024.ubuntu-kr.org/ko/) | [유튜브](https://www.youtube.com/playlist?list=PLumkkj1MBmYtKXKg3M7EV_2HODURoEDyi) | [8개 보기](./events/2024-ubucon-korea.md) | `오픈소스` | 우분투한국커뮤니티 | 08. 10 |
 | 인프콘 2024 | [유튜브](https://www.youtube.com/playlist?list=PLpkj8RKr48wZQXN874PP1hJkaRm6qcvZg) | [47개 보기](./events/2024-infcon.md) | `기술일반` | 인프런 | 08. 02 |
 | [판교 퇴근길 밋업 with 인프런 #05 백엔드 테스트코드](https://www.inflearn.com/course/offline/%ED%8C%90%EA%B5%90-%ED%87%B4%EA%B7%BC%EA%B8%B8%EB%B0%8B%EC%97%85-%EC%9D%B8%ED%94%84%EB%9F%B0-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%BD%94%EB%93%9C) | [유튜브](https://www.youtube.com/playlist?list=PLpkj8RKr48wbl8rsApCB9nWDaSK23xRpM) | [2개 보기](./events/2024-pangyo-meetup-05.md) | `백엔드` | 인프런 | 07. 24 |
+| 파이토치 한국 사용자 모임 제3회 오프라인 세미나 | [유튜브](https://www.youtube.com/playlist?list=PLZPcfGDXL3NmZqHaC-wKBDyF-Hz5x18kW) | [6개 보기](./events/2024-pytorchkr-seminar-3.md) | `AI` | 파이토치 한국 사용자 모임 | 07. 20 |
 | AI시대 데이터 직군을 위한 생존 전략 (하용호) | [인프런](https://www.inflearn.com/course/ai%EC%8B%9C%EB%8C%80-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%A7%81%EA%B5%B0-%EC%83%9D%EC%A1%B4%EC%A0%84%EB%9E%B5-%EB%B0%8B%EC%97%85) | - | `데이터` | 인프런 | 07. 18 |
 | [구름 COMMIT · 함께 일하고 싶은 개발자 되기](https://tech.goorm.io/2407_commit/) | [유튜브](https://www.youtube.com/watch?v=LUz2u9Bikr8) | [1개 보기](./events/2024-goorm-commit-0717.md) | `커리어` | 구름 | 07. 17 |
 | 2024 CodeEngn Conference 20 | [유튜브](https://www.youtube.com/playlist?list=PLscYqoBID5Z5WVjsujSnEWpao4KbGA_7W) | [4개 보기](./events/2024-codeengn.md) | `보안` | 코드엔진 | - |
@@ -169,6 +194,7 @@
 | [스프링캠프 2024](https://springcamp.ksug.org/2024/) | [유튜브](https://www.youtube.com/playlist?list=PLdHtZnJh1KdY3gEi7EPa2AuWn5NKRVmDf) | [10개 보기](./events/2024-springcamp.md) | `백엔드` | KSUG | 05. 25 |
 | [판교 퇴근길 밋업 with 인프런 #03 개발자커리어](https://www.inflearn.com/course/offline/%ED%8C%90%EA%B5%90-%ED%87%B4%EA%B7%BC%EA%B8%B8%EB%B0%8B%EC%97%85-%EC%9D%B8%ED%94%84%EB%9F%B0-%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%BB%A4%EB%A6%AC%EC%96%B4) | [인프런](https://www.inflearn.com/course/%ED%8C%90%EA%B5%90-%ED%87%B4%EA%B7%BC%EA%B8%B8%EB%B0%8B%EC%97%85-%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%BB%A4%EB%A6%AC%EC%96%B4) | - | `커리어` | 인프런 | 05. 22 |
 | AWS Summit Seoul 2024 | [유튜브](https://www.youtube.com/playlist?list=PLORxAVAC5fUWSyuqOPMFw5VHFhvsXfJCA) | [100개 보기](./events/2024-aws-summit.md) | `클라우드` | AWS | 05. 16 ~ 17 |
+| 당근 ML 밋업 1회 | [유튜브](https://www.youtube.com/playlist?list=PLaHcMRg2hoBqSQM48ospyb9hQTzzvMF4y) | [4개 보기](./events/2024-daangn-ml-1.md) | `AI` | 당근 | - |
 | 인프런 PM/PO 밋업 (with 김민우) | [인프런](https://www.inflearn.com/course/pm-po-%EB%B0%8B%EC%97%85) | - | `기술일반` | 인프런 | 05. 02 |
 | kt cloud : summit 2024 | [유튜브](https://www.youtube.com/playlist?list=PLaRqSfWeygEeR4jeZjzmeiKsQ7pLU8q3G) | [33개 보기](./events/2024-kt-cloud-summit.md) | `클라우드` | kt cloud | - |
 | [판교 퇴근길 밋업 with 인프런 #02 디자인커리어](https://www.inflearn.com/course/offline/%ED%8C%90%EA%B5%90-%ED%87%B4%EA%B7%BC%EA%B8%B8%EB%B0%8B%EC%97%85-%EC%9D%B8%ED%94%84%EB%9F%B0-%EB%94%94%EC%9E%90%EC%9D%B8%EC%BB%A4%EB%A6%AC%EC%96%B4) | [인프런](https://www.inflearn.com/course/%EC%A1%B0%EC%A7%81-%EB%AC%B8%ED%99%94-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%9D%B4%EC%83%81%ED%9A%A8) | - | `커리어` | 인프런 | 04. 24 |
@@ -207,21 +233,23 @@
 | Unite 2023 APAC On-air (한국어) | [유튜브](https://www.youtube.com/playlist?list=PL412Ym60h6utvkxkA2zlBIvDhtNLLUPKT) | [7개 보기](./events/2023-unite.md) | `게임` | Unity Korea | - |
 | 시큐레이어 개발자 컨퍼런스 STICK 2023 | [유튜브](https://www.youtube.com/playlist?list=PL2JstscjHCueZR9css8YRXB81kKIkx8Iq) | [7개 보기](./events/2023-stick.md) | `보안` | 시큐레이어 | 11. 01 |
 | Let'Swift 2023 | [유튜브](https://www.youtube.com/playlist?list=PLAHa1zfLtLiPY9gDxRwhNDbYZvjFKiurH) | [16개 보기](./events/2023-letswift.md) | `iOS` | Let'Swift | - |
+| 당근 SERVER 밋업 2회 | [유튜브](https://www.youtube.com/playlist?list=PLaHcMRg2hoBp2ukW-b4yzcNzNLZ5j7nmh) | [7개 보기](./events/2023-daangn-server-2.md) | `백엔드` | 당근 | - |
 | AWS Community Day 2023 - Seoul | [유튜브](https://www.youtube.com/playlist?list=PLX2fs3661XpMrFZaU4i2y4RqylcuvfVLA) | [13개 보기](./events/2023-awscd.md) | `클라우드` | AWSKRUG | - |
 | [인프런 퇴근길 밋업 #03 Flutter with LINE](https://www.inflearn.com/course/offline/%EC%9D%B8%ED%94%84%EB%9F%B0-%ED%87%B4%EA%B7%BC%EA%B8%B8%EB%B0%8B%EC%97%85-03-flutter) | [유튜브](https://www.youtube.com/playlist?list=PLpkj8RKr48wbl8rsApCB9nWDaSK23xRpM) | [3개 보기](./events/2023-inflearn-meetup-03.md) | `모바일` | 인프런 | 10. 25 |
 | Games on AWS 2023 | [유튜브](https://www.youtube.com/playlist?list=PLORxAVAC5fUXTApC8pivE7UXpx-QmESLq) | [16개 보기](./events/2023-games-on-aws.md) | `게임` | AWS | 10. 24 |
 | [FEConf 2023](https://2023.feconf.kr/) | [A Track](https://www.youtube.com/playlist?list=PLZl3coZhX98p5lWeGKAdUgA93bioesqjc) · [B Track](https://www.youtube.com/playlist?list=PLZl3coZhX98rM8yercTFaikRkBJf8rfKJ) | [10개 보기](./events/2023-feconf.md) | `프론트엔드` | FEConf | 10. 21 |
+| [lab \| up &gt; /conf/3](https://festa.io/events/4070) | [유튜브](https://www.youtube.com/playlist?list=PLYkiFpaI5DIKqbLKrFP_GSoh_TRIRrlnw) | [15개 보기](./events/2023-lablup-conf.md) | `AI` | 래블업 | 10. 21 |
 | [제5회 데보션(DEVOCEAN) 테크 데이](https://devocean.sk.com/events/view.do?id=181) | [유튜브](https://www.youtube.com/playlist?list=PLxMQvxfkXLNm5BAsvXC1SItjHApQh3gPe) | [12개 보기](./events/2023-devocean-techday-5.md) | `기술일반` | DEVOCEAN | 10. 20 ~ 21 |
 | 데보션 10월 Tech 세미나 · 2023년의 딥러닝과 LLM 생태계 | [유튜브](https://www.youtube.com/watch?v=7zh8Kmv6kcs) | [1개 보기](./events/2023-devocean-seminar-10.md) | `AI` | DEVOCEAN | 10월 |
 | ML Meetup Songdo 23 | [유튜브](https://www.youtube.com/playlist?list=PLSCuU2a9seuMJ6Ee-KTBDgokc9nfjwahJ) | [6개 보기](./events/2023-gdg-songdo-ml.md) | `AI` | GDG Songdo | 10. 20 |
 | .NET L!VE 2023 Fall | [유튜브](https://www.youtube.com/playlist?list=PLFVJi7gR5oaPdlmQk0TjxxLyD7ND9Ws-g) | [6개 보기](./events/2023-dotnet-live-fall.md) | `.NET` | 닷넷데브 | 10. 19 |
 | [데이터야놀자 2023](https://datayanolja.kr/) | [유튜브](https://www.youtube.com/playlist?list=PL7yPwpDiPFlIIWxRwsDJ5oc1yjNFqSFzB) | [21개 보기](./events/2023-datayanolja.md) | `데이터` | 데이터야놀자 | 10. 14 |
 | 우아한테크세미나 · 글 쓰는 우아한 개발자 | [1](https://www.youtube.com/watch?v=BQ5rRLwa1fg) · [2](https://www.youtube.com/watch?v=nQgwlyBrxDs) | [2개 보기](./events/2023-woowa-seminar-writing.md) | `커리어` | 우아한형제들 | - |
-| [lab \| up &gt; /conf/3](https://festa.io/events/4070) | [유튜브](https://www.youtube.com/playlist?list=PLYkiFpaI5DIKqbLKrFP_GSoh_TRIRrlnw) | [15개 보기](./events/2023-lablup-conf.md) | `AI` | 래블업 | - |
 | 데보션 9월 Tech 세미나 · In-Memory Data Grid 기반 Smart Factory 아키텍처링 연구 사례 | [유튜브](https://www.youtube.com/watch?v=sPgtgGZdInA) | [1개 보기](./events/2023-devocean-seminar-09.md) | `백엔드` | DEVOCEAN | 09월 |
 | DroidKnights 2023 | [유튜브](https://www.youtube.com/playlist?list=PLu8dnNjU2Fmv55B8y6Mw78pZFflIoxDo8) | [18개 보기](./events/2023-droidknights.md) | `안드로이드` | DroidKnights | - |
 | [kakao tech meet 제3회](https://tech.kakao.com/posts/598) | [유튜브](https://www.youtube.com/playlist?list=PLwe9WEhzDhwHzbY2_YFUZs0qjGo3CnnDf) | [3개 보기](./events/2023-kakao-tech-meet-3.md) | `기술일반` | 카카오 | 09. 14 |
 | 2nd Softeer Tech Meet-up | [유튜브](https://www.youtube.com/playlist?list=PLypFzBtJUO_gRY3U3XPjutaUDskzKP_tv) | [3개 보기](./events/2023-softeer-tech-meetup-2.md) | `모바일` | 현대자동차그룹 | 09. 14 |
+| [UbuCon Korea 2023](https://2023.ubuntu-kr.org/ko/) | [유튜브](https://www.youtube.com/playlist?list=PLumkkj1MBmYsLfs05MtklwgnBRj-XrJh8) | [9개 보기](./events/2023-ubucon-korea.md) | `오픈소스` | 우분투한국커뮤니티 | 09. 09 |
 | NEMO 2023 | [유튜브](https://www.youtube.com/playlist?list=PLAi6ak51pSz0F7I22FkxYZfs856ZNYX97) | [32개 보기](./events/2023-nemo.md) | `기술일반` | 카카오모빌리티 | 09. 08 |
 | 우아한테크세미나 · 행정동을 법정동으로, 배민 지리 체계 프로젝트 살펴보기 | [유튜브](https://www.youtube.com/watch?v=2OKljT1tKA4) | [1개 보기](./events/2023-woowa-seminar-geo.md) | `백엔드` | 우아한형제들 | - |
 | Datadog Observability Day 2023 | [유튜브](https://www.youtube.com/playlist?list=PLtoDdE_CaqrS55NBKZ4ds0jbF0foKone9) | [7개 보기](./events/2023-datadog-observability-day.md) | `인프라` | Datadog Korea | - |
@@ -258,6 +286,7 @@
 | Seoul iOS Meetup 2023 | [유튜브](https://www.youtube.com/playlist?list=PLAFxr8OPgeVGynx9CapWscbuWuIcDhyFN) | [8개 보기](./events/2023-seoul-ios-meetup.md) | `iOS` | Seoul iOS Meetup | - |
 | 5월 우아한테크세미나 · 사례별로 알아보는 안전한 S3 보안 가이드 | [유튜브](https://www.youtube.com/watch?v=vgYfAndrpPU) | [1개 보기](./events/2023-woowa-seminar-05.md) | `보안` | 우아한형제들 | 05. 30 |
 | [구름 COMMIT · 명령어를 이해하는 오픈소스 언어 모델 ‘KoAlpaca’ 개발기](https://tech.goorm.io/commit_8th/) | [유튜브](https://www.youtube.com/watch?v=7HbugcCBXwE) | [1개 보기](./events/2023-goorm-commit-0524.md) | `AI` | 구름 | 05. 24 |
+| 1st Softeer Tech Meet-up | [유튜브](https://www.youtube.com/playlist?list=PLypFzBtJUO_gRY3U3XPjutaUDskzKP_tv) | [3개 보기](./events/2023-softeer-tech-meetup-1.md) | `기술일반` | 현대자동차그룹 | 05. 24 |
 | 데보션 5월 Tech 세미나 · 클라우드 비용 최적화 | [유튜브](https://www.youtube.com/watch?v=W7cHGb79J0I) | [1개 보기](./events/2023-devocean-seminar-05.md) | `인프라` | DEVOCEAN | 05월 |
 | [kakao tech meet 제1회](https://tech.kakao.com/posts/578) | [유튜브](https://www.youtube.com/playlist?list=PLwe9WEhzDhwF36thY2_SVoayAz_KRWv_f) | [3개 보기](./events/2023-kakao-tech-meet-1.md) | `AI` | 카카오 | 05. 11 |
 | Seoul R Meetup 2023 | [유튜브](https://www.youtube.com/playlist?list=PLhTWL0svc2zzMcB6UAOY2zklOApy33T0H) | [1개 보기](./events/2023-seoul-r-meetup.md) | `데이터` | 한국 R 사용자회 | 05. 11 |
@@ -268,11 +297,13 @@
 | 데보션 4월 Tech 세미나 · ChatGPT로 인한 새로운 패러다임 | [유튜브](https://www.youtube.com/watch?v=Aa02UFAB9To) | [1개 보기](./events/2023-devocean-seminar-04.md) | `AI` | DEVOCEAN | 04월 |
 | [구름 COMMIT · Go 언어, 어디에 써야 할까?](https://tech.goorm.io/commit_7th/) | [유튜브](https://www.youtube.com/watch?v=w55w82ZZVEI) | [1개 보기](./events/2023-goorm-commit-0412.md) | `Go` | 구름 | 04. 12 |
 | HashiCorp Strategy Day 2023 | [유튜브](https://www.youtube.com/playlist?list=PL81sUbsFNc5ZkHno0jkNtQJgWdlY_xpG7) | [4개 보기](./events/2023-hashicorp-strategy-day.md) | `인프라` | HashiCorp | 04. 11 |
+| [제4회 데보션(DEVOCEAN) 테크 데이](https://devocean.sk.com/events/view.do?id=160) | [유튜브](https://www.youtube.com/playlist?list=PLxMQvxfkXLNkem4QIPXR24Uwdd3IyOHtJ) | [5개 보기](./events/2023-devocean-techday-4.md) | `인프라` | DEVOCEAN | 04. 06 |
 | Flutter Forward Extended Korea | [유튜브](https://www.youtube.com/playlist?list=PL6RQwUkx6VTRLPlCimOmv8UeLKC9FAlzf) | [8개 보기](./events/2023-flutter-forward-extended.md) | `모바일` | Flutter Seoul | 04. 01 |
 | 우아한테크세미나 · 우아한 테크리더 4인의 "공감 토크쇼" | [유튜브](https://www.youtube.com/watch?v=vga0PZK6AvI) | [1개 보기](./events/2023-woowa-seminar-talkshow.md) | `커리어` | 우아한형제들 | - |
 | 프로그래머스 데이터 엔지니어링 컨퍼런스 2회 | [유튜브](https://www.youtube.com/playlist?list=PLz4XWo74AOaeXlr6zxjA_24vr8qoSzxHE) | [5개 보기](./events/2023-programmers-de-conference-2.md) | `데이터` | 프로그래머스 | 04. 01 |
 | 데보션 3월 Tech 세미나 · Datadog의 FrontEnd에서 BackEnd까지의 여정 | [유튜브](https://www.youtube.com/watch?v=Y_XWnw-ESeY) | [1개 보기](./events/2023-devocean-seminar-03.md) | `인프라` | DEVOCEAN | 03월 |
 | Unity at GDC 2023 (한국어) | [유튜브](https://www.youtube.com/playlist?list=PL412Ym60h6utbCLmk3tcU1D2Y6UNij4ec) | [11개 보기](./events/2023-unity-gdc.md) | `게임` | Unity Korea | 03월 |
+| 파이토치 한국 사용자 모임 제2회 오프라인 세미나 | [유튜브](https://www.youtube.com/playlist?list=PLZPcfGDXL3NnDLz2VKDEaPv2JNAMYzEyx) | [7개 보기](./events/2023-pytorchkr-seminar-2.md) | `AI` | 파이토치 한국 사용자 모임 | 03. 18 |
 | AWS Startup Week 2023 | [유튜브](https://www.youtube.com/playlist?list=PLORxAVAC5fUViBsvUeiG8vEPGWHmTnehN) | [15개 보기](./events/2023-aws-startup-week.md) | `클라우드` | AWS | - |
 | [구름 COMMIT · 기술 부채를 바라보는 다른 시각](https://tech.goorm.io/commit_6th/) | [유튜브](https://www.youtube.com/watch?v=uL6gN6zfY-c) | [1개 보기](./events/2023-goorm-commit-0308.md) | `개발문화` | 구름 | 03. 08 |
 | 우아한테크세미나 · 테크 리더 3인이 말하는 "개발자 원칙" | [유튜브](https://www.youtube.com/watch?v=DJCmvzhFVOI) | [1개 보기](./events/2023-woowa-seminar-principle.md) | `커리어` | 우아한형제들 | - |
@@ -282,6 +313,7 @@
 | 데보션 2월 Tech 세미나 · 성능 테스트와 K6 도구 소개 | [유튜브](https://www.youtube.com/watch?v=MqdQc4vd_ws) | [1개 보기](./events/2023-devocean-seminar-02.md) | `인프라` | DEVOCEAN | 02월 |
 | IMDEV 2023 | [유튜브](https://www.youtube.com/playlist?list=PLmTSJ8F4eG5EUbh2Y4zcaiXZoNgLQoRyK) | [10개 보기](./events/2023-imdev.md) | `모바일` | IMQA | 02. 20 ~ 21 |
 | [Kotlin & Spring 네트워킹 밋업 (인프런 × 원티드)](https://www.inflearn.com/course/inflearn-wanted-meetup) | [유튜브](https://www.youtube.com/watch?v=UxnZdBNu6mw) | [1개 보기](./events/2023-inflearn-wanted-meetup.md) | `백엔드` | 인프런 · 원티드 | 02. 18 |
+| [제3회 데보션(DEVOCEAN) 테크 데이](https://devocean.sk.com/events/view.do?id=155) | [유튜브](https://www.youtube.com/playlist?list=PLxMQvxfkXLNlZTU9yUzwXy6XItgql69M_) | [6개 보기](./events/2023-devocean-techday-3.md) | `데이터` | DEVOCEAN | 02. 17 |
 | [구름 COMMIT · 성공적으로 신기술을 도입하는 법](https://tech.goorm.io/commit_5th/) | [유튜브](https://www.youtube.com/watch?v=oHlH6aIpO4I) | [1개 보기](./events/2023-goorm-commit-0215.md) | `개발문화` | 구름 | 02. 15 |
 | 제17회 보아즈(BOAZ) 빅데이터 컨퍼런스 | [유튜브](https://www.youtube.com/playlist?list=PLThNmt_l7b6Db4-HPgTWW5JJnTrNvmoQS) | [11개 보기](./events/2023-boaz-17.md) | `데이터` | 보아즈 | 01. 28 |
 | 1월 우아한테크세미나 · 배민송년회 퀴즈 서비스, 한 달 안에 만들기 | [유튜브](https://www.youtube.com/watch?v=nbVF9LzIQMo) | [1개 보기](./events/2023-woowa-seminar-01.md) | `백엔드` | 우아한형제들 | 01월 |
@@ -301,6 +333,7 @@
 | [제10회 널리 웨비나](https://nuli.navercorp.com/seminar/s10th) | [NULI](https://nuli.navercorp.com/seminar/s10th) | - | `기술일반` | 네이버 | 12. 05 |
 | AWS re:Invent 2022 Korean Daily Recap Live | [유튜브](https://www.youtube.com/playlist?list=PLORxAVAC5fUUmumUj0Q4JaraT6WNMbfuO) | [4개 보기](./events/2022-aws-reinvent-recap.md) | `클라우드` | AWS | 12월 |
 | INNO-CON 2022 · 이노베이션아카데미 성과 공유 컨퍼런스 | [유튜브](https://www.youtube.com/playlist?list=PLdaJq4f37m1p-0EEXIO7JDb3xXhlluWC4) | [2개 보기](./events/2022-inno-con.md) | `교육` | 이노베이션 아카데미 | - |
+| Lablup Conf 2nd | [유튜브](https://www.youtube.com/playlist?list=PLeCAyFmVFN1c) | [8개 보기](./events/2022-lablup-conf.md) | `AI` | 래블업 | 12. 01 |
 | [인프런 퇴근길 밋업 #01 Node.js](https://www.inflearn.com/course/inflearn-evening-meetup-2211) | [유튜브](https://www.youtube.com/playlist?list=PLpkj8RKr48wbl8rsApCB9nWDaSK23xRpM) | [3개 보기](./events/2022-inflearn-meetup-01.md) | `백엔드` | 인프런 | 11. 29 |
 | 프로그래머스 온라인 컨퍼런스 1st | [유튜브](https://www.youtube.com/playlist?list=PLz4XWo74AOafAHPTyd4ikJwRkXmptWXwI) | [8개 보기](./events/2022-programmers-conference.md) | `커리어` | 프로그래머스 | 11. 26 |
 | [NHN FORWARD 22](https://forward.nhn.com/2022) | [유튜브](https://www.youtube.com/playlist?list=PL42XJKPNDepYXyKefvicxlA2fz1aThVs5) | [42개 보기](./events/2022-nhn-forward.md) | `기술일반` | NHN | 11. 24 |
@@ -320,10 +353,12 @@
 | 시큐레이어 개발자 컨퍼런스 STICK 2022 | [유튜브](https://www.youtube.com/playlist?list=PL2JstscjHCud5oW7F3PZ5UJOrqFdbBhD1) | [8개 보기](./events/2022-stick.md) | `보안` | 시큐레이어 | - |
 | Let'Swift 2022 | [유튜브](https://www.youtube.com/playlist?list=PLAHa1zfLtLiPunFALpY6c_ml_Kmpgya0J) | [16개 보기](./events/2022-letswift.md) | `iOS` | Let'Swift | - |
 | AWS Community Day 2022 - Seoul 홈커밍데이 | [유튜브](https://www.youtube.com/playlist?list=PLX2fs3661XpN1mBctkVosU5jxkusdBRxC) | [21개 보기](./events/2022-awscd.md) | `클라우드` | AWSKRUG | 10. 29 |
+| 파이토치 한국 사용자 모임 제1회 오프라인 세미나 | [유튜브](https://www.youtube.com/playlist?list=PLZPcfGDXL3NnJCtouTRf6wDj5aJbyfEY3) | [6개 보기](./events/2022-pytorchkr-seminar-1.md) | `AI` | 파이토치 한국 사용자 모임 | 10. 29 |
 | SOCAR DATA MeetUp 2022 | [유튜브](https://www.youtube.com/playlist?list=PLEZRFe2YmFouerg-jmQ5EMivTeSSlwP3z) | [5개 보기](./events/2022-socar-data-meetup.md) | `데이터` | 쏘카 | 10. 27 |
 | 대전러닝데이 DLD 2022 | [유튜브](https://www.youtube.com/playlist?list=PLudxIRsX4I3Sj6R-4INhtyNXqC0U5mFuU) | [23개 보기](./events/2022-dld.md) | `AI` | 대덕특구 SPACE-S | 10. 25 |
 | 데보션 10월 Tech 세미나 · 펫밋 개발 스토리 (Flutter 와 Fast API) | [유튜브](https://www.youtube.com/watch?v=UmZlKdDbVQk) | [1개 보기](./events/2022-devocean-seminar-10.md) | `모바일` | DEVOCEAN | 10월 |
 | Games on AWS 2022 | [유튜브](https://www.youtube.com/playlist?list=PLORxAVAC5fUXJK1tgrWEmwgWIZWSqNoGj) | [16개 보기](./events/2022-games-on-aws.md) | `게임` | AWS | - |
+| 프로그래머스 데이터 엔지니어링 컨퍼런스 | [유튜브](https://www.youtube.com/playlist?list=PLz4XWo74AOaeXlr6zxjA_24vr8qoSzxHE) | [4개 보기](./events/2022-programmers-de-conference-1.md) | `데이터` | 프로그래머스 | 10. 20 |
 | [우아콘 2022](https://woowacon.com) | [유튜브](https://www.youtube.com/playlist?list=PLgXGHBqgT2TsFnKRe3_kvFXDFUWxaUvQ2) | [32개 보기](./events/2022-woowacon.md) | `기술일반` | 우아한형제들 | 10. 19 ~ 21 |
 | SOCAR Tech Summit 2022 | [유튜브](https://www.youtube.com/playlist?list=PLEZRFe2YmFou3R6vTrfFIXz-pusnBnxB8) | [10개 보기](./events/2022-socar-tech-summit.md) | `기술일반` | 쏘카 | 10. 19 |
 | [데이터야놀자 2022](https://datayanolja.kr/) | [유튜브](https://www.youtube.com/playlist?list=PL7yPwpDiPFlJrLWUDjhzoHsrZo_7qwYZT) | [22개 보기](./events/2022-datayanolja.md) | `데이터` | 데이터야놀자 | - |
@@ -338,6 +373,7 @@
 | .NET Conf Mini 22.09 | [유튜브](https://www.youtube.com/watch?v=Z6Z3qgHYaOg) | - | `.NET` | 닷넷데브 | 09월 |
 | Kotlin 'Summer' Night 2022 Seoul | [유튜브](https://www.youtube.com/watch?v=3sX3Oki9PD8&t=295) | - | `백엔드` | GDG Korea | 09. 06 |
 | adiOS 2022 ASAP | [유튜브](https://www.youtube.com/playlist?list=PLUsr11byBStGovDXPQ4EcTi0Q4dst1Hei) | [4개 보기](./events/2022-adios-asap.md) | `iOS` | adiOS Korea | 09. 03 |
+| [제2회 데보션(DEVOCEAN) 테크 데이](https://devocean.sk.com/events/view.do?id=134) | [유튜브](https://www.youtube.com/playlist?list=PLxMQvxfkXLNkhtvGiIsUlmPYwUJAp97IA) | [6개 보기](./events/2022-devocean-techday-2.md) | `기술일반` | DEVOCEAN | 09. 02 |
 | NEMO 2022 | [유튜브](https://www.youtube.com/playlist?list=PLAi6ak51pSz2O8W4VPsKsUQ_X4oVcvfz6) | [24개 보기](./events/2022-nemo.md) | `기술일반` | 카카오모빌리티 | - |
 | [SEF2022 Software Edu Fest](https://sef.connect.or.kr) | [유튜브](https://www.youtube.com/playlist?list=PLzUx59pIXJDzG0yMuVcvNFM0ErXk-W5Eg) | [13개 보기](./events/2022-sef.md) | `교육` | 네이버 커넥트재단 | - |
 | 8월 우아한테크세미나 · 개발자가 꼭 알아야 할 애플리케이션 보안: 입문부터 놓치면 안될 트렌드까지 | [유튜브](https://www.youtube.com/watch?v=RQv86D0M5YY) | [1개 보기](./events/2022-woowa-seminar-08.md) | `보안` | 우아한형제들 | 08. 31 |
@@ -369,6 +405,7 @@
 | \[OKKY 5월 세미나\] 실전 MSA 경험 공유 | [유튜브](https://www.youtube.com/watch?v=itF0zhFJSFM) | [1개 보기](./events/2022-okky-seminar-05.md) | `백엔드` | OKKY | 05. 26 |
 | .NET Conf Mini 22.05 | [유튜브](https://www.youtube.com/watch?v=W95lo-337Q8) | - | `.NET` | 닷넷데브 | 05월 |
 | AWS Summit Online Korea 2022 | [유튜브](https://www.youtube.com/playlist?list=PLORxAVAC5fUX7j65Uvp9xAi1hMS6M-2P1) | [81개 보기](./events/2022-aws-summit-online.md) | `클라우드` | AWS | 05. 10 ~ 11 |
+| 제1회 데보션(DEVOCEAN) 테크 데이 | [유튜브](https://www.youtube.com/playlist?list=PLxMQvxfkXLNm1W2_JZFIxCeuxhDev7j7C) | [6개 보기](./events/2022-devocean-techday-1.md) | `인프라` | DEVOCEAN | - |
 | 4월 우아한테크세미나｜지속가능한 SW개발을 위한 코드리뷰 | [유튜브](https://www.youtube.com/watch?v=ssDMIcPBqUE) | [1개 보기](./events/2022-woowa-seminar-04.md) | `개발문화` | 우아한형제들 | 04. 27 |
 | Virtual Meetup 2022 1st | [유튜브](https://www.youtube.com/watch?v=UYkWzY4NUdA) | [1개 보기](./events/2022-kafka-meetup-04.md) | `데이터` | 카프카 한국 사용자 모임 | 04. 24 |
 | 데보션 4월 Tech 세미나 · Web3 세상의 데이터 네트워크와 블록체인 서비스 인프라 현황 | [유튜브](https://www.youtube.com/watch?v=rL_sHQSJGa8) | [1개 보기](./events/2022-devocean-seminar-04.md) | `기술일반` | DEVOCEAN | 04월 |
@@ -415,6 +452,7 @@
 | AWS re:Invent 2021 한국어 트랙 | [유튜브](https://www.youtube.com/playlist?list=PLORxAVAC5fUW40w3WpbSbACrHZqhoQmG6) | [6개 보기](./events/2021-aws-reinvent-korean.md) | `클라우드` | AWS | 11월 |
 | DEVIEW 2021 | [deview.kr](https://deview.kr/2021) | - | `기술일반` | 네이버 | 11. 24 |
 | [Techtonic 2021](https://www.samsungsds.com/kr/event/techtonic2021.html) | [삼성SDS](https://www.samsungsds.com/kr/event/techtonic2021.html) | - | `기술일반` | 삼성SDS | 11. 23 ~ 24 |
+| Lablup Conf 1st | [유튜브](https://www.youtube.com/playlist?list=PLfNpTvZ7rwrM) | [9개 보기](./events/2021-lablup-conf.md) | `AI` | 래블업 | 11. 22 |
 | 데보션 11월 Tech 세미나 · 웹 프론트 개발 이야기 | [유튜브](https://www.youtube.com/watch?v=_O8ruxtzYYA) | [1개 보기](./events/2021-devocean-seminar-11.md) | `프론트엔드` | DEVOCEAN | 11월 |
 | [한국 R 컨퍼런스 2021](https://use-r.kr/) | [유튜브](https://www.youtube.com/playlist?list=PLhTWL0svc2zy4FB-Dy1yrAaYLmrUjXrPg) | [15개 보기](./events/2021-r-conference.md) | `데이터` | 한국 R 사용자회 | 11. 19 |
 | 우아콘 2021 | [유튜브](https://www.youtube.com/playlist?list=PLgXGHBqgT2Ttcttvjy5_4GacLPcs6iM-s) | [26개 보기](./events/2021-woowacon.md) | `기술일반` | 우아한형제들 | 11. 17 |

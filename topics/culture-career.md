@@ -1,13 +1,16 @@
 # 문화·커리어 세션 다시보기
 
-> [← 행사 목록](../README.md) · 세션 397개
+> [← 행사 목록](../README.md) · 세션 419개
 
-> [2026년 (18)](#2026년) · [2025년 (46)](#2025년) · [2024년 (55)](#2024년) · [2023년 (79)](#2023년) · [2022년 (82)](#2022년) · [2021년 (62)](#2021년) · [2020년 (48)](#2020년) · [2019년 (5)](#2019년) · [2018년 (2)](#2018년)
+> [2026년 (21)](#2026년) · [2025년 (57)](#2025년) · [2024년 (57)](#2024년) · [2023년 (80)](#2023년) · [2022년 (86)](#2022년) · [2021년 (63)](#2021년) · [2020년 (48)](#2020년) · [2019년 (5)](#2019년) · [2018년 (2)](#2018년)
 
 ## 2026년
 
+- [만들 수 있게 된 시대, 끝까지 만드는 일에 대하여](https://www.youtube.com/watch?v=9Gg9K4EPdKo) · 유용하(카카오 모두의 AI Product 총괄 성과리더) · [모두콘 2026](../events/2026-moducon.md) · 40분
+- [신입 개발자는 이제 필요 없나요?](https://www.youtube.com/watch?v=57e_xsTgKUU) · 류성현 · [우아콘 2026](../events/2026-woowacon.md) · 39분
 - [잘 만들었다면, 잘 배운 것일까?: 카카오테크 캠퍼스가 고민한 주니어 개발자의 성장](https://www.youtube.com/watch?v=Jjz5F9rZhDU) · 마한빈 · [if(kakao)26](../events/2026-ifkakao.md) · 25분
 - [우리는 왜 엔지니어를 현장으로 보냈나: 카카오 FDE 조직 이야기](https://www.youtube.com/watch?v=AfLRckyT0jg) · 김종한 · [if(kakao)26](../events/2026-ifkakao.md) · 27분
+- [직급 상관없이 바텀업할 수 있는 문화](https://www.youtube.com/watch?v=udIvW_8YcJs) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 14분
 - [Experience sharing on management and open-source ecology building of heterogeneous AI](https://www.youtube.com/watch?v=iXitfwjuv_U) · Qihui Zhao, Xiaoguang Zhang · [KCD x Ceph x OpenInfra Day Korea 2026](../events/2026-kcodk.md) · 28분
 - [\[커뮤니티\] OpenInfra 및 Cloud Native 베트남 커뮤니티](https://www.youtube.com/watch?v=G_vXLnx_qJ0) · Ba Thanh Nguyen · [KCD x Ceph x OpenInfra Day Korea 2026](../events/2026-kcodk.md) · 10분
 - [AI는 잘 쓰는데 파이썬은 처음입니다: 인공지능 인문학을 가르친 경험 공유](https://www.youtube.com/watch?v=q-XAx9NBvxE) · 송영숙 · [PyCon Korea 2026](../events/2026-pycon.md) · 18분
@@ -35,6 +38,16 @@
 - [AI 오픈소스 기여에서 배우는 개발자의 성장 이야기](https://www.youtube.com/watch?v=ZrOKWF0sCEw) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 15분
 - [Companions가 전하는 삼성과 기술 이야기](https://www.youtube.com/watch?v=mUCpWwQc3-U) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 25분
 - [오늘부터 스타트업 개발자입니다](https://www.youtube.com/watch?v=7btsmKBIN-I) · 강대명 (래블업) · [구름 COMMIT · 오늘부터 스타트업 개발자입니다](../events/2025-goorm-commit-1119.md) · 58분
+- [생성형 AI를 통한주니어 개발자 생존기](https://www.youtube.com/watch?v=Ud4GizJaOs4) · 최지연, 브로즈 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 18분
+- [AWS Cloud Club 대학생 프로그램 소개](https://www.youtube.com/watch?v=gjUw62voq5A) · 배진수, AWS Cloud Club · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 8분
+- [대학생 커뮤니티 AUSG 소개](https://www.youtube.com/watch?v=toKda3854wM) · 도정민, AUSG · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 7분
+- [데비안 프로젝트 기여 고찰 (A Study on Contributions to the Debian Project)](https://www.youtube.com/watch?v=_6p5LZZ82Ec) · 김종민 · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 28분
+- [일반인을 위한 오픈소스 프로젝트 운영하기 (KLAS Helper)](https://www.youtube.com/watch?v=_bAPgQC1k1M) · 김성진 · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 28분
+- [Building community in Taiwan](https://www.youtube.com/watch?v=dWI6TDHJ8NQ) · Mac Taylor · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 25분
+- [From Student to Professional](https://www.youtube.com/watch?v=nxPvFPIwDOA) · Harry Yoo · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 30분
+- [나의 오픈소스 이야기: 한 줄의 코드에서 글로벌 애니메이션 엔진까지](https://www.youtube.com/watch?v=-HJj4CBUVUE) · 유진의 · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 31분
+- [식탁보 프로젝트 4년간의 여정: 바뀐 것과 바뀌지 않은 것](https://www.youtube.com/watch?v=9f3EJ95sggM) · 남정현 · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 23분
+- ["누구나 원하는 오픈소스에 기여를" 할 수 있게 도와주는, 전세계 유일의 오픈소스 기여모임 커뮤니티 운영기](https://www.youtube.com/watch?v=LUsP41T3BOc) · 김인제 · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 20분
 - [Governing Open Source in the Enterprise: OSPO Strategies for Innovation and Compliance -David Hirsch](https://www.youtube.com/watch?v=npjtLb5lllw) · [Open Source Summit Korea 2025](../events/2025-oss-summit-korea.md) · 28분
 - [Keynote: How Microsoft Builds and Runs on Open Source](https://www.youtube.com/watch?v=ne624CKM1Zk) · Jay Lee · [Open Source Summit Korea 2025](../events/2025-oss-summit-korea.md) · 6분
 - [Keynote: KOSSA: The Beginning of New Leadership](https://www.youtube.com/watch?v=ou6sjwyxjxc) · Hosung Shim · [Open Source Summit Korea 2025](../events/2025-oss-summit-korea.md) · 6분
@@ -57,6 +70,7 @@
 - [좋아하는 기술을 나누다 보니, 커뮤니티와 책이 생겼습니다](https://www.youtube.com/watch?v=CgB8Gf-3pbI) · 유현아 · [PyCon Korea 2025](../events/2025-pycon.md) · 19분
 - [파이콘, 그리고 우리가 함께 만드는 이야기](https://www.youtube.com/watch?v=Yt5TqKx4Gu4) · 한성민 · [PyCon Korea 2025](../events/2025-pycon.md) · 23분
 - [라이트닝토크](https://www.youtube.com/watch?v=Qj30XldF2G8) · [PyCon Korea 2025](../events/2025-pycon.md) · 45분
+- [기조연설: 오픈소스 열정을 틔우는 씨앗](https://www.youtube.com/watch?v=1-3EgSyeo60) · 김세영 · [UbuCon Korea 2025](../events/2025-ubucon-korea.md) · 24분
 - [개발자 권태기, 10년 동안 이렇게 이겨냈습니다](https://www.youtube.com/watch?v=peJJwzpmJyE) · 김신 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 18분
 - [뛰어난 개발자가 되려면 기술을, 뛰어난 개발팀이 되려면 사람을](https://www.youtube.com/watch?v=Wh2bhWe56EM) · 송범근 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 20분
 - [기술 중심 엔지니어에서, 조직 중심 엔지니어로](https://www.youtube.com/watch?v=ATC-u6MJsAI) · 진유림 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 22분
@@ -81,6 +95,7 @@
 - [다오랩, 미래 조직을 실험하다](https://www.youtube.com/watch?v=HUTz7gg5uQc) · 한재선 (LTGLAB \| DAO LAB) · [모두콘 2024](../events/2024-moducon.md) · 36분
 - [실패해도 괜찮아 LAB: 연구, 도전, 그리고 그 과정의 이야기](https://www.youtube.com/watch?v=WDMhASulZMI) · 김성록, 임주왕 · [모두콘 2024](../events/2024-moducon.md) · 30분
 - [혼자 인공지능 공부하니? 난 함께 배워!](https://www.youtube.com/watch?v=at8kEvcAU_k) · 김준희, 황현정, 전욱표(네이버 커넥트재단), 심준선(모두의연구소) · [모두콘 2024](../events/2024-moducon.md) · 41분
+- [함께 만들어가는 도전의 순간들](https://www.youtube.com/watch?v=upUBRv7n8h8) · [제7회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-7.md) · 14분
 - [사수가 없는 저는 어떻게 학습하고 성장하나요?](https://www.youtube.com/watch?v=7n6XGq2zVgc) · [MeetLab 2024](../events/2024-meetlab.md) · 31분
 - [새로운 회사와 프로젝트에 빠르게 적응하는 방법](https://www.youtube.com/watch?v=mpFV2dk0Ywk) · 이태현(Jake) · [Let'Swift 2024](../events/2024-letswift.md) · 40분
 - [당신을 오픈소스 세계로 초대합니다](https://www.youtube.com/watch?v=b5r9G8BDABk) · [삼성 개발자 콘퍼런스 코리아 2024](../events/2024-sdc-korea.md) · 22분
@@ -112,6 +127,7 @@
 - [매일의 작은 도전이 만드는 큰 도약](https://www.youtube.com/watch?v=dd521fc6hO0) · 박조은(오늘코드 대표) · [SEF2024 Software Edu Fest](../events/2024-sef.md) · 27분
 - [비즈니스하는 개발자](https://www.youtube.com/watch?v=173WJ6depMY) · 조은(쿠팡 프론트엔드 엔지니어) · [SEF2024 Software Edu Fest](../events/2024-sef.md) · 20분
 - [이 영상 뒤에 붙은 유튜브 광고를 믿지 마세요](https://www.youtube.com/watch?v=M3W03IpyQLY) · 김덕진(IT커뮤니케이션 연구소 소장) · [SEF2024 Software Edu Fest](../events/2024-sef.md) · 34분
+- [12주간의 OpenLab 성장 스토리](https://www.youtube.com/watch?v=Vk-4UNRRJss) · 김상기 · [제6회 데보션(DEVOCEAN) 테크 데이](../events/2024-devocean-techday-6.md) · 13분
 - [실리콘밸리 개발 문화 및 서바이벌 전략](https://www.youtube.com/watch?v=3oFul4Ntw0c) · [인프콘 2024](../events/2024-infcon.md) · 26분
 - [경력이 늘수록 CS이론이 중요해지는 이유](https://www.youtube.com/watch?v=SVXWwRavAw0) · [인프콘 2024](../events/2024-infcon.md) · 40분
 - [10년 동안의 실패 이야기: 실패를 의미있는 일로 탈바꿈하는 가장 쉬운 방법](https://www.youtube.com/watch?v=nqrvHOp0gWk) · [인프콘 2024](../events/2024-infcon.md) · 38분
@@ -160,6 +176,11 @@
 - [삼성전자에서 오픈소스 개발자로 성장하기 : Chromium Committer 도전기](https://www.youtube.com/watch?v=At8-6nY1YYY) · 정훈섭 · [SDC23 Korea](../events/2023-sdc-korea.md) · 23분
 - [삼성, SOS를 외치다: 기술과 사람을 잇는 Companions](https://www.youtube.com/watch?v=LJTShxQEBwQ) · [SDC23 Korea](../events/2023-sdc-korea.md) · 23분
 - [오픈소스 아는 만큼 보인다! 오소리!? : 오소리는 어떻게 만들어졌는가?](https://www.youtube.com/watch?v=lrDHOAhaXoQ) · 김영환, 김소임 · [SDC23 Korea](../events/2023-sdc-korea.md) · 19분
+- [하드웨어 개발 회사에서 소프트웨어 엔지니어가 하는 일](https://www.youtube.com/watch?v=_rD3wyjBQyw) · 김솔(FuriosaAI) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 27분
+- [기획자없이 문어고양이와 살아가는 개발자들의 협업 방식](https://www.youtube.com/watch?v=uU02aulTHR8) · 강시온 · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 10분
+- [기획자없이 문어고양이와 살아가는 개발자들의 협업 방식](https://www.youtube.com/watch?v=7E1XVk5YoXc) · 강지현 · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 19분
+- [백엔드 개발자에서 데이터와 AI교육을 하게 되기까지](https://www.youtube.com/watch?v=P2oic4p0gRo) · 박조은(오늘코드) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 28분
+- [Backend.AI 엔터프라이즈 고객 지원 가나다](https://www.youtube.com/watch?v=QV-_fW_3OUI) · 박종현(Lablup) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 27분
 - [코드 리뷰 문화를 리뷰해 봐요](https://www.youtube.com/watch?v=IO2v8A0z0pI) · 김만수 · [제5회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-5.md) · 27분
 - [라이트닝토크 : C++ Korea 소개](https://www.youtube.com/watch?v=1czUsjqBGaY) · 김두훈 · [제5회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-5.md) · 6분
 - [라이트닝토크 : OPDC 소개](https://www.youtube.com/watch?v=MRx_06gT5lg) · 이기하 · [제5회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-5.md) · 8분
@@ -172,11 +193,6 @@
 - [부트캠프 히치하이커를 위한 피 땀 눈물](https://www.youtube.com/watch?v=6rEaiP8y7aQ) · 김영웅, 임동준 · [데이터야놀자 2023](../events/2023-datayanolja.md) · 31분
 - [글 쓰는 우아한 개발자 1부: 요즘 우아한 개발](https://www.youtube.com/watch?v=BQ5rRLwa1fg) · 박주희 · [우아한테크세미나 · 글 쓰는 우아한 개발자](../events/2023-woowa-seminar-writing.md) · 43분
 - [글 쓰는 우아한 개발자 2부: 우아한 타입스크립트 with 리액트](https://www.youtube.com/watch?v=nQgwlyBrxDs) · 김민태 · [우아한테크세미나 · 글 쓰는 우아한 개발자](../events/2023-woowa-seminar-writing.md) · 50분
-- [하드웨어 개발 회사에서 소프트웨어 엔지니어가 하는 일](https://www.youtube.com/watch?v=_rD3wyjBQyw) · 김솔(FuriosaAI) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 27분
-- [기획자없이 문어고양이와 살아가는 개발자들의 협업 방식](https://www.youtube.com/watch?v=uU02aulTHR8) · 강시온 · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 10분
-- [기획자없이 문어고양이와 살아가는 개발자들의 협업 방식](https://www.youtube.com/watch?v=7E1XVk5YoXc) · 강지현 · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 19분
-- [백엔드 개발자에서 데이터와 AI교육을 하게 되기까지](https://www.youtube.com/watch?v=P2oic4p0gRo) · 박조은(오늘코드) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 28분
-- [Backend.AI 엔터프라이즈 고객 지원 가나다](https://www.youtube.com/watch?v=QV-_fW_3OUI) · 박종현(Lablup) · [lab \| up &gt; /conf/3](../events/2023-lablup-conf.md) · 27분
 - [경제학과 출신, 네이버 로봇 자율주행 개발자 되다](https://www.youtube.com/watch?v=gqqt6hiPero) · 김건우 (네이버랩스 로봇 자율주행 개발자) · [SEF2023 Software Edu Fest](../events/2023-sef.md) · 19분
 - [110만 명 유저 진저호텔을 만든 대학생 5인의 정체는?](https://www.youtube.com/watch?v=6JB6bsaMNXs) · 진저호텔팀 · [SEF2023 Software Edu Fest](../events/2023-sef.md) · 25분
 - [전직 영어 교사의 100만 명 코딩 학습 사이트 창업기](https://www.youtube.com/watch?v=wwQ-ReOV2ss) · Quincy Larson (freeCodeCamp 창립자) · [SEF2023 Software Edu Fest](../events/2023-sef.md) · 19분
@@ -211,6 +227,7 @@
 - [\[Training & Certificate\] 고급 기술 인력이 되기 위한 패스트트랙! AWS 전문 강사 강의와 실습 경험하기](https://www.youtube.com/watch?v=XlnVG2Qkb90) · [AWS Startup Week 2023](../events/2023-aws-startup-week.md) · 20분
 - [기술 부채를 바라보는 다른 시각](https://www.youtube.com/watch?v=uL6gN6zfY-c) · 양수열 · [구름 COMMIT · 기술 부채를 바라보는 다른 시각](../events/2023-goorm-commit-0308.md) · 49분
 - [테크 리더 3인이 말하는 "개발자 원칙"](https://www.youtube.com/watch?v=DJCmvzhFVOI) · 인프랩 · [우아한테크세미나 · 테크 리더 3인이 말하는 "개발자 원칙"](../events/2023-woowa-seminar-principle.md) · 2시간 17분
+- [취준생이 경험한 커뮤니티의 가치(with 데보션)](https://www.youtube.com/watch?v=nc2AMXwsl3Q) · 김경민 · [제3회 데보션(DEVOCEAN) 테크 데이](../events/2023-devocean-techday-3.md) · 15분
 - [성공적으로 신기술을 도입하는 법](https://www.youtube.com/watch?v=oHlH6aIpO4I) · 김충섭 (Purple IO CTO) · [구름 COMMIT · 성공적으로 신기술을 도입하는 법](../events/2023-goorm-commit-0215.md) · 49분
 - [클라우드 경력 개발을 위한 AWS 자격증 취득 노하우](https://www.youtube.com/watch?v=9f3tAyy08fg) · 임태영 · [AWS Builders 온라인 시리즈 2023](../events/2023-aws-builders-online.md) · 28분
 
@@ -234,6 +251,7 @@
 - [오픈소스 더 똑똑하게 관리하자: OLIVE Platform's Next Level](https://www.youtube.com/watch?v=4zi8fG3itvc) · [if(kakao)dev2022](../events/2022-ifkakao.md) · 12분
 - [1일차](https://www.youtube.com/watch?v=URFO7xm-Xe8) · [INNO-CON 2022 · 이노베이션아카데미 성과 공유 컨퍼런스](../events/2022-inno-con.md) · 6시간 26분
 - [2일차](https://www.youtube.com/watch?v=Nrxq_QVdV80) · [INNO-CON 2022 · 이노베이션아카데미 성과 공유 컨퍼런스](../events/2022-inno-con.md) · 5시간 59분
+- [오픈소스 세계로 전생: PR 하나 날렸을 뿐인데](https://www.youtube.com/watch?v=2luQsi7KkEo) · 강시온, 이상훈 · [Lablup Conf 2nd](../events/2022-lablup-conf.md) · 41분
 - [모두의 성장을 위한 서비스 만들기: solved.ac 개발 경험을 토대로](https://www.youtube.com/watch?v=ggD9ry05axw) · 박수현/solved.ac · [프로그래머스 온라인 컨퍼런스 1st](../events/2022-programmers-conference.md) · 42분
 - [실리콘밸리 적응기](https://www.youtube.com/watch?v=Q9UeYf6Y0B0) · 정승우/Moloco, 차민준/Chartmetric · [프로그래머스 온라인 컨퍼런스 1st](../events/2022-programmers-conference.md) · 51분
 - [후원사 Agora.io 소개 및 쉬는시간 스피드 퀴즈 🎮](https://www.youtube.com/watch?v=Iy_KoCzLRtE) · [프로그래머스 온라인 컨퍼런스 1st](../events/2022-programmers-conference.md) · 52분
@@ -258,6 +276,7 @@
 - [공유와 경쟁의 갈등 속에서 오픈소스 'ONE'과 'SASM'을 배우다](https://www.youtube.com/watch?v=pi-eNlALYU0) · [Samsung Software Developer Conference 2022](../events/2022-ssdc.md) · 21분
 - [DevRel 그리고 기술 커뮤니티를 위한 플랫폼 개발 여정](https://www.youtube.com/watch?v=T4tUbwMJJaA) · 김상기 · [SK TECH SUMMIT 2022](../events/2022-sk-tech-summit.md) · 27분
 - [함수형 개발자로 성장하기](https://www.youtube.com/watch?v=VXqiLvf_uWw) · 남현우 · [Dev Dive 2022 - 함수형 개발자로 성장하기](../events/2022-dev-dive.md) · 18분
+- [실리콘밸리에서 날아온 스터디 리더의 10기수 운영 회고](https://www.youtube.com/watch?v=ckCH4s5fblg) · [프로그래머스 데이터 엔지니어링 컨퍼런스](../events/2022-programmers-de-conference-1.md) · 12분
 - [\[패널토크\] 어떻게 함께 개발문화를 만들어갈 수 있을까요?](https://www.youtube.com/watch?v=-oFQNnylfEU) · 김민태 & 웹프론트개발그룹 운영진 · [우아콘 2022](../events/2022-woowacon.md) · 53분
 - [개발자, 교육자가 되기로 결심하다?! : 가르칠 수 있는 용기를 갖기 위한 성장기](https://www.youtube.com/watch?v=W-GTvfQCPbE) · 박재성 · [우아콘 2022](../events/2022-woowacon.md) · 34분
 - [우아한형제들 X 딜리버리 히어로 센트럴 팀의 협업 프로젝트 경험](https://www.youtube.com/watch?v=mU_SdQS9vWU) · [우아콘 2022](../events/2022-woowacon.md) · 37분
@@ -266,6 +285,8 @@
 - [한기용 그렙 USA CTO의 “풀타임으로 일했던 12개의 회사썰 모음ZIP”](https://www.youtube.com/watch?v=Is2EfBruplI) · [2022 프로그래머스 SILLY TALK](../events/2022-programmers-silly-talk.md) · 51분
 - [이야기 “오픈소스 쓰세요. 처음부터 새로 만들지 마세요](https://www.youtube.com/watch?v=dfOFvl5crCI) · 이승준 애플 데이터 오퍼레이션 엔지니어 · [2022 프로그래머스 SILLY TALK](../events/2022-programmers-silly-talk.md) · 40분
 - [기술 커뮤니티의 가치와 Developer Relations](https://www.youtube.com/watch?v=jY-HAJlfxSY) · 조은옥 · [기술 커뮤니티의 가치와 Developer Relations](../events/2022-woowa-seminar-09.md) · 2시간 8분
+- [기술커뮤니티의 가치와 DevRel](https://www.youtube.com/watch?v=LnHgjnGI0nY) · 조은옥 · [제2회 데보션(DEVOCEAN) 테크 데이](../events/2022-devocean-techday-2.md) · 50분
+- [글로벌 오픈소스 커뮤니티 OpenChain 소개](https://www.youtube.com/watch?v=xDO9oPQmFus) · 장학성 · [제2회 데보션(DEVOCEAN) 테크 데이](../events/2022-devocean-techday-2.md) · 23분
 - [초격차시대, 교육에도 변화가 필요합니다. ⎮ 박형주](https://www.youtube.com/watch?v=5shmN-1T1ks) · [SEF2022 Software Edu Fest](../events/2022-sef.md) · 32분
 - [장애학생들을 위한 소프트웨어 교육 이야기를 들려드릴게요 ✨ ⎮ 안지훈 외 4인](https://www.youtube.com/watch?v=IgKIjFA08zU) · [SEF2022 Software Edu Fest](../events/2022-sef.md) · 28분
 - [카네기 멜런에서는 이렇게 소프트웨어를 가르칩니다. ⎮ Jonathan Aldrich (조나단 알드리치)](https://www.youtube.com/watch?v=Y2oyWGPhsZQ) · [SEF2022 Software Edu Fest](../events/2022-sef.md) · 20분
@@ -331,6 +352,7 @@
 - [오픈소스 관리 서비스와 기업의 역할](https://www.youtube.com/watch?v=3rtLsmrHBVQ) · 황은경(KAKAO) · [2021 공개SW 페스티벌](../events/2021-oss-festival.md) · 14분
 - [오픈소스로 성장하기](https://www.youtube.com/watch?v=fz_ig5vVIEs) · 전희원(NAVER) · [2021 공개SW 페스티벌](../events/2021-oss-festival.md) · 19분
 - [리눅스 Guru를 만나다.- Greg Kroah-Hartman](https://www.youtube.com/watch?v=JcY35HD77lg) · 권순선 · [2021 공개SW 페스티벌](../events/2021-oss-festival.md) · 26분
+- [Lablup과 함께하는 컨트리뷰션 아카데미 / 거대한 백엔드에 벽돌 끼워넣기](https://www.youtube.com/watch?v=ip_leryNV-I) · [Lablup Conf 1st](../events/2021-lablup-conf.md) · 18분
 - [신짜오 배민! 베트남 배민을 소개합니다](https://www.youtube.com/watch?v=9LjTK8x4dL0) · [우아콘 2021](../events/2021-woowacon.md) · 18분
 - [개발자가 교육자의 길을 걸어야 하는 이유는?](https://www.youtube.com/watch?v=6DhMMkv28Eo) · [우아콘 2021](../events/2021-woowacon.md) · 38분
 - [베트남 배민의 개발문화를 소개합니다](https://www.youtube.com/watch?v=ebLb73tUXXA) · [우아콘 2021](../events/2021-woowacon.md) · 24분
@@ -430,4 +452,4 @@
 
 ---
 
-다른 주제: [AI (1283)](./ai.md) · [백엔드 (682)](./backend.md) · [프론트엔드 (269)](./frontend.md) · [모바일 (367)](./mobile.md) · [인프라·DevOps (1161)](./infra-devops.md) · [데이터 (501)](./data.md) · [보안 (281)](./security.md) · [게임 (352)](./game.md) · [디자인·기획 (106)](./design-product.md) · [기타 (578)](./etc.md)
+다른 주제: [AI (1420)](./ai.md) · [백엔드 (702)](./backend.md) · [프론트엔드 (295)](./frontend.md) · [모바일 (377)](./mobile.md) · [인프라·DevOps (1236)](./infra-devops.md) · [데이터 (515)](./data.md) · [보안 (300)](./security.md) · [게임 (401)](./game.md) · [디자인·기획 (112)](./design-product.md) · [기타 (601)](./etc.md)

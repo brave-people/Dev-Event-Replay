@@ -1,11 +1,14 @@
 # 보안 세션 다시보기
 
-> [← 행사 목록](../README.md) · 세션 281개
+> [← 행사 목록](../README.md) · 세션 300개
 
-> [2026년 (18)](#2026년) · [2025년 (69)](#2025년) · [2024년 (40)](#2024년) · [2023년 (52)](#2023년) · [2022년 (52)](#2022년) · [2021년 (34)](#2021년) · [2020년 (14)](#2020년) · [2019년 (1)](#2019년) · [2018년 (1)](#2018년)
+> [2026년 (31)](#2026년) · [2025년 (73)](#2025년) · [2024년 (40)](#2024년) · [2023년 (54)](#2023년) · [2022년 (52)](#2022년) · [2021년 (34)](#2021년) · [2020년 (14)](#2020년) · [2019년 (1)](#2019년) · [2018년 (1)](#2018년)
 
 ## 2026년
 
+- [파이썬 보안 “함께하면 더 좋다”](https://www.youtube.com/watch?v=_-M3iNyJoeg) · 세스 라슨 & 마이크 피들러 · [파이썬 AI 공급망 보안 심포지엄 2026](../events/2026-pyai-supply-chain.md) · 44분
+- [내 AI 프로젝트는 무엇으로 만들어졌나? AI SBOM과 투명성](https://www.youtube.com/watch?v=puhszEBtv9k) · 최윤성 · [파이썬 AI 공급망 보안 심포지엄 2026](../events/2026-pyai-supply-chain.md) · 35분
+- [pip install, 믿고 실행해도 됩니까? PyPI 전체를 3년 반 동안 검사한 기록](https://www.youtube.com/watch?v=agDRUVSeVtA) · 성대현 · [파이썬 AI 공급망 보안 심포지엄 2026](../events/2026-pyai-supply-chain.md) · 30분
 - ["이거 AI로 해도 돼요?"에 답하는 보안 \| 토스의 인프라 진단 자동화부터 AI 보안 통제·관리체계까지](https://www.youtube.com/watch?v=Wof9PM46RRs) · 최원겸, 지한별, 김상혁, 김재성 · [GUARDIANS 26](../events/2026-guardians.md) · 1시간 15분
 - [AI와 함께 일하는 보안팀 : 취약점 관리부터 도구 개발까지](https://www.youtube.com/watch?v=uW5SSxwafGs) · 남지우, 김태욱, 김민규 · [GUARDIANS 26](../events/2026-guardians.md) · 57분
 - [직접 만든 ZTNA, 어떻게 운영할까? \| 타이탄 개발기·정책 복구·Zero Trust 정책 점검](https://www.youtube.com/watch?v=8yN4vkMsJCo) · 오지환, 이호열, 최승용 · [GUARDIANS 26](../events/2026-guardians.md) · 56분
@@ -13,15 +16,25 @@
 - [막는 보안에서 가능하게 하는 보안으로](https://www.youtube.com/watch?v=TsCsfVaNKWU) · [GUARDIANS 26](../events/2026-guardians.md) · 19분
 - [수만 건의 보안 알림, 무엇부터 봐야 할까? \| 토스 계열사의 AI 알림 분석 자동화](https://www.youtube.com/watch?v=8mNMOso1kGY) · [GUARDIANS 26](../events/2026-guardians.md) · 1시간 18분
 - [AI로 보안관제를 대체할 수 있을까? \| 토스의 탐지·관제·분석 자동화](https://www.youtube.com/watch?v=EmUwMH-VJB8) · 서종찬, 한창현, 허재준 · [GUARDIANS 26](../events/2026-guardians.md) · 48분
+- [Two Ways to Break a Game](https://www.youtube.com/watch?v=zgeiWFsOoKo) · [2026 CodeEngn Conference 22](../events/2026-codeengn.md) · 12분
+- [임베디드 펌웨어 정적 분석 기반 통신 프로토콜 및 Task 식별 방법론 연구](https://www.youtube.com/watch?v=m-4qbMv6mAw) · [2026 CodeEngn Conference 22](../events/2026-codeengn.md) · 19분
+- [인공위성 악성 RF 신호 생성을 통한 오픈소스 지상국 시스템 취약점 분석](https://www.youtube.com/watch?v=ZysOjcEdx4U) · [2026 CodeEngn Conference 22](../events/2026-codeengn.md) · 10분
+- [보안 제품 인증의 과정](https://www.youtube.com/watch?v=kuTBsi-SWLc) · [2026 CodeEngn Conference 22](../events/2026-codeengn.md) · 23분
+- [AI로 악성 PR을 대규모로 검토하기](https://www.youtube.com/watch?v=ylhLch4KLv4) · [Datadog Summit Seoul 2026](../events/2026-datadog-summit-seoul.md) · 33분
 - [“취약점 찾아줘. make no mistakes." 소스코드 보안 분석을 위한 하네스 설계와 인사이트](https://www.youtube.com/watch?v=s7OlVid3ON0) · 최진호 · [if(kakao)26](../events/2026-ifkakao.md) · 16분
 - [요새를 넘어오는 이미지 공격에 대비하기: FENCE](https://www.youtube.com/watch?v=7pkoTfcxJTA) · 김미래 · [if(kakao)26](../events/2026-ifkakao.md) · 22분
 - [수억건의 보안 신호 속 진짜 위협찾기: AI 적용기 & Agentic AI로 가는길](https://www.youtube.com/watch?v=TtdVhDCukhQ) · 최진호 · [if(kakao)26](../events/2026-ifkakao.md) · 27분
 - [카카오톡에서 발생하는 별별 어뷰징 대응기(aka. SMS Pumping)](https://www.youtube.com/watch?v=80Ia-hjIiuU) · 박종훈, 한은경 · [if(kakao)26](../events/2026-ifkakao.md) · 21분
+- [에이전트 시대의 AI 보안](https://www.youtube.com/watch?v=XRdc7mAYQIY) · 김용규 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 21분
+- [공급망 공격 시대의 안전한 패키지 및 모델 반입 전략 - Reservoir & Reservoir Model](https://www.youtube.com/watch?v=SkeAvmGCbWQ) · 성대현 · [lab \| up &gt; /conf/6](../events/2026-lablup-conf.md) · 23분
 - [3년간 43TB의 PyPI를 수집하며 마주한 멀웨어 — 그리고 공급망 공격을 어떻게 방어할 것인가?](https://www.youtube.com/watch?v=55gg_q2BEQM) · 성대현 · [PyCon Korea 2026](../events/2026-pycon.md) · 20분
 - [AI 시대 필수 보안 : '외부 가드레일' 완벽 가이드](https://www.youtube.com/watch?v=0Hcj8WNUF1Q) · [Tech-Verse 2026 (한국어)](../events/2026-tech-verse.md) · 29분
 - [AI 시대의 차세대 인가 표준 “ID-JAG”: MCP·A2A 기반 Enterprise-Ready 인가 솔루션](https://www.youtube.com/watch?v=qJhlIplGccU) · [Tech-Verse 2026 (한국어)](../events/2026-tech-verse.md) · 30분
 - [LY Corporation의 AI 기능의 프라이버시를 보장하는 Confidential VM 사례](https://www.youtube.com/watch?v=qe6feWN5F0Q) · [Tech-Verse 2026 (한국어)](../events/2026-tech-verse.md) · 27분
 - [LY Corporation의 Business ID 통합: 수천만 사용자를 보유한 B2B 인증 플랫폼의 단계적 마이그레이션](https://www.youtube.com/watch?v=VHkRoJSowtA) · [Tech-Verse 2026 (한국어)](../events/2026-tech-verse.md) · 11분
+- [DevSecOps의 완성 : 개발, 운영 그리고 보안까지, Datadog 기반의 Full-Stack 보안 전략](https://www.youtube.com/watch?v=PsgAOJHiWes) · 이현진 · [Datadog Live Seoul 2026](../events/2026-datadog-live-seoul.md) · 29분
+- [Observability에서 CNAPP : Datadog 기반 클라우드 네이티브 보안 운영기](https://www.youtube.com/watch?v=PU1Awsv4zwk) · 김일 · [Datadog Live Seoul 2026](../events/2026-datadog-live-seoul.md) · 24분
+- [DevSecOps가 월 5억 이상 아낀 방법 - Datadog으로 보안과 비용을 한 번에](https://www.youtube.com/watch?v=rJvtyL8JAZg) · 김재곤 · [Datadog Live Seoul 2026](../events/2026-datadog-live-seoul.md) · 31분
 - [kt cloud PLATFORM이 만드는 새로운 Cloud 보안 서비스](https://www.youtube.com/watch?v=h9P0M4VpEqs) · kt cloud 보안아키텍처팀 전은철 · [kt cloud summit 2026](../events/2026-kt-cloud-summit.md) · 21분
 - [AI를 지키고, AI로 지킨다: AI 라이프사이클 보안](https://www.youtube.com/watch?v=JmXWGF-omPo) · 포티넷시큐리티코리아 SE팀 김수영 · [kt cloud summit 2026](../events/2026-kt-cloud-summit.md) · 20분
 
@@ -61,6 +74,9 @@
 - [안전한 스마트폰을 위한 AI기반 탐지 기술: 보이스피싱/메시지 스팸/악성웹](https://www.youtube.com/watch?v=AfZ1Rsd2YJc) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 28분
 - [우리가 다 막아낼지니: SMS 공격](https://www.youtube.com/watch?v=sTa9xtTboYQ) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 20분
 - [해커는 기다려주지 않는다 - 전사 서버 개인정보 보호 시스템 구축](https://www.youtube.com/watch?v=rMF1peuMZc4) · [Samsung Tech Conference 2025](../events/2025-stc.md) · 15분
+- [보안 담당자 대신 Amazon Q CLI가 챙겨주는 내 인프라의 보안](https://www.youtube.com/watch?v=pc4nRq3ewIg) · 이지영, 놀유니버스 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 29분
+- [서버리스로 운영DB 접근 제어하기](https://www.youtube.com/watch?v=M-RQJIiXvcQ) · 임상규, 라텔앤드파트너즈 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 14분
+- [AWS WAF로 서비스 다방면으로 보호하기](https://www.youtube.com/watch?v=jUjJYN-s6Yc) · 배진수, 헤이컬렉티브 · [AWS Community Day 2025 - Seoul](../events/2025-awscd.md) · 27분
 - [A Naver's Approach to Zero Trust](https://www.youtube.com/watch?v=HPXfl6fVm90) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 41분
 - [Upstream Kernel Hardening: Progress on Enabling -Wflex-array-member-not-at-end](https://www.youtube.com/watch?v=OFOr91cSyzQ) · Gustavo A. R. Silva · [Open Source Summit Korea 2025](../events/2025-oss-summit-korea.md) · 35분
 - [Securing Open Source With SBOM: From Visibility To Trust](https://www.youtube.com/watch?v=MEJAFGiI2tk) · Heejo Lee, Korea University · [Open Source Summit Korea 2025](../events/2025-oss-summit-korea.md) · 27분
@@ -78,6 +94,7 @@
 - [국내 최초 오픈소스 가드레일: Kanana-safeguard](https://www.youtube.com/watch?v=hIherrdkvnA) · [if(kakao)25](../events/2025-ifkakao.md) · 33분
 - [OVN 환경의 OpenStack 방화벽: FWaaS와 보안 그룹 동작 분석](https://www.youtube.com/watch?v=TaYuRa8AP0s) · 김영수 · [OpenInfra Days Korea 2025](../events/2025-openinfra.md) · 27분
 - [CodeStrike: 사이버 공격을 위한 Python 기반 AI 활용](https://www.youtube.com/watch?v=Tp9YfrX3XiE) · 심의팅 · [PyCon Korea 2025](../events/2025-pycon.md) · 20분
+- [OpenPGP Keysigning party](https://www.youtube.com/watch?v=tNMcVQdTMMA) · 한영빈 · [UbuCon Korea 2025](../events/2025-ubucon-korea.md) · 20분
 - [경계 보안부터 제로트러스트 보안까지 고도화 여정](https://www.youtube.com/watch?v=vRm_PY1V5Hg) · 조성현, 김영재 · [Toss Makers Conference 25 · Engineering Day](../events/2025-tmc.md) · 20분
 - [Embedded Hacking to Red Teaming](https://www.youtube.com/watch?v=eH_v0dsYpZ4) · [2025 CodeEngn Conference 21](../events/2025-codeengn.md) · 23분
 - [북한 APT 그룹 공격 사례 분석](https://www.youtube.com/watch?v=ZTbbAzP0dKA) · [2025 CodeEngn Conference 21](../events/2025-codeengn.md) · 15분
@@ -151,6 +168,8 @@
 - [UNECE 자동차 사이버보안 법규 소개](https://www.youtube.com/watch?v=VuE8WJLVQ4M) · 최영진 · [제3회 HMG Developer Conference](../events/2023-hmg-devcon.md) · 26분
 - [제13회 소프트웨어 개발보안 컨퍼런스](https://www.youtube.com/watch?v=zus4zcrr8Hc) · [제13회 소프트웨어 개발보안 컨퍼런스](../events/2023-sw-secure-coding-conf.md) · 2시간 45분
 - [지도 이미지와 음성을 활용한 어뷰징 방지 전략](https://www.youtube.com/watch?v=OVN5V__aZCQ) · 한은경 Sally, 나윤서 Hailey · [kakao tech meet 제3회](../events/2023-kakao-tech-meet-3.md) · 19분
+- [웹보안 오픈소스, Modsecurity가 저물고 Coraza가 온다](https://www.youtube.com/watch?v=xLTwWqb_lTw) · [UbuCon Korea 2023](../events/2023-ubucon-korea.md) · 32분
+- [회사보안 아래에서 우분투 WSL 사용하기](https://www.youtube.com/watch?v=UO5EV4FaatE) · [UbuCon Korea 2023](../events/2023-ubucon-korea.md) · 17분
 - [How Hackers Drive Security Innovation](https://www.youtube.com/watch?v=urcTumqxS5k) · [SSTF 2023](../events/2023-sstf.md) · 28분
 - [Samsung Knox Matrix: Bringing Security to an Increasingly Connected World](https://www.youtube.com/watch?v=tsa6u4D55co) · [SSTF 2023](../events/2023-sstf.md) · 20분
 - [Enhanced Personal Information Management](https://www.youtube.com/watch?v=LBbXBvo-Zk0) · [SSTF 2023](../events/2023-sstf.md) · 22분
@@ -314,4 +333,4 @@
 
 ---
 
-다른 주제: [AI (1283)](./ai.md) · [백엔드 (682)](./backend.md) · [프론트엔드 (269)](./frontend.md) · [모바일 (367)](./mobile.md) · [인프라·DevOps (1161)](./infra-devops.md) · [데이터 (501)](./data.md) · [게임 (352)](./game.md) · [디자인·기획 (106)](./design-product.md) · [문화·커리어 (397)](./culture-career.md) · [기타 (578)](./etc.md)
+다른 주제: [AI (1420)](./ai.md) · [백엔드 (702)](./backend.md) · [프론트엔드 (295)](./frontend.md) · [모바일 (377)](./mobile.md) · [인프라·DevOps (1236)](./infra-devops.md) · [데이터 (515)](./data.md) · [게임 (401)](./game.md) · [디자인·기획 (112)](./design-product.md) · [문화·커리어 (419)](./culture-career.md) · [기타 (601)](./etc.md)

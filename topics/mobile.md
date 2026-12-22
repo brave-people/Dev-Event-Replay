@@ -1,17 +1,26 @@
 # 모바일 세션 다시보기
 
-> [← 행사 목록](../README.md) · 세션 367개
+> [← 행사 목록](../README.md) · 세션 377개
 
-> [2026년 (3)](#2026년) · [2025년 (36)](#2025년) · [2024년 (56)](#2024년) · [2023년 (90)](#2023년) · [2022년 (100)](#2022년) · [2021년 (43)](#2021년) · [2020년 (35)](#2020년) · [2018년 (4)](#2018년)
+> [2026년 (11)](#2026년) · [2025년 (37)](#2025년) · [2024년 (56)](#2024년) · [2023년 (91)](#2023년) · [2022년 (100)](#2022년) · [2021년 (43)](#2021년) · [2020년 (35)](#2020년) · [2018년 (4)](#2018년)
 
 ## 2026년
 
+- [접어도 펼쳐도 끊기지 않게, 듀오 전용 소비 화면 개발기](https://www.youtube.com/watch?v=za0j09hERRQ) · [SLASH Live Ep. 2 - iPhone Duo 대응기](../events/2026-toss-slash-live-2.md) · 12분
+- [아이폰 듀오에서 토스앱 사용 가능하게 만들어주세요](https://www.youtube.com/watch?v=WIDmMcHZdMA) · [SLASH Live Ep. 2 - iPhone Duo 대응기](../events/2026-toss-slash-live-2.md) · 20분
+- [3주 만에 토스가 아이폰 듀오에 대응한 방법](https://www.youtube.com/watch?v=KLWZYYXdcEI) · [SLASH Live Ep. 2 - iPhone Duo 대응기](../events/2026-toss-slash-live-2.md) · 17분
+- [에이전트가 코드를 짜는 시대, 당근 Android 팀은 어떻게 일을 하고 있는가](https://www.youtube.com/watch?v=TWI2Ofb9N2Y) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 37분
+- [필요할 때만, 바뀔 때만, 한 번만 : DFM과 Build Cache](https://www.youtube.com/watch?v=LQ53luCCy4A) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 25분
+- [레고처럼 조립하고 분해하는 중고거래 게시글 상세화면](https://www.youtube.com/watch?v=4hI7bbT74LY) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 21분
+- [자주 배포하고, 문제는 먼저 발견하기](https://www.youtube.com/watch?v=9G_NDyuW9w0) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 30분
+- [안드로이드 개발자의 개발 경계 확장기](https://www.youtube.com/watch?v=CRVz11ZEym4) · [2026 당근 빌더 밋업](../events/2026-daangn-builder-meetup.md) · 17분
 - [Agentic coding for iOS developers](https://www.youtube.com/watch?v=jZe62qe4eys) · Artem Novichkov · [Seoul iOS Meetup 2026](../events/2026-seoul-ios-meetup.md) · 1시간 5분
 - [Agentic coding with Xcode & Gemini](https://www.youtube.com/watch?v=lm6SU___Yzo) · Jongwook Park · [Seoul iOS Meetup 2026](../events/2026-seoul-ios-meetup.md) · 1시간 3분
 - [Boost your build iteration using Tuist caching, selective testing and easy CI](https://www.youtube.com/watch?v=FFkEbqG4ips) · Youngjun Lee · [Seoul iOS Meetup 2026](../events/2026-seoul-ios-meetup.md) · 44분
 
 ## 2025년
 
+- [Solving Navigation Challenges with Rust](https://www.youtube.com/watch?v=ZXorKUMAaN8) · Ian Wagner · [FOSS for All Conference 2025](../events/2025-foss-for-all.md) · 33분
 - [Mobile 한계를 넘어서 - Mobile Game & Mobile Vtuber Live Streaming](https://www.youtube.com/watch?v=lz1C7kWJkF0) · [팀네이버 컨퍼런스 DAN25](../events/2025-dan.md) · 38분
 - [Compose Text 통합 진단: 이슈 분석과 디자인시스템 적용 전략](https://www.youtube.com/watch?v=4Jfx-xXKN-s) · 강경완 · [우아콘 2025](../events/2025-woowacon.md) · 32분
 - [Android 개발자가 iOS 개발자 없이 앱 출시하기: Compose Multiplatform 아키텍처 설계부터 운영까지](https://www.youtube.com/watch?v=Hkw6WckWF_Y) · 김수현 · [우아콘 2025](../events/2025-woowacon.md) · 33분
@@ -180,6 +189,7 @@
 - [Unpacking WWDC 2023](https://www.youtube.com/watch?v=VcUvZvvLyEw) · Florian Ludot · [Seoul iOS Meetup 2023](../events/2023-seoul-ios-meetup.md) · 1시간 0분
 - [A Treasure Hunt through WWDC Student Challenge](https://www.youtube.com/watch?v=rlxRgopwPkE) · Yujin Lee · [Seoul iOS Meetup 2023](../events/2023-seoul-ios-meetup.md) · 22분
 - [DragGesture: Drag Failure to the Next Step](https://www.youtube.com/watch?v=k4U_peP9rhg) · Jaesung Kim · [Seoul iOS Meetup 2023](../events/2023-seoul-ios-meetup.md) · 31분
+- [제네시스 원 앱 글로벌로 쏘아 올리기](https://www.youtube.com/watch?v=UbvQoq-hE4Y) · [1st Softeer Tech Meet-up](../events/2023-softeer-tech-meetup-1.md) · 21분
 - [Flutter Forward Extended Korea](https://www.youtube.com/watch?v=TPZgD08xFKM) · [Flutter Forward Extended Korea](../events/2023-flutter-forward-extended.md) · 5시간 37분
 - [Keynote](https://www.youtube.com/watch?v=lBI2r8uqJaM) · [Flutter Forward Extended Korea](../events/2023-flutter-forward-extended.md) · 13분
 - [Flutter 개발자라면 놓치면 안되는 Flutter Forward Contents](https://www.youtube.com/watch?v=Ai1I6vcUwgU) · 유병욱, NSUSLab Korea · [Flutter Forward Extended Korea](../events/2023-flutter-forward-extended.md) · 18분
@@ -397,4 +407,4 @@
 
 ---
 
-다른 주제: [AI (1283)](./ai.md) · [백엔드 (682)](./backend.md) · [프론트엔드 (269)](./frontend.md) · [인프라·DevOps (1161)](./infra-devops.md) · [데이터 (501)](./data.md) · [보안 (281)](./security.md) · [게임 (352)](./game.md) · [디자인·기획 (106)](./design-product.md) · [문화·커리어 (397)](./culture-career.md) · [기타 (578)](./etc.md)
+다른 주제: [AI (1420)](./ai.md) · [백엔드 (702)](./backend.md) · [프론트엔드 (295)](./frontend.md) · [인프라·DevOps (1236)](./infra-devops.md) · [데이터 (515)](./data.md) · [보안 (300)](./security.md) · [게임 (401)](./game.md) · [디자인·기획 (112)](./design-product.md) · [문화·커리어 (419)](./culture-career.md) · [기타 (601)](./etc.md)
